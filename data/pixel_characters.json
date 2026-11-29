@@ -1568,21 +1568,32 @@
     {
       "masterId": "heroines_parallel_cider_segawa_natsuki",
       "file": "images/pixel/heroines_parallel_cider_segawa_natsuki.png",
-      "heightCm": 155,
+      "heightCm": 160,
       "width": 324,
       "height": 652,
-      "bytes": 41891,
+      "bytes": 42157,
       "name": "瀬川なつき",
+      "groupId": "heroines_parallel_cider",
+      "groupName": "パラレルサイダー"
+    },
+    {
+      "masterId": "heroines_parallel_cider_kano_kurea",
+      "file": "images/pixel/heroines_parallel_cider_kano_kurea.png",
+      "heightCm": 160,
+      "width": 324,
+      "height": 652,
+      "bytes": 51782,
+      "name": "樺乃くれあ",
       "groupId": "heroines_parallel_cider",
       "groupName": "パラレルサイダー"
     },
     {
       "masterId": "heroines_parallel_cider_hazuki_mitsuha",
       "file": "images/pixel/heroines_parallel_cider_hazuki_mitsuha.png",
-      "heightCm": 156,
+      "heightCm": 159,
       "width": 324,
       "height": 652,
-      "bytes": 40267,
+      "bytes": 40788,
       "name": "葉月みつは",
       "groupId": "heroines_parallel_cider",
       "groupName": "パラレルサイダー"
@@ -4571,10 +4582,10 @@
     {
       "masterId": "heroines_parallel_cider_hazuki_mitsuha__2",
       "file": "images/pixel/heroines_parallel_cider_hazuki_mitsuha__2.png",
-      "heightCm": 156,
+      "heightCm": 159,
       "width": 324,
       "height": 652,
-      "bytes": 42119,
+      "bytes": 42915,
       "name": "葉月みつは",
       "groupId": "heroines_parallel_cider",
       "groupName": "パラレルサイダー"
@@ -5667,6 +5678,17 @@
       "name": "あいす",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_heroines_kenkyuusei_narukami_vivi__2",
+      "file": "images/pixel/heroines_heroines_kenkyuusei_narukami_vivi__2.png",
+      "heightCm": 154,
+      "width": 324,
+      "height": 652,
+      "bytes": 41820,
+      "name": "鳴雷びび",
+      "groupId": "heroines_heroines_kenkyuusei",
+      "groupName": "ヒロインズ研究生"
     }
   ]
 }

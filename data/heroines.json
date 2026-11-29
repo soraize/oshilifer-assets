@@ -1427,6 +1427,42 @@
             "instagram": null,
             "tiktok": null
           }
+        },
+        {
+          "uuid": "674D937D-2F7B-4F44-9D67-30578B77793C",
+          "masterId": "heroines_parallel_cider_kano_kurea",
+          "name": "樺乃くれあ",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FFB347"
+          ],
+          "birthday": null,
+          "joinDate": "2026-11-27",
+          "debutDate": "2026-11-29",
+          "sns": {
+            "twitter": "https://x.com/clea_parasai",
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "6ED1D536-47E4-4C5C-B803-C466F114C787",
+          "masterId": "heroines_heroines_kenkyuusei_narukami_vivi",
+          "name": "鳴雷びび",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#E5434B"
+          ],
+          "birthday": "09-20",
+          "joinDate": "2026-11-28",
+          "debutDate": "2026-11-29",
+          "sns": {
+            "twitter": "https://x.com/vivi_parasai_",
+            "instagram": null,
+            "tiktok": null
+          }
         }
       ],
       "formationDate": "2022-05-22",
@@ -1885,24 +1921,6 @@
             "instagram": null,
             "tiktok": null
           }
-        },
-        {
-          "uuid": "E82FA432-7912-4C2B-8DA1-527684CB9A93",
-          "masterId": "heroines_heroines_kenkyuusei_hirose_rimu",
-          "name": "広瀬りむ",
-          "mbti": "ISFP",
-          "profileURL": null,
-          "isGraduated": false,
-          "colorHex": [
-            "#7FFFD4"
-          ],
-          "birthday": "11-01",
-          "sns": {
-            "twitter": "https://x.com/rimu_heroines",
-            "instagram": null,
-            "tiktok": null
-          },
-          "joinDate": "2026-07-07"
         }
       ],
       "formationDate": "2023-02-04",
@@ -3364,24 +3382,6 @@
           ]
         },
         {
-          "uuid": "2A3D4E83-3EB3-4156-A976-E743005B877E",
-          "masterId": "heroines_zuttomotto_shiina_suzu",
-          "name": "椎名すず",
-          "mbti": "ENTP",
-          "profileURL": null,
-          "isGraduated": false,
-          "colorHex": [
-            "#466FCB"
-          ],
-          "birthday": "04-02",
-          "joinDate": "2026-05-02",
-          "sns": {
-            "twitter": "https://x.com/suzu_zuttomo",
-            "instagram": null,
-            "tiktok": null
-          }
-        },
-        {
           "uuid": "E7110A41-996B-4414-9E1D-4D95763101AC",
           "masterId": "heroines_last_scene_kanade_onpu",
           "name": "歌奏おんぷ",
@@ -3685,7 +3685,7 @@
           "name": "神凪みふゆ",
           "mbti": "ESTP",
           "profileURL": null,
-          "isGraduated": false,
+          "isGraduated": true,
           "colorHex": [
             "#532C9F"
           ],
@@ -4477,8 +4477,9 @@
           "colorHex": null,
           "birthday": "09-20",
           "joinDate": "2026-05-08",
+          "debutDate": "2026-05-10",
           "sns": {
-            "twitter": "https://x.com/vivi_heroines",
+            "twitter": "https://x.com/vivi_parasai_",
             "instagram": null,
             "tiktok": null
           }

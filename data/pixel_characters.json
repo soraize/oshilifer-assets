@@ -5766,6 +5766,94 @@
       "name": "一蘭",
       "groupId": "heroines_ponkotsu_konpo",
       "groupName": "ポンコツコンポ"
+    },
+    {
+      "masterId": "heroines_zuttomotto_shiina_suzu__2",
+      "file": "images/pixel/heroines_zuttomotto_shiina_suzu__2.png",
+      "heightCm": 150,
+      "width": 324,
+      "height": 652,
+      "bytes": 43848,
+      "name": "椎名すず",
+      "groupId": "heroines_zuttomotto",
+      "groupName": "ZUTTOMOTTO"
+    },
+    {
+      "masterId": "heroines_zuttomotto_kamiya_hinano__2",
+      "file": "images/pixel/heroines_zuttomotto_kamiya_hinano__2.png",
+      "heightCm": 157,
+      "width": 324,
+      "height": 652,
+      "bytes": 41220,
+      "name": "神谷ひなの",
+      "groupId": "heroines_zuttomotto",
+      "groupName": "ZUTTOMOTTO"
+    },
+    {
+      "masterId": "heroines_zuttomotto_aoba_waka__2",
+      "file": "images/pixel/heroines_zuttomotto_aoba_waka__2.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 38365,
+      "name": "青羽わか",
+      "groupId": "heroines_zuttomotto",
+      "groupName": "ZUTTOMOTTO"
+    },
+    {
+      "masterId": "heroines_zuttomotto_shikimori_kurumi__2",
+      "file": "images/pixel/heroines_zuttomotto_shikimori_kurumi__2.png",
+      "heightCm": 157,
+      "width": 324,
+      "height": 652,
+      "bytes": 42524,
+      "name": "式守くるみ",
+      "groupId": "heroines_zuttomotto",
+      "groupName": "ZUTTOMOTTO"
+    },
+    {
+      "masterId": "heroines_zuttomotto_manatsu_hinata__2",
+      "file": "images/pixel/heroines_zuttomotto_manatsu_hinata__2.png",
+      "heightCm": 157,
+      "width": 324,
+      "height": 652,
+      "bytes": 43115,
+      "name": "愛夏ひなた",
+      "groupId": "heroines_zuttomotto",
+      "groupName": "ZUTTOMOTTO"
+    },
+    {
+      "masterId": "heroines_zuttomotto_shinomiya_elu__2",
+      "file": "images/pixel/heroines_zuttomotto_shinomiya_elu__2.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 50613,
+      "name": "四宮える",
+      "groupId": "heroines_zuttomotto",
+      "groupName": "ZUTTOMOTTO"
+    },
+    {
+      "masterId": "heroines_zuttomotto_kobeni_yuzu__2",
+      "file": "images/pixel/heroines_zuttomotto_kobeni_yuzu__2.png",
+      "heightCm": 154,
+      "width": 324,
+      "height": 652,
+      "bytes": 39373,
+      "name": "小紅ゆず",
+      "groupId": "heroines_zuttomotto",
+      "groupName": "ZUTTOMOTTO"
+    },
+    {
+      "masterId": "heroines_zuttomotto_masora_seira__2",
+      "file": "images/pixel/heroines_zuttomotto_masora_seira__2.png",
+      "heightCm": 160,
+      "width": 324,
+      "height": 652,
+      "bytes": 44347,
+      "name": "真空せいら",
+      "groupId": "heroines_zuttomotto",
+      "groupName": "ZUTTOMOTTO"
     }
   ]
 }

@@ -5953,6 +5953,17 @@
       "name": "のもあちゃちゃ",
       "groupId": "heroines_tenrin",
       "groupName": "TENRIN"
+    },
+    {
+      "masterId": "heroines_tenrin_nanase_nico__100",
+      "file": "images/pixel/heroines_tenrin_nanase_nico__100.png",
+      "heightCm": 153,
+      "width": 324,
+      "height": 652,
+      "bytes": 50336,
+      "name": "七瀬にこ",
+      "groupId": "heroines_tenrin",
+      "groupName": "TENRIN"
     }
   ]
 }

@@ -5931,6 +5931,17 @@
       "name": "こるね",
       "groupId": "heroines_nonfiction",
       "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_tenrin_shirasu_ayan__100",
+      "file": "images/pixel/heroines_tenrin_shirasu_ayan__100.png",
+      "heightCm": 160,
+      "width": 324,
+      "height": 652,
+      "bytes": 56494,
+      "name": "白洲あやん",
+      "groupId": "heroines_tenrin",
+      "groupName": "TENRIN"
     }
   ]
 }

@@ -5964,6 +5964,17 @@
       "name": "七瀬にこ",
       "groupId": "heroines_tenrin",
       "groupName": "TENRIN"
+    },
+    {
+      "masterId": "heroines_tenrin_otose_alto__100",
+      "file": "images/pixel/heroines_tenrin_otose_alto__100.png",
+      "heightCm": 170,
+      "width": 324,
+      "height": 652,
+      "bytes": 54694,
+      "name": "音瀬歩兎",
+      "groupId": "heroines_tenrin",
+      "groupName": "TENRIN"
     }
   ]
 }

@@ -5909,6 +5909,28 @@
       "name": "海まりん",
       "groupId": "heroines_nonfiction",
       "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_nonfiction_konose_haruka__104",
+      "file": "images/pixel/heroines_nonfiction_konose_haruka__104.png",
+      "heightCm": 148,
+      "width": 324,
+      "height": 652,
+      "bytes": 40700,
+      "name": "恋星はるか",
+      "groupId": "heroines_nonfiction",
+      "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_nonfiction_colne__102",
+      "file": "images/pixel/heroines_nonfiction_colne__102.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 52646,
+      "name": "こるね",
+      "groupId": "heroines_nonfiction",
+      "groupName": "のんふぃく！"
     }
   ]
 }

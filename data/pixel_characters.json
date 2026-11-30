@@ -5986,6 +5986,17 @@
       "name": "甘音ゆあ",
       "groupId": "heroines_tenrin",
       "groupName": "TENRIN"
+    },
+    {
+      "masterId": "heroines_tenrin_kasumi_ageha__100",
+      "file": "images/pixel/heroines_tenrin_kasumi_ageha__100.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 43280,
+      "name": "霞あげは",
+      "groupId": "heroines_tenrin",
+      "groupName": "TENRIN"
     }
   ]
 }

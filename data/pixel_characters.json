@@ -5689,6 +5689,83 @@
       "name": "鳴雷びび",
       "groupId": "heroines_heroines_kenkyuusei",
       "groupName": "ヒロインズ研究生"
+    },
+    {
+      "masterId": "heroines_ponkotsu_konpo_amasugi_apollo__100",
+      "file": "images/pixel/heroines_ponkotsu_konpo_amasugi_apollo__100.png",
+      "heightCm": 160,
+      "width": 324,
+      "height": 652,
+      "bytes": 54704,
+      "name": "甘杉あぽろ",
+      "groupId": "heroines_ponkotsu_konpo",
+      "groupName": "ポンコツコンポ"
+    },
+    {
+      "masterId": "heroines_ponkotsu_konpo_harenochi_ame__100",
+      "file": "images/pixel/heroines_ponkotsu_konpo_harenochi_ame__100.png",
+      "heightCm": 162,
+      "width": 324,
+      "height": 652,
+      "bytes": 53933,
+      "name": "晴後あめ",
+      "groupId": "heroines_ponkotsu_konpo",
+      "groupName": "ポンコツコンポ"
+    },
+    {
+      "masterId": "heroines_ponkotsu_konpo_norimaki_uni__100",
+      "file": "images/pixel/heroines_ponkotsu_konpo_norimaki_uni__100.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 49602,
+      "name": "海苔巻うに",
+      "groupId": "heroines_ponkotsu_konpo",
+      "groupName": "ポンコツコンポ"
+    },
+    {
+      "masterId": "heroines_ponkotsu_konpo_akita_komachi__101",
+      "file": "images/pixel/heroines_ponkotsu_konpo_akita_komachi__101.png",
+      "heightCm": 146.5,
+      "width": 324,
+      "height": 652,
+      "bytes": 52667,
+      "name": "秋田こまち",
+      "groupId": "heroines_ponkotsu_konpo",
+      "groupName": "ポンコツコンポ"
+    },
+    {
+      "masterId": "heroines_ponkotsu_konpo_yubari_meron__100",
+      "file": "images/pixel/heroines_ponkotsu_konpo_yubari_meron__100.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 50644,
+      "name": "夕葉里めろん",
+      "groupId": "heroines_ponkotsu_konpo",
+      "groupName": "ポンコツコンポ"
+    },
+    {
+      "masterId": "heroines_ponkotsu_konpo_showe29886time__100",
+      "file": "images/pixel/heroines_ponkotsu_konpo_showe29886time__100.png",
+      "heightCm": 163,
+      "width": 324,
+      "height": 652,
+      "bytes": 54682,
+      "name": "ショー☆タイム",
+      "groupId": "heroines_ponkotsu_konpo",
+      "groupName": "ポンコツコンポ"
+    },
+    {
+      "masterId": "heroines_ponkotsu_konpo_ninomae_ran__100",
+      "file": "images/pixel/heroines_ponkotsu_konpo_ninomae_ran__100.png",
+      "heightCm": 150,
+      "width": 324,
+      "height": 652,
+      "bytes": 52430,
+      "name": "一蘭",
+      "groupId": "heroines_ponkotsu_konpo",
+      "groupName": "ポンコツコンポ"
     }
   ]
 }

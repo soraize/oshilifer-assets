@@ -5887,6 +5887,28 @@
       "name": "水瀬ぴあの",
       "groupId": "heroines_nonfiction",
       "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_nonfiction_nagatsuki_touka__100",
+      "file": "images/pixel/heroines_nonfiction_nagatsuki_touka__100.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 41958,
+      "name": "永月十華",
+      "groupId": "heroines_nonfiction",
+      "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_nonfiction_aqua_marin__100",
+      "file": "images/pixel/heroines_nonfiction_aqua_marin__100.png",
+      "heightCm": 156.5,
+      "width": 324,
+      "height": 652,
+      "bytes": 51571,
+      "name": "海まりん",
+      "groupId": "heroines_nonfiction",
+      "groupName": "のんふぃく！"
     }
   ]
 }

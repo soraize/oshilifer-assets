@@ -5854,6 +5854,17 @@
       "name": "真空せいら",
       "groupId": "heroines_zuttomotto",
       "groupName": "ZUTTOMOTTO"
+    },
+    {
+      "masterId": "heroines_nonfiction_miori_niina__100",
+      "file": "images/pixel/heroines_nonfiction_miori_niina__100.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 55751,
+      "name": "澪織にいな",
+      "groupId": "heroines_nonfiction",
+      "groupName": "のんふぃく！"
     }
   ]
 }

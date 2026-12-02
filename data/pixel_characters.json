@@ -5997,6 +5997,17 @@
       "name": "霞あげは",
       "groupId": "heroines_tenrin",
       "groupName": "TENRIN"
+    },
+    {
+      "masterId": "heroines_ilife_koguma_mamu__101",
+      "file": "images/pixel/heroines_ilife_koguma_mamu__101.png",
+      "heightCm": 166,
+      "width": 324,
+      "height": 652,
+      "bytes": 61041,
+      "name": "小熊まむ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

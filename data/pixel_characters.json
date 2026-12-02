@@ -6129,6 +6129,28 @@
       "name": "水琴まなみ",
       "groupId": "heroines_akishibu_project",
       "groupName": "アキシブproject"
+    },
+    {
+      "masterId": "heroines_akishibu_project_amakawa_hotaru__100",
+      "file": "images/pixel/heroines_akishibu_project_amakawa_hotaru__100.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 49236,
+      "name": "天川ほたる",
+      "groupId": "heroines_akishibu_project",
+      "groupName": "アキシブproject"
+    },
+    {
+      "masterId": "heroines_akishibu_project_amakawa_hotaru__101",
+      "file": "images/pixel/heroines_akishibu_project_amakawa_hotaru__101.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 50965,
+      "name": "天川ほたる",
+      "groupId": "heroines_akishibu_project",
+      "groupName": "アキシブproject"
     }
   ]
 }

@@ -6195,6 +6195,28 @@
       "name": "古賀みれい",
       "groupId": "heroines_last_scene",
       "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_haruka_echo_hirasawa_kae__3",
+      "file": "images/pixel/heroines_haruka_echo_hirasawa_kae__3.png",
+      "heightCm": 163,
+      "width": 324,
+      "height": 652,
+      "bytes": 42062,
+      "name": "平沢かえ",
+      "groupId": "heroines_haruka_echo",
+      "groupName": "ハルカエコー"
+    },
+    {
+      "masterId": "heroines_haruka_echo_hirasawa_kae__4",
+      "file": "images/pixel/heroines_haruka_echo_hirasawa_kae__4.png",
+      "heightCm": 163,
+      "width": 324,
+      "height": 652,
+      "bytes": 35721,
+      "name": "平沢かえ",
+      "groupId": "heroines_haruka_echo",
+      "groupName": "ハルカエコー"
     }
   ]
 }

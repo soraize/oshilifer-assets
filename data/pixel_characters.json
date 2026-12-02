@@ -6151,6 +6151,50 @@
       "name": "天川ほたる",
       "groupId": "heroines_akishibu_project",
       "groupName": "アキシブproject"
+    },
+    {
+      "masterId": "heroines_last_scene_koga_mirei__100",
+      "file": "images/pixel/heroines_last_scene_koga_mirei__100.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 38681,
+      "name": "古賀みれい",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_koga_mirei__101",
+      "file": "images/pixel/heroines_last_scene_koga_mirei__101.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 42437,
+      "name": "古賀みれい",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_koga_mirei__102",
+      "file": "images/pixel/heroines_last_scene_koga_mirei__102.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 40973,
+      "name": "古賀みれい",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_koga_mirei__103",
+      "file": "images/pixel/heroines_last_scene_koga_mirei__103.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 37106,
+      "name": "古賀みれい",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
     }
   ]
 }

@@ -6217,6 +6217,17 @@
       "name": "平沢かえ",
       "groupId": "heroines_haruka_echo",
       "groupName": "ハルカエコー"
+    },
+    {
+      "masterId": "jpop_rock_dennou_himeca_naochi",
+      "file": "images/pixel/jpop_rock_dennou_himeca_naochi.png",
+      "heightCm": 165,
+      "width": 324,
+      "height": 652,
+      "bytes": 54898,
+      "name": "NAOCHI",
+      "groupId": "jpop_rock_dennou_himeca",
+      "groupName": "電脳ヒメカ"
     }
   ]
 }

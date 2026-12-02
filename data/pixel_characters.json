@@ -6019,6 +6019,61 @@
       "name": "小熊まむ",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_paradeeq_kurusu_yuru__2",
+      "file": "images/pixel/heroines_paradeeq_kurusu_yuru__2.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 49841,
+      "name": "来栖ゆる",
+      "groupId": "heroines_paradeeq",
+      "groupName": "パラディーク"
+    },
+    {
+      "masterId": "heroines_paradeeq_mizuno_mei__2",
+      "file": "images/pixel/heroines_paradeeq_mizuno_mei__2.png",
+      "heightCm": 154,
+      "width": 324,
+      "height": 652,
+      "bytes": 45938,
+      "name": "水野めい",
+      "groupId": "heroines_paradeeq",
+      "groupName": "パラディーク"
+    },
+    {
+      "masterId": "heroines_paradeeq_araki_runo__2",
+      "file": "images/pixel/heroines_paradeeq_araki_runo__2.png",
+      "heightCm": 162,
+      "width": 324,
+      "height": 652,
+      "bytes": 51395,
+      "name": "新木るの",
+      "groupId": "heroines_paradeeq",
+      "groupName": "パラディーク"
+    },
+    {
+      "masterId": "heroines_paradeeq_akarida_niji__2",
+      "file": "images/pixel/heroines_paradeeq_akarida_niji__2.png",
+      "heightCm": 153,
+      "width": 324,
+      "height": 652,
+      "bytes": 44236,
+      "name": "灯田にじ",
+      "groupId": "heroines_paradeeq",
+      "groupName": "パラディーク"
+    },
+    {
+      "masterId": "heroines_paradeeq_hamabe_shizuku__2",
+      "file": "images/pixel/heroines_paradeeq_hamabe_shizuku__2.png",
+      "heightCm": 153,
+      "width": 324,
+      "height": 652,
+      "bytes": 44516,
+      "name": "浜辺しずく",
+      "groupId": "heroines_paradeeq",
+      "groupName": "パラディーク"
     }
   ]
 }

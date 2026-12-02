@@ -6008,6 +6008,17 @@
       "name": "小熊まむ",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_koguma_mamu__102",
+      "file": "images/pixel/heroines_ilife_koguma_mamu__102.png",
+      "heightCm": 166,
+      "width": 324,
+      "height": 652,
+      "bytes": 52605,
+      "name": "小熊まむ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

@@ -6074,6 +6074,61 @@
       "name": "浜辺しずく",
       "groupId": "heroines_paradeeq",
       "groupName": "パラディーク"
+    },
+    {
+      "masterId": "heroines_akishibu_project_aoi_fuu_akishibu_project__2",
+      "file": "images/pixel/heroines_akishibu_project_aoi_fuu_akishibu_project__2.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 43985,
+      "name": "葵ふう",
+      "groupId": "heroines_akishibu_project",
+      "groupName": "アキシブproject"
+    },
+    {
+      "masterId": "heroines_akishibu_project_kisaragi_nana__2",
+      "file": "images/pixel/heroines_akishibu_project_kisaragi_nana__2.png",
+      "heightCm": 157,
+      "width": 324,
+      "height": 652,
+      "bytes": 39884,
+      "name": "如月なな",
+      "groupId": "heroines_akishibu_project",
+      "groupName": "アキシブproject"
+    },
+    {
+      "masterId": "heroines_akishibu_project_kiyomi_run__2",
+      "file": "images/pixel/heroines_akishibu_project_kiyomi_run__2.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 38203,
+      "name": "清見るん",
+      "groupId": "heroines_akishibu_project",
+      "groupName": "アキシブproject"
+    },
+    {
+      "masterId": "heroines_akishibu_project_matsui_rana__2",
+      "file": "images/pixel/heroines_akishibu_project_matsui_rana__2.png",
+      "heightCm": 160,
+      "width": 324,
+      "height": 652,
+      "bytes": 36186,
+      "name": "茉井良菜",
+      "groupId": "heroines_akishibu_project",
+      "groupName": "アキシブproject"
+    },
+    {
+      "masterId": "heroines_akishibu_project_mikoto_manami__2",
+      "file": "images/pixel/heroines_akishibu_project_mikoto_manami__2.png",
+      "heightCm": 168,
+      "width": 324,
+      "height": 652,
+      "bytes": 37950,
+      "name": "水琴まなみ",
+      "groupId": "heroines_akishibu_project",
+      "groupName": "アキシブproject"
     }
   ]
 }

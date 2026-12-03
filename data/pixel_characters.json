@@ -6228,6 +6228,28 @@
       "name": "NAOCHI",
       "groupId": "jpop_rock_dennou_himeca",
       "groupName": "電脳ヒメカ"
+    },
+    {
+      "masterId": "heroines_ilife_konoka_riri__101",
+      "file": "images/pixel/heroines_ilife_konoka_riri__101.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 55792,
+      "name": "心花りり",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_sonata_karen__101",
+      "file": "images/pixel/heroines_ilife_sonata_karen__101.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 44912,
+      "name": "空詩かれん",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

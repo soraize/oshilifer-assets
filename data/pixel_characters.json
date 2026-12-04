@@ -6558,6 +6558,17 @@
       "name": "早坂わむ",
       "groupId": "heroines_dress_code",
       "groupName": "ドレスコード"
+    },
+    {
+      "masterId": "heroines_nowstorage_haruno_sera__100",
+      "file": "images/pixel/heroines_nowstorage_haruno_sera__100.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 45045,
+      "name": "晴野せら",
+      "groupId": "heroines_nowstorage",
+      "groupName": "なう♡すとれーじ"
     }
   ]
 }

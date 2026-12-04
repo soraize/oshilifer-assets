@@ -6536,6 +6536,17 @@
       "name": "天羽しおり",
       "groupId": "heroines_last_scene",
       "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_ilife_konoka_riri__102",
+      "file": "images/pixel/heroines_ilife_konoka_riri__102.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 50464,
+      "name": "心花りり",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

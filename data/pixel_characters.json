@@ -6283,6 +6283,94 @@
       "name": "あいす",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_last_scene_amo_shiori__100",
+      "file": "images/pixel/heroines_last_scene_amo_shiori__100.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 33942,
+      "name": "天羽しおり",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_amo_shiori__101",
+      "file": "images/pixel/heroines_last_scene_amo_shiori__101.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 36150,
+      "name": "天羽しおり",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_amo_shiori__102",
+      "file": "images/pixel/heroines_last_scene_amo_shiori__102.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 42912,
+      "name": "天羽しおり",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_amo_shiori__103",
+      "file": "images/pixel/heroines_last_scene_amo_shiori__103.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 35074,
+      "name": "天羽しおり",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_amo_shiori__104",
+      "file": "images/pixel/heroines_last_scene_amo_shiori__104.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 37459,
+      "name": "天羽しおり",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_amo_shiori__105",
+      "file": "images/pixel/heroines_last_scene_amo_shiori__105.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 41170,
+      "name": "天羽しおり",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_amo_shiori__106",
+      "file": "images/pixel/heroines_last_scene_amo_shiori__106.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 41780,
+      "name": "天羽しおり",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_amo_shiori__107",
+      "file": "images/pixel/heroines_last_scene_amo_shiori__107.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 42546,
+      "name": "天羽しおり",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
     }
   ]
 }

@@ -6525,6 +6525,17 @@
       "name": "和泉ねむ",
       "groupId": "heroines_imin",
       "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_last_scene_amo_shiori__109",
+      "file": "images/pixel/heroines_last_scene_amo_shiori__109.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 53877,
+      "name": "天羽しおり",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
     }
   ]
 }

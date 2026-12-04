@@ -6250,6 +6250,17 @@
       "name": "空詩かれん",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_aisu__101",
+      "file": "images/pixel/heroines_ilife_aisu__101.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 39970,
+      "name": "あいす",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

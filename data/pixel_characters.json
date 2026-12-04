@@ -6415,6 +6415,17 @@
       "name": "甘音ゆあ",
       "groupId": "heroines_tenrin",
       "groupName": "TENRIN"
+    },
+    {
+      "masterId": "heroines_last_scene_amo_shiori__108",
+      "file": "images/pixel/heroines_last_scene_amo_shiori__108.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 46756,
+      "name": "天羽しおり",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
     }
   ]
 }

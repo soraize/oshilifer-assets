@@ -6426,6 +6426,28 @@
       "name": "天羽しおり",
       "groupId": "heroines_last_scene",
       "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_adamlilith_otoha_rizu__100",
+      "file": "images/pixel/heroines_adamlilith_otoha_rizu__100.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 47272,
+      "name": "響羽リズ",
+      "groupId": "heroines_adamlilith",
+      "groupName": "AdamLilith"
+    },
+    {
+      "masterId": "heroines_adamlilith_otoha_rizu__101",
+      "file": "images/pixel/heroines_adamlilith_otoha_rizu__101.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 46061,
+      "name": "響羽リズ",
+      "groupId": "heroines_adamlilith",
+      "groupName": "AdamLilith"
     }
   ]
 }

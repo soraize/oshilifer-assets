@@ -6448,6 +6448,83 @@
       "name": "響羽リズ",
       "groupId": "heroines_adamlilith",
       "groupName": "AdamLilith"
+    },
+    {
+      "masterId": "heroines_imin_akane_latte__100",
+      "file": "images/pixel/heroines_imin_akane_latte__100.png",
+      "heightCm": 161,
+      "width": 324,
+      "height": 652,
+      "bytes": 45420,
+      "name": "紅音らて",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_yukise_ive__100",
+      "file": "images/pixel/heroines_imin_yukise_ive__100.png",
+      "heightCm": 153,
+      "width": 324,
+      "height": 652,
+      "bytes": 49936,
+      "name": "雪聖いぶ",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_momono_nono__100",
+      "file": "images/pixel/heroines_imin_momono_nono__100.png",
+      "heightCm": 163,
+      "width": 324,
+      "height": 652,
+      "bytes": 47597,
+      "name": "桃乃のの",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_mikaze_aru__100",
+      "file": "images/pixel/heroines_imin_mikaze_aru__100.png",
+      "heightCm": 153,
+      "width": 324,
+      "height": 652,
+      "bytes": 38902,
+      "name": "美風ある",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_natsuzora_kirari__100",
+      "file": "images/pixel/heroines_imin_natsuzora_kirari__100.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 45307,
+      "name": "夏空きらり",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_hanasaki_furan__100",
+      "file": "images/pixel/heroines_imin_hanasaki_furan__100.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 38608,
+      "name": "華咲ふらん",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_izumi_nemu__100",
+      "file": "images/pixel/heroines_imin_izumi_nemu__100.png",
+      "heightCm": 160,
+      "width": 324,
+      "height": 652,
+      "bytes": 50068,
+      "name": "和泉ねむ",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
     }
   ]
 }

@@ -6261,6 +6261,17 @@
       "name": "あいす",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_aisu__102",
+      "file": "images/pixel/heroines_ilife_aisu__102.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 40281,
+      "name": "あいす",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

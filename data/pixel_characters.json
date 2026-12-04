@@ -6591,6 +6591,17 @@
       "name": "鈴都りせ",
       "groupId": "heroines_ion",
       "groupName": "iON!"
+    },
+    {
+      "masterId": "heroines_ilife_fukumaru_usa__101",
+      "file": "images/pixel/heroines_ilife_fukumaru_usa__101.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 36629,
+      "name": "福丸うさ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

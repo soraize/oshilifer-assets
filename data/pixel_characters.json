@@ -6569,6 +6569,17 @@
       "name": "晴野せら",
       "groupId": "heroines_nowstorage",
       "groupName": "なう♡すとれーじ"
+    },
+    {
+      "masterId": "heroines_haruka_echo_kousaka_rin__100",
+      "file": "images/pixel/heroines_haruka_echo_kousaka_rin__100.png",
+      "heightCm": 156.5,
+      "width": 324,
+      "height": 652,
+      "bytes": 33957,
+      "name": "高坂りん",
+      "groupId": "heroines_haruka_echo",
+      "groupName": "ハルカエコー"
     }
   ]
 }

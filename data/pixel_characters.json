@@ -6580,6 +6580,17 @@
       "name": "高坂りん",
       "groupId": "heroines_haruka_echo",
       "groupName": "ハルカエコー"
+    },
+    {
+      "masterId": "heroines_ion_suzumiya_rise__100",
+      "file": "images/pixel/heroines_ion_suzumiya_rise__100.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 46531,
+      "name": "鈴都りせ",
+      "groupId": "heroines_ion",
+      "groupName": "iON!"
     }
   ]
 }

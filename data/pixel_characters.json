@@ -6921,6 +6921,28 @@
       "name": "あいす",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_nara_nodoka",
+      "file": "images/pixel/heroines_ilife_nara_nodoka.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 46319,
+      "name": "那蘭のどか",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_nara_nodoka__2",
+      "file": "images/pixel/heroines_ilife_nara_nodoka__2.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 50873,
+      "name": "那蘭のどか",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

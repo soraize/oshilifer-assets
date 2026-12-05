@@ -558,6 +558,26 @@
             "instagram": "https://www.instagram.com/ilife_mini/",
             "tiktok": "https://www.tiktok.com/@ilife_mini"
           }
+        },
+        {
+          "uuid": "E7FCB065-04D3-4532-B368-12A483F80905",
+          "masterId": "heroines_ilife_nara_nodoka",
+          "name": "那蘭のどか",
+          "profileURL": "https://jpop.fandom.com/wiki/Nara_Nodoka",
+          "isGraduated": true,
+          "colorHex": [
+            "#FF69A8"
+          ],
+          "birthday": "10-12",
+          "joinDate": "2024-09-28",
+          "sns": {
+            "twitter": "https://x.com/iLiFE_nara",
+            "instagram": "https://www.instagram.com/ilife_nodoka/",
+            "tiktok": "https://www.tiktok.com/@ilife_nodoka"
+          },
+          "formerGroups": [
+            "ZOC"
+          ]
         }
       ],
       "formationDate": "2020-06-05",

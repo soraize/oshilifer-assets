@@ -6635,6 +6635,17 @@
       "name": "白鳥ちな",
       "groupId": "heroines_heroines_kenkyuusei",
       "groupName": "ヒロインズ研究生"
+    },
+    {
+      "masterId": "heroines_umekomachi_mentai_tarako__100",
+      "file": "images/pixel/heroines_umekomachi_mentai_tarako__100.png",
+      "heightCm": 167,
+      "width": 324,
+      "height": 652,
+      "bytes": 41612,
+      "name": "明太たらこ",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
     }
   ]
 }

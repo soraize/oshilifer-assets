@@ -6701,6 +6701,17 @@
       "name": "甘音ゆあ",
       "groupId": "heroines_tenrin",
       "groupName": "TENRIN"
+    },
+    {
+      "masterId": "heroines_ilife_fukumaru_usa__103",
+      "file": "images/pixel/heroines_ilife_fukumaru_usa__103.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 42131,
+      "name": "福丸うさ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

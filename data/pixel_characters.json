@@ -6679,6 +6679,17 @@
       "name": "若葉のあ",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_fukumaru_usa__102",
+      "file": "images/pixel/heroines_ilife_fukumaru_usa__102.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 57337,
+      "name": "福丸うさ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

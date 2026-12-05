@@ -6877,6 +6877,50 @@
       "name": "こるね",
       "groupId": "heroines_nonfiction",
       "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_ilife_aisu__105",
+      "file": "images/pixel/heroines_ilife_aisu__105.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 39385,
+      "name": "あいす",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_aisu__106",
+      "file": "images/pixel/heroines_ilife_aisu__106.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 40185,
+      "name": "あいす",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_aisu__107",
+      "file": "images/pixel/heroines_ilife_aisu__107.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 36186,
+      "name": "あいす",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_aisu__108",
+      "file": "images/pixel/heroines_ilife_aisu__108.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 37474,
+      "name": "あいす",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

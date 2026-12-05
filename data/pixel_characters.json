@@ -2143,7 +2143,7 @@
       "heightCm": 156,
       "width": 324,
       "height": 652,
-      "bytes": 53552,
+      "bytes": 50726,
       "name": "白鳥ちな",
       "groupId": "heroines_heroines_kenkyuusei",
       "groupName": "ヒロインズ研究生"
@@ -6624,6 +6624,17 @@
       "name": "結城ぴゅれ",
       "groupId": "heroines_nowstorage",
       "groupName": "なう♡すとれーじ"
+    },
+    {
+      "masterId": "heroines_heroines_kenkyuusei_shiratori_china__100",
+      "file": "images/pixel/heroines_heroines_kenkyuusei_shiratori_china__100.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 35617,
+      "name": "白鳥ちな",
+      "groupId": "heroines_heroines_kenkyuusei",
+      "groupName": "ヒロインズ研究生"
     }
   ]
 }

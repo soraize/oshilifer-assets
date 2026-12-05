@@ -548,7 +548,7 @@
       "heightCm": 158,
       "width": 324,
       "height": 652,
-      "bytes": 50019,
+      "bytes": 49696,
       "name": "こるね",
       "groupId": "heroines_nonfiction",
       "groupName": "のんふぃく！"
@@ -6830,6 +6830,50 @@
       "width": 324,
       "height": 652,
       "bytes": 49031,
+      "name": "こるね",
+      "groupId": "heroines_nonfiction",
+      "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_nonfiction_colne__104",
+      "file": "images/pixel/heroines_nonfiction_colne__104.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 37422,
+      "name": "こるね",
+      "groupId": "heroines_nonfiction",
+      "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_nonfiction_colne__105",
+      "file": "images/pixel/heroines_nonfiction_colne__105.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 57376,
+      "name": "こるね",
+      "groupId": "heroines_nonfiction",
+      "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_nonfiction_colne__106",
+      "file": "images/pixel/heroines_nonfiction_colne__106.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 46391,
+      "name": "こるね",
+      "groupId": "heroines_nonfiction",
+      "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_nonfiction_colne__107",
+      "file": "images/pixel/heroines_nonfiction_colne__107.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 49954,
       "name": "こるね",
       "groupId": "heroines_nonfiction",
       "groupName": "のんふぃく！"

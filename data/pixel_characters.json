@@ -548,7 +548,7 @@
       "heightCm": 158,
       "width": 324,
       "height": 652,
-      "bytes": 52667,
+      "bytes": 50019,
       "name": "こるね",
       "groupId": "heroines_nonfiction",
       "groupName": "のんふぃく！"
@@ -5927,7 +5927,7 @@
       "heightCm": 158,
       "width": 324,
       "height": 652,
-      "bytes": 52646,
+      "bytes": 56485,
       "name": "こるね",
       "groupId": "heroines_nonfiction",
       "groupName": "のんふぃく！"
@@ -6822,6 +6822,17 @@
       "name": "あいす",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_nonfiction_colne__103",
+      "file": "images/pixel/heroines_nonfiction_colne__103.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 49031,
+      "name": "こるね",
+      "groupId": "heroines_nonfiction",
+      "groupName": "のんふぃく！"
     }
   ]
 }

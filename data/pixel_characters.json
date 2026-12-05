@@ -4860,7 +4860,7 @@
       "heightCm": 157,
       "width": 324,
       "height": 652,
-      "bytes": 45612,
+      "bytes": 42941,
       "name": "桜咲みはね",
       "groupId": "heroines_full_course",
       "groupName": "フルコース"
@@ -6655,6 +6655,17 @@
       "height": 652,
       "bytes": 46864,
       "name": "金城まき",
+      "groupId": "heroines_full_course",
+      "groupName": "フルコース"
+    },
+    {
+      "masterId": "heroines_full_course_osaki_mihane__100",
+      "file": "images/pixel/heroines_full_course_osaki_mihane__100.png",
+      "heightCm": 157,
+      "width": 324,
+      "height": 652,
+      "bytes": 36052,
+      "name": "桜咲みはね",
       "groupId": "heroines_full_course",
       "groupName": "フルコース"
     }

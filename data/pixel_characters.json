@@ -6668,6 +6668,17 @@
       "name": "桜咲みはね",
       "groupId": "heroines_full_course",
       "groupName": "フルコース"
+    },
+    {
+      "masterId": "heroines_ilife_wakaba_noa__101",
+      "file": "images/pixel/heroines_ilife_wakaba_noa__101.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 69200,
+      "name": "若葉のあ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

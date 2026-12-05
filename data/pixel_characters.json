@@ -372,7 +372,7 @@
       "heightCm": 151,
       "width": 324,
       "height": 652,
-      "bytes": 44438,
+      "bytes": 45048,
       "name": "あいす",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
@@ -6809,6 +6809,17 @@
       "height": 652,
       "bytes": 46106,
       "name": "若葉のあ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_aisu__104",
+      "file": "images/pixel/heroines_ilife_aisu__104.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 39626,
+      "name": "あいす",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
     }

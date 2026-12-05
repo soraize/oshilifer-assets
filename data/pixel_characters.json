@@ -6646,6 +6646,17 @@
       "name": "明太たらこ",
       "groupId": "heroines_umekomachi",
       "groupName": "ウメコマチ"
+    },
+    {
+      "masterId": "heroines_full_course_kaneshiro_maki__100",
+      "file": "images/pixel/heroines_full_course_kaneshiro_maki__100.png",
+      "heightCm": 160,
+      "width": 324,
+      "height": 652,
+      "bytes": 46864,
+      "name": "金城まき",
+      "groupId": "heroines_full_course",
+      "groupName": "フルコース"
     }
   ]
 }

@@ -6613,6 +6613,17 @@
       "name": "楪みかん",
       "groupId": "heroines_paradeeq",
       "groupName": "パラディーク"
+    },
+    {
+      "masterId": "heroines_nowstorage_yuishiro_pure__100",
+      "file": "images/pixel/heroines_nowstorage_yuishiro_pure__100.png",
+      "heightCm": 157,
+      "width": 324,
+      "height": 652,
+      "bytes": 35729,
+      "name": "結城ぴゅれ",
+      "groupId": "heroines_nowstorage",
+      "groupName": "なう♡すとれーじ"
     }
   ]
 }

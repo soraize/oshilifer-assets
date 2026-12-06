@@ -7042,6 +7042,83 @@
       "name": "福丸うさ",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_imin_yukise_ive__101",
+      "file": "images/pixel/heroines_imin_yukise_ive__101.png",
+      "heightCm": 153,
+      "width": 324,
+      "height": 652,
+      "bytes": 37799,
+      "name": "雪聖いぶ",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_akane_latte__101",
+      "file": "images/pixel/heroines_imin_akane_latte__101.png",
+      "heightCm": 161,
+      "width": 324,
+      "height": 652,
+      "bytes": 43990,
+      "name": "紅音らて",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_mikaze_aru__101",
+      "file": "images/pixel/heroines_imin_mikaze_aru__101.png",
+      "heightCm": 153,
+      "width": 324,
+      "height": 652,
+      "bytes": 43100,
+      "name": "美風ある",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_momono_nono__101",
+      "file": "images/pixel/heroines_imin_momono_nono__101.png",
+      "heightCm": 163,
+      "width": 324,
+      "height": 652,
+      "bytes": 47467,
+      "name": "桃乃のの",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_izumi_nemu__101",
+      "file": "images/pixel/heroines_imin_izumi_nemu__101.png",
+      "heightCm": 160,
+      "width": 324,
+      "height": 652,
+      "bytes": 42903,
+      "name": "和泉ねむ",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_natsuzora_kirari__101",
+      "file": "images/pixel/heroines_imin_natsuzora_kirari__101.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 46518,
+      "name": "夏空きらり",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_imin_hanasaki_furan__101",
+      "file": "images/pixel/heroines_imin_hanasaki_furan__101.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 45303,
+      "name": "華咲ふらん",
+      "groupId": "heroines_imin",
+      "groupName": "iMiN!"
     }
   ]
 }

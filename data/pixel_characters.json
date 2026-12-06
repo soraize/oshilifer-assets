@@ -7119,6 +7119,17 @@
       "name": "華咲ふらん",
       "groupId": "heroines_imin",
       "groupName": "iMiN!"
+    },
+    {
+      "masterId": "heroines_ilife_nara_nodoka__3",
+      "file": "images/pixel/heroines_ilife_nara_nodoka__3.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 53285,
+      "name": "那蘭のどか",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

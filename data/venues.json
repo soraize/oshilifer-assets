@@ -1319,27 +1319,15 @@
     "address": "愛知県名古屋市昭和区鶴舞1丁目1-3",
     "aliases": [
       "名古屋公会堂",
-      "Nagoya Civic Assembly Hall"
+      "Nagoya Civic Assembly Hall",
+      "名古屋市公会堂",
+      "Nagoya City Public Hall"
     ],
     "lat": 35.156665,
     "lng": 136.919145,
     "name": "岡谷鋼機名古屋公会堂",
     "prefecture": "愛知県",
     "venueId": "okaya_koki_nagoya_kokaido",
-    "capacity": 1994,
-    "capacityType": "seated",
-    "capacityNote": "大ホール客席数（参考）"
-  },
-  {
-    "address": "愛知県名古屋市昭和区鶴舞1-1-3",
-    "aliases": [
-      "Nagoya City Public Hall"
-    ],
-    "lat": 35.156665,
-    "lng": 136.919145,
-    "name": "名古屋市公会堂",
-    "prefecture": "愛知県",
-    "venueId": "nagoya_city_public_hall",
     "capacity": 1994,
     "capacityType": "seated",
     "capacityNote": "大ホール客席数（参考）"

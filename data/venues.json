@@ -962,28 +962,14 @@
     "address": "東京都江東区青海1-1-10",
     "aliases": [
       "Zepp DiverCity Tokyo",
-      "Zepp DiverCity(TOKYO)"
+      "Zepp DiverCity(TOKYO)",
+      "Zepp DiverCity (TOKYO)"
     ],
     "lat": 35.6252,
     "lng": 139.7755,
     "name": "Zepp DiverCity",
     "prefecture": "東京都",
     "venueId": "zepp_divercity",
-    "capacity": 2473,
-    "capacityType": "standing",
-    "capacityNote": "スタンディング最大（参考）"
-  },
-  {
-    "address": "東京都江東区青海1-1-10 DiverCity Tokyo Plaza",
-    "aliases": [
-      "Zepp DiverCity Tokyo",
-      "Zepp DiverCity"
-    ],
-    "lat": 35.62536,
-    "lng": 139.775989,
-    "name": "Zepp DiverCity (TOKYO)",
-    "prefecture": "東京都",
-    "venueId": "zepp_divercity_tokyo",
     "capacity": 2473,
     "capacityType": "standing",
     "capacityNote": "スタンディング最大（参考）"
@@ -1021,28 +1007,15 @@
     "address": "福岡県福岡市博多区築港本町2-1",
     "aliases": [
       "Fukuoka Sunpalace",
-      "福岡サンパレス ホテル&ホール"
+      "福岡サンパレス ホテル&ホール",
+      "福岡サンパレス ホテル＆ホール",
+      "Fukuoka Sunpalace Hall"
     ],
     "lat": 33.603924,
     "lng": 130.402106,
     "name": "福岡サンパレス",
     "prefecture": "福岡県",
     "venueId": "fukuoka_sunpalace",
-    "capacity": 2316,
-    "capacityType": "seated",
-    "capacityNote": "ホール客席数（参考）"
-  },
-  {
-    "address": "福岡県福岡市博多区築港本町2-1",
-    "aliases": [
-      "福岡サンパレス",
-      "Fukuoka Sunpalace Hall"
-    ],
-    "lat": 33.603924,
-    "lng": 130.402106,
-    "name": "福岡サンパレス ホテル＆ホール",
-    "prefecture": "福岡県",
-    "venueId": "fukuoka_sunpalace_hotel_hall",
     "capacity": 2316,
     "capacityType": "seated",
     "capacityNote": "ホール客席数（参考）"
@@ -1200,28 +1173,15 @@
     "address": "京都府京都市左京区岡崎最勝寺町13",
     "aliases": [
       "ROHM Theatre Kyoto",
-      "ROHMシアター京都"
+      "ROHMシアター京都",
+      "ロームシアター京都 メインホール",
+      "ROHM Theatre Kyoto Main Hall"
     ],
     "lat": 35.014363,
     "lng": 135.780701,
     "name": "ロームシアター京都",
     "prefecture": "京都府",
     "venueId": "rohm_theatre_kyoto",
-    "capacity": 2005,
-    "capacityType": "seated",
-    "capacityNote": "メインホール客席数（参考）"
-  },
-  {
-    "address": "京都府京都市左京区岡崎最勝寺町13",
-    "aliases": [
-      "ロームシアター京都",
-      "ROHM Theatre Kyoto Main Hall"
-    ],
-    "lat": 35.014363,
-    "lng": 135.780701,
-    "name": "ロームシアター京都 メインホール",
-    "prefecture": "京都府",
-    "venueId": "rohm_theatre_kyoto_main_hall",
     "capacity": 2005,
     "capacityType": "seated",
     "capacityNote": "メインホール客席数（参考）"
@@ -2197,21 +2157,6 @@
     "capacity": 1138,
     "capacityType": "seated",
     "capacityNote": "WWホール客席数（参考）"
-  },
-  {
-    "address": "神奈川県横浜市中区新山下3-4-17",
-    "aliases": [
-      "Yokohama Bay Hall",
-      "ベイホール"
-    ],
-    "lat": 35.441706,
-    "lng": 139.66128,
-    "name": "Bay Hall",
-    "prefecture": "神奈川県",
-    "venueId": "yokohama_bay_jungle",
-    "capacity": 1100,
-    "capacityType": "standing",
-    "capacityNote": "スタンディング目安（参考）"
   },
   {
     "address": "東京都渋谷区道玄坂2-14-8 O-EASTビル 1F",

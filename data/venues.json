@@ -620,7 +620,9 @@
   {
     "address": "東京都江東区有明2-1-6",
     "aliases": [
-      "Tokyo Garden Theater"
+      "Tokyo Garden Theater",
+      "有明ガーデンシアター",
+      "Ariake Garden Theater"
     ],
     "lat": 35.63775,
     "lng": 139.792027,
@@ -649,20 +651,6 @@
     "capacity": 8000,
     "capacityType": "max",
     "capacityNote": "メインアリーナ最大（参考）"
-  },
-  {
-    "address": "東京都江東区有明2丁目1-6",
-    "aliases": [
-      "Ariake Garden Theater"
-    ],
-    "lat": 35.63775,
-    "lng": 139.792027,
-    "name": "有明ガーデンシアター",
-    "prefecture": "東京都",
-    "venueId": "ariake_garden_theater",
-    "capacity": 8000,
-    "capacityType": "seated",
-    "capacityNote": "シアター最大（参考）"
   },
   {
     "address": "宮城県宮城郡利府町菅谷字舘40-1",

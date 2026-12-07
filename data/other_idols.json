@@ -4067,6 +4067,1224 @@
           }
         }
       ]
+    },
+    {
+      "uuid": "AAE8507E-B5E6-52AA-A155-7298572EA1BA",
+      "masterId": "other_idols_papimache",
+      "appleMusicArtistId": "1713648798",
+      "name": "パピマシェ",
+      "isActive": true,
+      "profileURL": "https://papillon.twelve-inc.jp/profile/",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://papillon.twelve-inc.jp/",
+        "twitter": "https://x.com/papillon_marche",
+        "instagram": "https://www.instagram.com/papi_mache/",
+        "tiktok": "https://www.tiktok.com/@papillon_marche",
+        "youtube": "https://www.youtube.com/channel/UCxHXc4aP7Pl_qqlQRbkUHOQ"
+      },
+      "timeTreeURL": null,
+      "members": [
+        {
+          "uuid": "2DCBCF63-EEEF-54B2-9B6A-BDDED97532A8",
+          "masterId": "other_idols_papimache_sakura_koharu",
+          "name": "桜こはる",
+          "profileURL": "https://papillon.twelve-inc.jp/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFFFF"
+          ],
+          "birthday": "07-28",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/mache_koharu",
+            "instagram": "https://www.instagram.com/mache_koharu/",
+            "tiktok": "https://www.tiktok.com/@51628sakura"
+          }
+        },
+        {
+          "uuid": "5C39CC23-5CB1-5605-8890-905949B4058C",
+          "masterId": "other_idols_papimache_kanno_kokoa",
+          "name": "神野心愛",
+          "profileURL": "https://papillon.twelve-inc.jp/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#D2B48C"
+          ],
+          "birthday": "02-20",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/mache_kokoa",
+            "instagram": "https://www.instagram.com/mache_cocoa/",
+            "tiktok": "https://www.tiktok.com/@mache_cocoa"
+          }
+        },
+        {
+          "uuid": "E0DF9E54-B35F-56BA-A3CA-E86350A6167A",
+          "masterId": "other_idols_papimache_aiba_minori",
+          "name": "藍葉実里",
+          "profileURL": "https://papillon.twelve-inc.jp/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#5DAA3F"
+          ],
+          "birthday": "12-18",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/mache_minori",
+            "instagram": "https://www.instagram.com/mache_minori/",
+            "tiktok": "https://www.tiktok.com/@mache_minori"
+          }
+        },
+        {
+          "uuid": "8D6BA24B-EC44-57BF-9F84-294B3E30DB7F",
+          "masterId": "other_idols_papimache_nonomiya_sana",
+          "name": "野宮咲那",
+          "profileURL": "https://papillon.twelve-inc.jp/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#F28C28"
+          ],
+          "birthday": "01-12",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/mache_sana",
+            "instagram": "https://www.instagram.com/mache_sana37/",
+            "tiktok": "https://www.tiktok.com/@mache_sana"
+          }
+        },
+        {
+          "uuid": "04E8389C-563F-5158-904A-87EAB640515E",
+          "masterId": "other_idols_papimache_aizawa_mio",
+          "name": "相沢澪",
+          "profileURL": "https://papillon.twelve-inc.jp/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#F88379"
+          ],
+          "birthday": "12-13",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/mache_mio",
+            "instagram": "https://www.instagram.com/mache_mio/",
+            "tiktok": "https://www.tiktok.com/@mio.aizawa"
+          }
+        },
+        {
+          "uuid": "7CA0B5EB-954B-5CA0-AE6D-EE6D1AF5B418",
+          "masterId": "other_idols_papimache_yuki_yunon",
+          "name": "結城ゆのん",
+          "profileURL": "https://papillon.twelve-inc.jp/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFE066"
+          ],
+          "birthday": "03-09",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/mache_yunon",
+            "instagram": "https://www.instagram.com/mache_yunon39/",
+            "tiktok": "https://www.tiktok.com/@yunonwce2cn"
+          }
+        },
+        {
+          "uuid": "E5B9CE0B-356A-5F10-9CBC-EEE82B26C763",
+          "masterId": "other_idols_papimache_mihane_aria",
+          "name": "心羽ありあ",
+          "profileURL": "https://papillon.twelve-inc.jp/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#E0115F"
+          ],
+          "birthday": "02-29",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/mache_aria",
+            "instagram": "https://www.instagram.com/mache_aria/",
+            "tiktok": "https://www.tiktok.com/@mache_aria"
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "F430D753-F0B5-544D-8307-2850FA4B7DA7",
+      "masterId": "other_idols_umatena",
+      "appleMusicArtistId": "1885828807",
+      "name": "UMATENA",
+      "isActive": true,
+      "profileURL": "https://umatena.com/profile/",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://umatena.com/",
+        "twitter": "https://x.com/_UMATENA",
+        "instagram": "https://www.instagram.com/umatena_official",
+        "tiktok": null,
+        "youtube": null
+      },
+      "timeTreeURL": null,
+      "members": [
+        {
+          "uuid": "64FABB8B-3C4B-5B85-BF21-D8100E2EBD92",
+          "masterId": "other_idols_umatena_arimura_noa",
+          "name": "有村のあ",
+          "profileURL": "https://umatena.com/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFFFF"
+          ],
+          "birthday": "07-01",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/noano__x",
+            "instagram": "https://www.instagram.com/aoiro__x/",
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "98E87478-CED2-5436-8707-890943A0E87F",
+          "masterId": "other_idols_umatena_ohara_moe",
+          "name": "大原萌",
+          "profileURL": "https://umatena.com/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF0000"
+          ],
+          "birthday": "03-12",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/moe_re0312",
+            "instagram": "https://www.instagram.com/moe.0312.002/",
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "73F0B2FE-396B-5269-94D7-732CAD30AC80",
+          "masterId": "other_idols_umatena_mochizuki_runa",
+          "name": "望月琉菜",
+          "profileURL": "https://umatena.com/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#0000FF"
+          ],
+          "birthday": "02-16",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/NEO_MRuna",
+            "instagram": "https://www.instagram.com/neo_mruna/",
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "D6A2A055-E4B0-5AFB-A7B6-33FFFA957093",
+          "masterId": "other_idols_umatena_sakurai_karen",
+          "name": "桜衣かれん",
+          "profileURL": "https://umatena.com/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFF00"
+          ],
+          "birthday": "05-17",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/sakuraikaren517",
+            "instagram": "https://www.instagram.com/karen___517/",
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "E7179DB7-4B59-5343-8F07-4FF3B7085CB3",
+          "masterId": "other_idols_umatena_akiyama_kaede",
+          "name": "秋山楓",
+          "profileURL": "https://umatena.com/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#008000"
+          ],
+          "birthday": "12-08",
+          "joinDate": null,
+          "sns": {
+            "twitter": null,
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "AC864FBC-B351-5326-BE72-300A39F71847",
+          "masterId": "other_idols_umatena_aoki_himawari",
+          "name": "青木ひまわり",
+          "profileURL": "https://umatena.com/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFA500"
+          ],
+          "birthday": "04-11",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/aaahimada411",
+            "instagram": "https://www.instagram.com/him0411/",
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "42463C8A-D22E-5786-91B5-E5C775AA8602",
+          "masterId": "other_idols_umatena_nakamura_rinne",
+          "name": "中村りんね",
+          "profileURL": "https://umatena.com/profile/",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF69B4"
+          ],
+          "birthday": "10-23",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/Rinne_1023_",
+            "instagram": null,
+            "tiktok": null
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "D9D7B959-503B-5950-B6FD-FC84EB2D5CB6",
+      "masterId": "other_idols_lunarium",
+      "appleMusicArtistId": "1473680525",
+      "name": "ルナリウム",
+      "isActive": true,
+      "profileURL": "https://luna-rium.com/member/",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://luna-rium.com/",
+        "twitter": "https://x.com/idol_lunarium",
+        "instagram": "https://www.instagram.com/luna_rium777/",
+        "tiktok": null,
+        "youtube": "https://www.youtube.com/c/LUNARIUMofficial"
+      },
+      "timeTreeURL": "https://timetreeapp.com/public_calendars/lunarium",
+      "members": [
+        {
+          "uuid": "673F4214-C993-53C4-A868-8D1E12DB3161",
+          "masterId": "other_idols_lunarium_nishimura_arisa",
+          "name": "西村有彩",
+          "profileURL": "https://luna-rium.com/member/",
+          "isGraduated": false,
+          "colorHex": [
+            "#0000FF"
+          ],
+          "birthday": "06-11",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/arisa_nsmr0611",
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "11906E5A-74C6-56AD-A53F-552B96633DD0",
+          "masterId": "other_idols_lunarium_kawasaki_nana",
+          "name": "川崎菜奈",
+          "profileURL": "https://luna-rium.com/member/",
+          "isGraduated": false,
+          "colorHex": [
+            "#B57EDC"
+          ],
+          "birthday": "06-19",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/Nana_kwsk0619",
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "4264EFB5-03D7-5D64-86B8-13539ECAE7A3",
+          "masterId": "other_idols_lunarium_morikawa_misa",
+          "name": "森川美彩",
+          "profileURL": "https://luna-rium.com/member/",
+          "isGraduated": false,
+          "colorHex": [
+            "#008000"
+          ],
+          "birthday": "09-09",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/misa_mrkw0909",
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "8A1A86ED-8F55-5983-BF7A-BD8E7399D948",
+          "masterId": "other_idols_lunarium_takamiya_sara",
+          "name": "高宮沙良",
+          "profileURL": "https://luna-rium.com/member/",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFFFF"
+          ],
+          "birthday": "01-30",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/Sara_tkmy0130",
+            "instagram": null,
+            "tiktok": null
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "59176FEC-3AA9-54C9-B768-F61BD57F4E62",
+      "masterId": "other_idols_flaserbicclu",
+      "appleMusicArtistId": "1590310241",
+      "name": "#フラサービックル",
+      "isActive": true,
+      "profileURL": "https://lit.link/flaserbicclu",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://lit.link/flaserbicclu",
+        "twitter": "https://x.com/FULABI_STAFF",
+        "instagram": "https://www.instagram.com/flabi_fukuoka/",
+        "tiktok": "https://www.tiktok.com/@flabi_fukuoka",
+        "youtube": "https://www.youtube.com/channel/UCi7noQX4q0g9XB0313_kxIA"
+      },
+      "timeTreeURL": "https://timetreeapp.com/public_calendars/fulabi_schedule",
+      "members": [
+        {
+          "uuid": "0FF2E728-BB63-54F3-A7A3-811E745BFD46",
+          "masterId": "other_idols_flaserbicclu_futaba_oto",
+          "name": "双葉おと",
+          "profileURL": "https://lit.link/flaserbicclu",
+          "isGraduated": false,
+          "colorHex": null,
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/FLABI_OTO",
+            "instagram": "https://www.instagram.com/flabi_oto/",
+            "tiktok": "https://www.tiktok.com/@otokaiju"
+          }
+        },
+        {
+          "uuid": "C7B0A744-229E-5EA9-B445-A6642505DC59",
+          "masterId": "other_idols_flaserbicclu_hinase_rinka",
+          "name": "陽那瀬りんか",
+          "profileURL": "https://lit.link/flaserbicclu",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFF00"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/FLABI_RINKA",
+            "instagram": "https://www.instagram.com/nahiiiii710/",
+            "tiktok": "https://www.tiktok.com/@furabi_rinka"
+          }
+        },
+        {
+          "uuid": "5FBF39E3-45BA-59F7-9CB1-3D4D89A7EE96",
+          "masterId": "other_idols_flaserbicclu_muku",
+          "name": "世來月むく",
+          "profileURL": "https://lit.link/flaserbicclu",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF0000"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/FLABI_MUKU",
+            "instagram": "https://www.instagram.com/flabi_muku/",
+            "tiktok": "https://www.tiktok.com/@flabi_muku"
+          }
+        },
+        {
+          "uuid": "B7837CDA-855F-5978-8C5E-C3871EB4244E",
+          "masterId": "other_idols_flaserbicclu_hibiki_meari",
+          "name": "響めあり",
+          "profileURL": "https://lit.link/flaserbicclu",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF69B4"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/FLABI_MEARI",
+            "instagram": "https://www.instagram.com/flabi_meari/",
+            "tiktok": "https://www.tiktok.com/@flabi_meari"
+          }
+        },
+        {
+          "uuid": "3757D007-039A-55B9-B78F-D36DC481AEEC",
+          "masterId": "other_idols_flaserbicclu_misora",
+          "name": "生野みそら",
+          "profileURL": "https://lit.link/flaserbicclu",
+          "isGraduated": false,
+          "colorHex": [
+            "#800080"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/FLABI_MISORA",
+            "instagram": "https://www.instagram.com/flabi_misora/",
+            "tiktok": "https://www.tiktok.com/@flabi_misora"
+          }
+        },
+        {
+          "uuid": "E3AF5304-B79E-556B-A41F-7C4647468883",
+          "masterId": "other_idols_flaserbicclu_koikawa_yuina",
+          "name": "恋川ゆいな",
+          "profileURL": "https://lit.link/flaserbicclu",
+          "isGraduated": false,
+          "colorHex": [
+            "#98FFCC"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/FLABI_YUINA",
+            "instagram": "https://www.instagram.com/flabi_yuina/",
+            "tiktok": "https://www.tiktok.com/@flabi_yuina"
+          }
+        }
+      ],
+      "debutDate": "2021-08-07"
+    },
+    {
+      "uuid": "4686E67C-4FF6-5A22-96EE-8FB212425632",
+      "masterId": "other_idols_magical_spec",
+      "appleMusicArtistId": "1609170439",
+      "name": "MAGICAL SPEC",
+      "isActive": true,
+      "profileURL": "https://www.magicalspec.com/165534.html",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://www.magicalspec.com/",
+        "twitter": "https://x.com/MAGICALSPEC",
+        "instagram": "https://www.instagram.com/magical_spec/",
+        "tiktok": "https://www.tiktok.com/@magicalspec",
+        "youtube": "https://www.youtube.com/@MAGICALSPEC"
+      },
+      "timeTreeURL": "https://timetreeapp.com/public_calendars/magicalspec_official",
+      "members": [
+        {
+          "uuid": "D2E3B755-4365-5188-A966-D63997B01D7E",
+          "masterId": "other_idols_magical_spec_kotone",
+          "name": "KOTONE",
+          "profileURL": "https://www.magicalspec.com/165534.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFF00"
+          ],
+          "birthday": "06-03",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/kotone_iwamoto",
+            "instagram": "https://www.instagram.com/kotone_iwamoto/",
+            "tiktok": "https://www.tiktok.com/@kotone_0603"
+          }
+        },
+        {
+          "uuid": "81EF89EF-4D95-57DC-8C9E-070BE14E22DB",
+          "masterId": "other_idols_magical_spec_rinka",
+          "name": "RINKA",
+          "profileURL": "https://www.magicalspec.com/165534.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#008000"
+          ],
+          "birthday": "11-01",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/rinka_magispe",
+            "instagram": "https://www.instagram.com/rinka_magispe/",
+            "tiktok": "https://www.tiktok.com/@rinka_1101"
+          }
+        },
+        {
+          "uuid": "192A8FBA-830C-5170-AB5A-37FB37CD35D1",
+          "masterId": "other_idols_magical_spec_anna",
+          "name": "ANNA",
+          "profileURL": "https://www.magicalspec.com/165534.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFA500"
+          ],
+          "birthday": "12-29",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/ANNA_magispe",
+            "instagram": "https://www.instagram.com/anna_magispe/",
+            "tiktok": "https://www.tiktok.com/@aaaaaaa._.nna"
+          }
+        },
+        {
+          "uuid": "C0C22B4B-B35C-59B5-98E6-2ED5B4CCD4CA",
+          "masterId": "other_idols_magical_spec_aya",
+          "name": "AYA",
+          "profileURL": "https://www.magicalspec.com/165534.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#B57EDC"
+          ],
+          "birthday": "01-30",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/aya_magicalspec",
+            "instagram": "https://www.instagram.com/aya_magispe/",
+            "tiktok": "https://www.tiktok.com/@ayayann_oo"
+          }
+        },
+        {
+          "uuid": "467B0C68-150C-5278-A271-9A78C2CD8284",
+          "masterId": "other_idols_magical_spec_yuyu",
+          "name": "YUYU",
+          "profileURL": "https://www.magicalspec.com/165534.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#0000FF"
+          ],
+          "birthday": "08-02",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/yuyu_magispe",
+            "instagram": "https://www.instagram.com/yuyu_magispe/",
+            "tiktok": "https://www.tiktok.com/@yuyuchi1123"
+          }
+        },
+        {
+          "uuid": "522C2873-1E6F-5AA0-BAA5-337496D5C767",
+          "masterId": "other_idols_magical_spec_mei",
+          "name": "MEI",
+          "profileURL": "https://www.magicalspec.com/165534.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#F4C2C2"
+          ],
+          "birthday": "01-09",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/mei_magispe",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@mei_magispe"
+          }
+        },
+        {
+          "uuid": "396BEA71-5F9F-5ED6-9AC5-3B1224A11FED",
+          "masterId": "other_idols_magical_spec_aika",
+          "name": "AIKA",
+          "profileURL": "https://www.magicalspec.com/165534.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFFFF"
+          ],
+          "birthday": "01-05",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/aika_magispe",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@aikamagispe7"
+          }
+        },
+        {
+          "uuid": "678D081C-25F1-5EEE-8F07-1B0EFEA1C35C",
+          "masterId": "other_idols_magical_spec_shiki",
+          "name": "SHIKI",
+          "profileURL": "https://www.magicalspec.com/165534.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#87CEEB"
+          ],
+          "birthday": "01-09",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/shiki_magispe",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@shiki_magispe"
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "BA76490E-4FF5-5C1D-BD5B-DC3D5F529215",
+      "masterId": "other_idols_prememe",
+      "appleMusicArtistId": "6806966142",
+      "name": "#ぷれみーむ",
+      "isActive": true,
+      "profileURL": "https://lit.link/purememe",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://lit.link/purememe",
+        "twitter": "https://x.com/prememe_",
+        "instagram": null,
+        "tiktok": "https://www.tiktok.com/@prememe_info",
+        "youtube": null
+      },
+      "timeTreeURL": "https://timetreeapp.com/public_calendars/prememe",
+      "members": [
+        {
+          "uuid": "BB16B4F7-90C4-59A5-BD77-1CE0D8C52331",
+          "masterId": "other_idols_prememe_yurika",
+          "name": "華乃園ゆりか",
+          "profileURL": "https://lit.link/purememe",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF0000"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/yurika_hns",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@killushkitty"
+          }
+        },
+        {
+          "uuid": "C40242B0-50B5-5E5A-885F-DCBAB8D6E5B7",
+          "masterId": "other_idols_prememe_kururi_riru",
+          "name": "來瑠璃りる",
+          "profileURL": "https://lit.link/purememe",
+          "isGraduated": false,
+          "colorHex": [
+            "#0000FF"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/kururi_riru",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@3kr11n"
+          }
+        },
+        {
+          "uuid": "31BBC56B-1169-55C3-AD59-BC73E0A4C77E",
+          "masterId": "other_idols_prememe_aika",
+          "name": "双姫あいか",
+          "profileURL": "https://lit.link/purememe",
+          "isGraduated": false,
+          "colorHex": [
+            "#008000"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/aikababy25_",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@aikababy25_"
+          }
+        },
+        {
+          "uuid": "B8E4E068-29D8-50DD-9361-094C9A181061",
+          "masterId": "other_idols_prememe_yuuri",
+          "name": "双姫ゆうり",
+          "profileURL": "https://lit.link/purememe",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFF00"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/yuribaby25_",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@yuribaby25_"
+          }
+        },
+        {
+          "uuid": "73EF0CF7-5A3A-5FED-9293-BDC15C47B512",
+          "masterId": "other_idols_prememe_nunu",
+          "name": "深愛ぬぬ",
+          "profileURL": "https://lit.link/purememe",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF69B4"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/sinai_nn_s2",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@uuuu._.81"
+          }
+        },
+        {
+          "uuid": "AA5FFC09-F602-506B-92BD-1BE2A7568ABA",
+          "masterId": "other_idols_prememe_hamasaki_rin",
+          "name": "濵咲りん",
+          "profileURL": "https://lit.link/purememe",
+          "isGraduated": false,
+          "colorHex": [
+            "#800080"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/hamasaki_rin_",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@hamarin_0411"
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "B93DEC7D-E486-5D80-9AE4-002BD6761561",
+      "masterId": "other_idols_himement",
+      "appleMusicArtistId": "1747234590",
+      "name": "HiMEMENT",
+      "isActive": true,
+      "profileURL": "https://himement-official.com/service.html",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://himement-official.com/",
+        "twitter": "https://x.com/HiMEMENT2",
+        "instagram": "https://www.instagram.com/himementofficial/",
+        "tiktok": "https://www.tiktok.com/@himement_official",
+        "youtube": "https://www.youtube.com/@HiMEMENT"
+      },
+      "timeTreeURL": "https://timetreeapp.com/public_calendars/himement_event",
+      "members": [
+        {
+          "uuid": "723F11C2-F803-5D6D-9BDC-E963C315FE75",
+          "masterId": "other_idols_himement_nakamura_riren",
+          "name": "中村りれん",
+          "profileURL": "https://himement-official.com/service.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF69B4"
+          ],
+          "birthday": "04-01",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/HiMEMENT_Riren",
+            "instagram": "https://www.instagram.com/nr_41__xx/",
+            "tiktok": "https://www.tiktok.com/@nr.41_"
+          }
+        },
+        {
+          "uuid": "6BF9B3F6-1830-5CED-BBF4-9F95B7090D6C",
+          "masterId": "other_idols_himement_hinata_amu",
+          "name": "向葵あむ",
+          "profileURL": "https://himement-official.com/service.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFF00"
+          ],
+          "birthday": "08-05",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/HiMEMENT_amu",
+            "instagram": "https://www.instagram.com/himement_amu/",
+            "tiktok": "https://www.tiktok.com/@amuhimeno2nd"
+          }
+        },
+        {
+          "uuid": "7FDD0E10-8433-5679-A11F-AACD18D1E658",
+          "masterId": "other_idols_himement_yozora_hanabi",
+          "name": "よぞらはなび",
+          "profileURL": "https://himement-official.com/service.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF0000"
+          ],
+          "birthday": "10-08",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/HiMEMENT_hanabi",
+            "instagram": "https://www.instagram.com/hime_8787/",
+            "tiktok": "https://www.tiktok.com/@hanabi_2525"
+          }
+        },
+        {
+          "uuid": "66253578-C49B-508A-8515-A296080C87CA",
+          "masterId": "other_idols_himement_amaoka_non",
+          "name": "甘丘のん",
+          "profileURL": "https://himement-official.com/service.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#008000"
+          ],
+          "birthday": "04-30",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/HiMEMENT_non",
+            "instagram": "https://www.instagram.com/_non.pi/",
+            "tiktok": "https://www.tiktok.com/@_non.pi"
+          }
+        },
+        {
+          "uuid": "4016535F-A7F4-5F50-9CC9-88E16DED7174",
+          "masterId": "other_idols_himement_shito_ran",
+          "name": "紫桃蘭",
+          "profileURL": "https://himement-official.com/service.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#800080"
+          ],
+          "birthday": "05-28",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/HiMEMENT_ran",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@himement_ran"
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "3D647D2B-66A7-5AAF-8ED1-5EC1589CF4BA",
+      "masterId": "other_idols_metasen",
+      "appleMusicArtistId": "1702985068",
+      "name": "めたセン",
+      "isActive": true,
+      "profileURL": "https://fanme.link/@metasen_info",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://metasen.flag.gg/",
+        "twitter": "https://x.com/metasen_info",
+        "instagram": "https://www.instagram.com/metasen_info",
+        "tiktok": "https://www.tiktok.com/@metasen_",
+        "youtube": "https://www.youtube.com/@metasen_info"
+      },
+      "timeTreeURL": null,
+      "members": [
+        {
+          "uuid": "65FDD56C-FE63-5B80-A9A8-2CB9000A8744",
+          "masterId": "other_idols_metasen_aki",
+          "name": "三枝亜季",
+          "profileURL": "https://fanme.link/@metasen_info",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFA500"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/aki_metasen",
+            "instagram": "https://www.instagram.com/aki_metasen/",
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "D90E8D89-B07F-5920-802A-C9CBC3D1A3F4",
+          "masterId": "other_idols_metasen_anna",
+          "name": "島田杏南",
+          "profileURL": "https://fanme.link/@metasen_info",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFF00"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/anna_metasen",
+            "instagram": "https://www.instagram.com/anna_metasen/",
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "206C7D92-D1F0-5196-B874-4E1B583581E4",
+          "masterId": "other_idols_metasen_cecil",
+          "name": "谷口聖恋",
+          "profileURL": "https://fanme.link/@metasen_info",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFFFF"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/cecil_metasen",
+            "instagram": "https://www.instagram.com/cecil_metasen/",
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "65FDA8E9-75D3-5869-970E-856C2E40EE3D",
+          "masterId": "other_idols_metasen_sona",
+          "name": "荒巻宙来",
+          "profileURL": "https://fanme.link/@metasen_info",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF69B4"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/sona_metasen",
+            "instagram": "https://www.instagram.com/sona__metasen/",
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "20D9D736-0A17-5F02-BA36-9E0E4D6F40BF",
+          "masterId": "other_idols_metasen_haruna",
+          "name": "山内春奈",
+          "profileURL": "https://fanme.link/@metasen_info",
+          "isGraduated": false,
+          "colorHex": [
+            "#98FFCC"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/haruna_metasen",
+            "instagram": "https://www.instagram.com/haruna__metasen/",
+            "tiktok": null
+          }
+        }
+      ],
+      "debutDate": "2023-05-03"
+    },
+    {
+      "uuid": "783F74DD-B3A3-537F-BC8E-9EA426640707",
+      "masterId": "other_idols_linq",
+      "appleMusicArtistId": "628623740",
+      "name": "LinQ",
+      "isActive": true,
+      "profileURL": "https://www.loveinq.com/100247.html",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://www.loveinq.com/",
+        "twitter": "https://x.com/LinQ_official",
+        "instagram": null,
+        "tiktok": null,
+        "youtube": "https://www.youtube.com/user/Linqofficial"
+      },
+      "timeTreeURL": null,
+      "members": [
+        {
+          "uuid": "8D8C0833-34F8-5E08-AC3E-47BD2EE341E1",
+          "masterId": "other_idols_linq_kaizuki_rana",
+          "name": "海月らな",
+          "profileURL": "https://www.loveinq.com/100247.html",
+          "isGraduated": false,
+          "colorHex": null,
+          "birthday": "04-11",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/rana_kaizuki",
+            "instagram": "https://www.instagram.com/rana_kaizuki/",
+            "tiktok": "https://www.tiktok.com/@rana_kaizuki"
+          }
+        },
+        {
+          "uuid": "0F32EDB1-D522-56AF-95A9-1CBDDC80A220",
+          "masterId": "other_idols_linq_kuroda_rei",
+          "name": "黒田れい",
+          "profileURL": "https://www.loveinq.com/100247.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFF00"
+          ],
+          "birthday": "11-12",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/kuroda_rei_1112",
+            "instagram": "https://www.instagram.com/kuroda_rei1112/",
+            "tiktok": "https://www.tiktok.com/@kuroda_rei0"
+          }
+        },
+        {
+          "uuid": "B77612BA-4040-561D-846F-A9A2BBF5CAFF",
+          "masterId": "other_idols_linq_arimura_minami",
+          "name": "有村南海",
+          "profileURL": "https://www.loveinq.com/100247.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#87CEEB"
+          ],
+          "birthday": "06-21",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/arimura_minami",
+            "instagram": "https://www.instagram.com/arimura_minami0621/",
+            "tiktok": "https://www.tiktok.com/@arimuraminami6"
+          }
+        },
+        {
+          "uuid": "46577D98-1CED-5AD7-A5AB-CBF67605E397",
+          "masterId": "other_idols_linq_morito_sawa",
+          "name": "森斗咲羽",
+          "profileURL": "https://www.loveinq.com/100247.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF0000"
+          ],
+          "birthday": "07-18",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/sawa_morito",
+            "instagram": "https://www.instagram.com/morito_sawa0718/",
+            "tiktok": "https://www.tiktok.com/@morito_sawa0718"
+          }
+        },
+        {
+          "uuid": "413EEC90-B024-5F80-974A-1A23B792E884",
+          "masterId": "other_idols_linq_hanayama_akari",
+          "name": "華山あかり",
+          "profileURL": "https://www.loveinq.com/100247.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFFFF"
+          ],
+          "birthday": "06-02",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/akari_hanayama",
+            "instagram": "https://www.instagram.com/hanayama_akari0602/",
+            "tiktok": "https://www.tiktok.com/@hanayama_akari0602"
+          }
+        },
+        {
+          "uuid": "C83F8F80-3335-5800-A860-BAE3F24A9BC6",
+          "masterId": "other_idols_linq_tachibana_meku",
+          "name": "橘杏來",
+          "profileURL": "https://www.loveinq.com/100247.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#B57EDC"
+          ],
+          "birthday": "04-21",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/tachibana_meku",
+            "instagram": "https://www.instagram.com/meku_0421/",
+            "tiktok": "https://www.tiktok.com/@meku_0421"
+          }
+        },
+        {
+          "uuid": "0930EB2C-59E6-5A37-B2EB-E0E727212602",
+          "masterId": "other_idols_linq_orita_rizu",
+          "name": "織多莉鈴",
+          "profileURL": "https://www.loveinq.com/100247.html",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFA500"
+          ],
+          "birthday": "08-11",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/rizu_orita",
+            "instagram": "https://www.instagram.com/orita_rizu0811/",
+            "tiktok": "https://www.tiktok.com/@orita_rizu0811"
+          }
+        }
+      ]
+    },
+    {
+      "uuid": "995FC950-DC9C-5835-A7C0-7254EC8AAFD4",
+      "masterId": "other_idols_tenjin_musume",
+      "name": "天神娘",
+      "isActive": true,
+      "profileURL": "https://lit.link/tenjinmusume",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://lit.link/tenjinmusume",
+        "twitter": "https://x.com/tenjin_musume",
+        "instagram": "https://www.instagram.com/tenjin_musume/",
+        "tiktok": "https://www.tiktok.com/@tenjin_musume",
+        "youtube": "https://www.youtube.com/@tenjin_musume"
+      },
+      "timeTreeURL": null,
+      "members": [
+        {
+          "uuid": "A364E7C5-67D1-5388-B9A9-24BAF44ECE6F",
+          "masterId": "other_idols_tenjin_musume_kojima_kaede",
+          "name": "小島かえで",
+          "profileURL": "https://lit.link/tenjinmusume",
+          "isGraduated": false,
+          "colorHex": [
+            "#87CEEB"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": null,
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "430391AF-DB12-5F83-95A4-794AA2789593",
+          "masterId": "other_idols_tenjin_musume_nagisa_kokona",
+          "name": "渚ここな",
+          "profileURL": "https://lit.link/tenjinmusume",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFFFF"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": null,
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "9DA1BFFC-06F2-5584-93D2-EE305280AD7D",
+          "masterId": "other_idols_tenjin_musume_nonoshita_riko",
+          "name": "野々下璃子",
+          "profileURL": "https://lit.link/tenjinmusume",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF69B4"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": null,
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "17260E55-4A61-5038-95AA-72396B1585E7",
+          "masterId": "other_idols_tenjin_musume_hanapanman",
+          "name": "はなぱんまん",
+          "profileURL": "https://lit.link/tenjinmusume",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF0000"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": null,
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "0002B5A3-3888-5362-A18E-E11D2200772C",
+          "masterId": "other_idols_tenjin_musume_hina",
+          "name": "宮嶌ひな",
+          "profileURL": "https://lit.link/tenjinmusume",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFF00"
+          ],
+          "birthday": null,
+          "joinDate": null,
+          "sns": {
+            "twitter": null,
+            "instagram": null,
+            "tiktok": null
+          }
+        }
+      ],
+      "debutDate": "2024-06-30"
     }
   ]
 }

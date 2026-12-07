@@ -7130,6 +7130,39 @@
       "name": "那蘭のどか",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_sumire_miki__13",
+      "file": "images/pixel/heroines_ilife_sumire_miki__13.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 42841,
+      "name": "純嶺みき",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_koguma_mamu__13",
+      "file": "images/pixel/heroines_ilife_koguma_mamu__13.png",
+      "heightCm": 166,
+      "width": 324,
+      "height": 652,
+      "bytes": 62672,
+      "name": "小熊まむ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_kohane_mini__13",
+      "file": "images/pixel/heroines_ilife_kohane_mini__13.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 44099,
+      "name": "虹羽みに",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

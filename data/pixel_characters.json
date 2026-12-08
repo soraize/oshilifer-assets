@@ -7251,6 +7251,17 @@
       "name": "福丸うさ",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_nonfiction_konose_haruka__105",
+      "file": "images/pixel/heroines_nonfiction_konose_haruka__105.png",
+      "heightCm": 148,
+      "width": 324,
+      "height": 652,
+      "bytes": 42781,
+      "name": "恋星はるか",
+      "groupId": "heroines_nonfiction",
+      "groupName": "のんふぃく！"
     }
   ]
 }

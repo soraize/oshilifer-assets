@@ -7163,6 +7163,17 @@
       "name": "虹羽みに",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_wakaba_noa__102",
+      "file": "images/pixel/heroines_ilife_wakaba_noa__102.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 54019,
+      "name": "若葉のあ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

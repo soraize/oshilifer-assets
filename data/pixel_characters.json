@@ -7174,6 +7174,83 @@
       "name": "若葉のあ",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_kohane_mini__101",
+      "file": "images/pixel/heroines_ilife_kohane_mini__101.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 49441,
+      "name": "虹羽みに",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_sumire_miki__101",
+      "file": "images/pixel/heroines_ilife_sumire_miki__101.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 43865,
+      "name": "純嶺みき",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_sonata_karen__102",
+      "file": "images/pixel/heroines_ilife_sonata_karen__102.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 48804,
+      "name": "空詩かれん",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_aisu__109",
+      "file": "images/pixel/heroines_ilife_aisu__109.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 43564,
+      "name": "あいす",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_koguma_mamu__103",
+      "file": "images/pixel/heroines_ilife_koguma_mamu__103.png",
+      "heightCm": 166,
+      "width": 324,
+      "height": 652,
+      "bytes": 48367,
+      "name": "小熊まむ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_konoka_riri__103",
+      "file": "images/pixel/heroines_ilife_konoka_riri__103.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 41404,
+      "name": "心花りり",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_fukumaru_usa__104",
+      "file": "images/pixel/heroines_ilife_fukumaru_usa__104.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 53397,
+      "name": "福丸うさ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

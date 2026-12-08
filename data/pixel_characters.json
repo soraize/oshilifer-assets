@@ -7262,6 +7262,17 @@
       "name": "恋星はるか",
       "groupId": "heroines_nonfiction",
       "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_ilife_mamori_mew__101",
+      "file": "images/pixel/heroines_ilife_mamori_mew__101.png",
+      "heightCm": 162,
+      "width": 324,
+      "height": 652,
+      "bytes": 46344,
+      "name": "真守みゅう",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

@@ -1098,7 +1098,7 @@
       "heightCm": 165,
       "width": 324,
       "height": 652,
-      "bytes": 41884,
+      "bytes": 40422,
       "name": "出島みなと",
       "groupId": "heroines_umekomachi",
       "groupName": "ウメコマチ"
@@ -1109,7 +1109,7 @@
       "heightCm": 163,
       "width": 324,
       "height": 652,
-      "bytes": 48081,
+      "bytes": 48067,
       "name": "百道つむぎ",
       "groupId": "heroines_umekomachi",
       "groupName": "ウメコマチ"
@@ -1120,7 +1120,7 @@
       "heightCm": 161,
       "width": 324,
       "height": 652,
-      "bytes": 51861,
+      "bytes": 50008,
       "name": "甘桜いちご",
       "groupId": "heroines_umekomachi",
       "groupName": "ウメコマチ"
@@ -1153,7 +1153,7 @@
       "heightCm": 154,
       "width": 324,
       "height": 652,
-      "bytes": 51179,
+      "bytes": 49254,
       "name": "松ヶ枝あんこ",
       "groupId": "heroines_umekomachi",
       "groupName": "ウメコマチ"
@@ -1164,7 +1164,7 @@
       "heightCm": 153,
       "width": 324,
       "height": 652,
-      "bytes": 43228,
+      "bytes": 42252,
       "name": "若鷹のぞみ",
       "groupId": "heroines_umekomachi",
       "groupName": "ウメコマチ"
@@ -1175,7 +1175,7 @@
       "heightCm": 150,
       "width": 324,
       "height": 652,
-      "bytes": 43008,
+      "bytes": 41826,
       "name": "博鍋もちゅ",
       "groupId": "heroines_umekomachi",
       "groupName": "ウメコマチ"
@@ -7372,6 +7372,127 @@
       "name": "恋星はるか",
       "groupId": "heroines_nonfiction",
       "groupName": "のんふぃく！"
+    },
+    {
+      "masterId": "heroines_umekomachi_amaou_ichigo__100",
+      "file": "images/pixel/heroines_umekomachi_amaou_ichigo__100.png",
+      "heightCm": 161,
+      "width": 324,
+      "height": 652,
+      "bytes": 41103,
+      "name": "甘桜いちご",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
+    },
+    {
+      "masterId": "heroines_umekomachi_mentai_tarako__101",
+      "file": "images/pixel/heroines_umekomachi_mentai_tarako__101.png",
+      "heightCm": 167,
+      "width": 324,
+      "height": 652,
+      "bytes": 49733,
+      "name": "明太たらこ",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
+    },
+    {
+      "masterId": "heroines_umekomachi_momochi_tsumugi__100",
+      "file": "images/pixel/heroines_umekomachi_momochi_tsumugi__100.png",
+      "heightCm": 163,
+      "width": 324,
+      "height": 652,
+      "bytes": 37668,
+      "name": "百道つむぎ",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
+    },
+    {
+      "masterId": "heroines_umekomachi_wakataka_nozomi__100",
+      "file": "images/pixel/heroines_umekomachi_wakataka_nozomi__100.png",
+      "heightCm": 153,
+      "width": 324,
+      "height": 652,
+      "bytes": 36204,
+      "name": "若鷹のぞみ",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
+    },
+    {
+      "masterId": "heroines_umekomachi_haruhi_non__100",
+      "file": "images/pixel/heroines_umekomachi_haruhi_non__100.png",
+      "heightCm": 146,
+      "width": 324,
+      "height": 652,
+      "bytes": 32424,
+      "name": "春日のん",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
+    },
+    {
+      "masterId": "heroines_umekomachi_deshima_minato__100",
+      "file": "images/pixel/heroines_umekomachi_deshima_minato__100.png",
+      "heightCm": 165,
+      "width": 324,
+      "height": 652,
+      "bytes": 36482,
+      "name": "出島みなと",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
+    },
+    {
+      "masterId": "heroines_umekomachi_hakanabe_mochu__100",
+      "file": "images/pixel/heroines_umekomachi_hakanabe_mochu__100.png",
+      "heightCm": 150,
+      "width": 324,
+      "height": 652,
+      "bytes": 33926,
+      "name": "博鍋もちゅ",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
+    },
+    {
+      "masterId": "heroines_umekomachi_kotoori_mon__100",
+      "file": "images/pixel/heroines_umekomachi_kotoori_mon__100.png",
+      "heightCm": 148,
+      "width": 324,
+      "height": 652,
+      "bytes": 35471,
+      "name": "琴通もん",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
+    },
+    {
+      "masterId": "heroines_umekomachi_honjo_yukari__100",
+      "file": "images/pixel/heroines_umekomachi_honjo_yukari__100.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 34290,
+      "name": "本城ゆかり",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
+    },
+    {
+      "masterId": "heroines_umekomachi_chano_wakana__100",
+      "file": "images/pixel/heroines_umekomachi_chano_wakana__100.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 39785,
+      "name": "茶乃わかな",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
+    },
+    {
+      "masterId": "heroines_umekomachi_matsugae_anko__100",
+      "file": "images/pixel/heroines_umekomachi_matsugae_anko__100.png",
+      "heightCm": 154,
+      "width": 324,
+      "height": 652,
+      "bytes": 41144,
+      "name": "松ヶ枝あんこ",
+      "groupId": "heroines_umekomachi",
+      "groupName": "ウメコマチ"
     }
   ]
 }

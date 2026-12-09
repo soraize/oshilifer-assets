@@ -7273,6 +7273,17 @@
       "name": "真守みゅう",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_sumire_miki__14",
+      "file": "images/pixel/heroines_ilife_sumire_miki__14.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 51336,
+      "name": "純嶺みき",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

@@ -5194,6 +5194,128 @@
       ],
       "formationDate": "2026-11-14",
       "debutDate": "2026-11-25"
+    },
+    {
+      "uuid": "4FC7ECFD-FE93-4255-9D4C-BC1FCDF332E5",
+      "masterId": "heroines_naniwa_noise",
+      "name": "NANIWA NOISE",
+      "isActive": true,
+      "profileURL": "https://jpop.fandom.com/wiki/NANIWA_NOISE",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": null,
+        "twitter": "https://x.com/nanino_official",
+        "instagram": null,
+        "tiktok": "https://www.tiktok.com/@nanino_official",
+        "youtube": null
+      },
+      "formationDate": "2026-12-05",
+      "debutDate": "2026-12-13",
+      "members": [
+        {
+          "uuid": "281E3537-42E8-451E-892D-7297D1EE9D13",
+          "masterId": "heroines_naniwa_noise_dojima_bell",
+          "name": "堂島べる",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#3957FF"
+          ],
+          "birthday": "08-31",
+          "sns": {
+            "twitter": "https://x.com/nanino_bell",
+            "instagram": null,
+            "tiktok": null
+          },
+          "joinDate": "2026-12-06"
+        },
+        {
+          "uuid": "EB403CDB-54A2-4CAD-902E-7E42427F04DE",
+          "masterId": "heroines_naniwa_noise_maizuru_toki",
+          "name": "舞鶴とき",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FF69A8"
+          ],
+          "birthday": null,
+          "sns": {
+            "twitter": "https://x.com/nanino_toki",
+            "instagram": null,
+            "tiktok": null
+          },
+          "joinDate": "2026-12-07"
+        },
+        {
+          "uuid": "2CD4AF36-DF80-4995-9192-3E8B3FD770EB",
+          "masterId": "heroines_naniwa_noise_yoshino_kotoka",
+          "name": "吉野ことか",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#00B050"
+          ],
+          "birthday": null,
+          "sns": {
+            "twitter": "https://x.com/nanino_kotoka",
+            "instagram": null,
+            "tiktok": null
+          },
+          "joinDate": "2026-12-08"
+        },
+        {
+          "uuid": "53016793-3494-4B8F-8EDC-4D0C33F2A73A",
+          "masterId": "heroines_naniwa_noise_namba_minami",
+          "name": "難波みなみ",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#E5434B"
+          ],
+          "birthday": "10-15",
+          "sns": {
+            "twitter": "https://x.com/nanino_minami",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@ilife_minami"
+          },
+          "joinDate": "2026-12-09"
+        },
+        {
+          "uuid": "CA78FF8D-CC2E-4908-A7EC-D99D16AEEE99",
+          "masterId": "heroines_naniwa_noise_konohana_iori",
+          "name": "此花いおり",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FFE53D"
+          ],
+          "birthday": null,
+          "sns": {
+            "twitter": "https://x.com/nanino_iori",
+            "instagram": null,
+            "tiktok": null
+          },
+          "joinDate": "2026-12-10"
+        },
+        {
+          "uuid": "D560DFF1-1CB2-4D1C-A04E-EC60520999AA",
+          "masterId": "heroines_naniwa_noise_kifune_sui",
+          "name": "貴船すい",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFFFF"
+          ],
+          "birthday": null,
+          "sns": {
+            "twitter": "https://x.com/nanino_sui",
+            "instagram": null,
+            "tiktok": null
+          },
+          "joinDate": "2026-12-11"
+        }
+      ]
     }
   ]
 }

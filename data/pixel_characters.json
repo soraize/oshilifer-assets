@@ -7658,6 +7658,17 @@
       "name": "羽雲ろこ",
       "groupId": "heroines_megafon",
       "groupName": "MEGAFON"
+    },
+    {
+      "masterId": "heroines_yakousei_amuse_kotone_furiru__101",
+      "file": "images/pixel/heroines_yakousei_amuse_kotone_furiru__101.png",
+      "heightCm": 157,
+      "width": 324,
+      "height": 652,
+      "bytes": 51616,
+      "name": "琴音ふりる",
+      "groupId": "heroines_yakousei_amuse",
+      "groupName": "夜光性アミューズ"
     }
   ]
 }

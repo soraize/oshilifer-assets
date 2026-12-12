@@ -5314,6 +5314,23 @@
             "tiktok": null
           },
           "joinDate": "2026-12-11"
+        },
+        {
+          "uuid": "94C080A9-6BCE-49EA-AC3B-A3B198C69545",
+          "masterId": "heroines_heroines_kenkyuusei_osaka_kohanai_hao",
+          "name": "伏見はお",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#B171E7"
+          ],
+          "birthday": "10-06",
+          "sns": {
+            "twitter": null,
+            "instagram": null,
+            "tiktok": null
+          },
+          "joinDate": "2026-12-13"
         }
       ]
     }

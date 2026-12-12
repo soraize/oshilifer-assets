@@ -7592,6 +7592,72 @@
       "name": "真守みゅう",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_megafon_hoshino_ami_megafon__100",
+      "file": "images/pixel/heroines_megafon_hoshino_ami_megafon__100.png",
+      "heightCm": 150,
+      "width": 324,
+      "height": 652,
+      "bytes": 42062,
+      "name": "星野あみ",
+      "groupId": "heroines_megafon",
+      "groupName": "MEGAFON"
+    },
+    {
+      "masterId": "heroines_megafon_ramune_iroha__100",
+      "file": "images/pixel/heroines_megafon_ramune_iroha__100.png",
+      "heightCm": 154.3,
+      "width": 324,
+      "height": 652,
+      "bytes": 48062,
+      "name": "明音いろは",
+      "groupId": "heroines_megafon",
+      "groupName": "MEGAFON"
+    },
+    {
+      "masterId": "heroines_megafon_himari_kii__100",
+      "file": "images/pixel/heroines_megafon_himari_kii__100.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 45932,
+      "name": "日陽きい",
+      "groupId": "heroines_megafon",
+      "groupName": "MEGAFON"
+    },
+    {
+      "masterId": "heroines_megafon_koharu_noka__100",
+      "file": "images/pixel/heroines_megafon_koharu_noka__100.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 42608,
+      "name": "小晴のか",
+      "groupId": "heroines_megafon",
+      "groupName": "MEGAFON"
+    },
+    {
+      "masterId": "heroines_megafon_miyashiro_yuki__101",
+      "file": "images/pixel/heroines_megafon_miyashiro_yuki__101.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 44811,
+      "name": "宮代ゆき",
+      "groupId": "heroines_megafon",
+      "groupName": "MEGAFON"
+    },
+    {
+      "masterId": "heroines_megafon_wakumo_roko__100",
+      "file": "images/pixel/heroines_megafon_wakumo_roko__100.png",
+      "heightCm": 154,
+      "width": 324,
+      "height": 652,
+      "bytes": 52708,
+      "name": "羽雲ろこ",
+      "groupId": "heroines_megafon",
+      "groupName": "MEGAFON"
     }
   ]
 }

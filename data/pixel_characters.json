@@ -7673,10 +7673,10 @@
     {
       "masterId": "heroines_naniwa_noise_dojima_bell",
       "file": "images/pixel/heroines_naniwa_noise_dojima_bell.png",
-      "heightCm": 158,
+      "heightCm": 154,
       "width": 324,
       "height": 652,
-      "bytes": 42005,
+      "bytes": 38055,
       "name": "堂島べる",
       "groupId": "heroines_naniwa_noise",
       "groupName": "NANIWA NOISE"
@@ -7684,10 +7684,10 @@
     {
       "masterId": "heroines_naniwa_noise_maizuru_toki",
       "file": "images/pixel/heroines_naniwa_noise_maizuru_toki.png",
-      "heightCm": 158,
+      "heightCm": 155,
       "width": 324,
       "height": 652,
-      "bytes": 47098,
+      "bytes": 44645,
       "name": "舞鶴とき",
       "groupId": "heroines_naniwa_noise",
       "groupName": "NANIWA NOISE"
@@ -7695,10 +7695,10 @@
     {
       "masterId": "heroines_naniwa_noise_yoshino_kotoka",
       "file": "images/pixel/heroines_naniwa_noise_yoshino_kotoka.png",
-      "heightCm": 158,
+      "heightCm": 149,
       "width": 324,
       "height": 652,
-      "bytes": 45291,
+      "bytes": 42504,
       "name": "吉野ことか",
       "groupId": "heroines_naniwa_noise",
       "groupName": "NANIWA NOISE"
@@ -7706,10 +7706,10 @@
     {
       "masterId": "heroines_naniwa_noise_namba_minami",
       "file": "images/pixel/heroines_naniwa_noise_namba_minami.png",
-      "heightCm": 158,
+      "heightCm": 155,
       "width": 324,
       "height": 652,
-      "bytes": 44107,
+      "bytes": 44166,
       "name": "難波みなみ",
       "groupId": "heroines_naniwa_noise",
       "groupName": "NANIWA NOISE"
@@ -7717,10 +7717,10 @@
     {
       "masterId": "heroines_naniwa_noise_konohana_iori",
       "file": "images/pixel/heroines_naniwa_noise_konohana_iori.png",
-      "heightCm": 158,
+      "heightCm": 156,
       "width": 324,
       "height": 652,
-      "bytes": 50401,
+      "bytes": 51009,
       "name": "此花いおり",
       "groupId": "heroines_naniwa_noise",
       "groupName": "NANIWA NOISE"
@@ -7728,10 +7728,10 @@
     {
       "masterId": "heroines_naniwa_noise_kifune_sui",
       "file": "images/pixel/heroines_naniwa_noise_kifune_sui.png",
-      "heightCm": 158,
+      "heightCm": 150,
       "width": 324,
       "height": 652,
-      "bytes": 46377,
+      "bytes": 44104,
       "name": "貴船すい",
       "groupId": "heroines_naniwa_noise",
       "groupName": "NANIWA NOISE"
@@ -7742,7 +7742,7 @@
       "heightCm": 161,
       "width": 324,
       "height": 652,
-      "bytes": 43431,
+      "bytes": 41296,
       "name": "伏見はお",
       "groupId": "heroines_naniwa_noise",
       "groupName": "NANIWA NOISE"

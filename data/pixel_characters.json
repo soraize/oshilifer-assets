@@ -7735,6 +7735,17 @@
       "name": "貴船すい",
       "groupId": "heroines_naniwa_noise",
       "groupName": "NANIWA NOISE"
+    },
+    {
+      "masterId": "heroines_heroines_kenkyuusei_osaka_kohanai_hao__2",
+      "file": "images/pixel/heroines_heroines_kenkyuusei_osaka_kohanai_hao__2.png",
+      "heightCm": 161,
+      "width": 324,
+      "height": 652,
+      "bytes": 43431,
+      "name": "伏見はお",
+      "groupId": "heroines_heroines_kenkyuusei_osaka",
+      "groupName": "ヒロインズ研究生大阪"
     }
   ]
 }

@@ -1356,6 +1356,39 @@
    }
   },
   {
+   "masterId": "heroines_ion_maisen_ekubo",
+   "pixelBytes": 45779,
+   "base": "images/avatar/heroines_ion_maisen_ekubo-base-b896855b.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_maisen_ekubo-eyes_closed-b5706d0d.png",
+      "x": 256,
+      "y": 282
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_maisen_ekubo-eyes_happy-a2a26283.png",
+      "x": 256,
+      "y": 282
+     },
+     {
+      "file": "images/avatar/heroines_ion_maisen_ekubo-mouth_open-83a39d0f.png",
+      "x": 308,
+      "y": 338
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_maisen_ekubo-mouth_open-83a39d0f.png",
+      "x": 308,
+      "y": 338
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ion_nakumo_menma",
    "pixelBytes": 56221,
    "base": "images/avatar/heroines_ion_nakumo_menma-base-d47dc52f.webp",
@@ -1846,6 +1879,237 @@
       "file": "images/avatar/heroines_megafon_wakumo_roko-mouth_open-4d183096.png",
       "x": 340,
       "y": 380
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_nanakorobi_yaoki_eeno_nina",
+   "pixelBytes": 43512,
+   "base": "images/avatar/heroines_nanakorobi_yaoki_eeno_nina-base-13b8cc00.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_eeno_nina-eyes_closed-9179195b.png",
+      "x": 252,
+      "y": 336
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_eeno_nina-eyes_happy-a88c0999.png",
+      "x": 252,
+      "y": 336
+     },
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_eeno_nina-mouth_open-5b092f6a.png",
+      "x": 304,
+      "y": 396
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_eeno_nina-mouth_open-5b092f6a.png",
+      "x": 304,
+      "y": 396
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_nanakorobi_yaoki_hanna_riko",
+   "pixelBytes": 47532,
+   "base": "images/avatar/heroines_nanakorobi_yaoki_hanna_riko-base-d7e3bee0.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_hanna_riko-eyes_closed-f31302fb.png",
+      "x": 238,
+      "y": 292
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_hanna_riko-eyes_happy-447dc487.png",
+      "x": 238,
+      "y": 292
+     },
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_hanna_riko-mouth_open-1522cf79.png",
+      "x": 298,
+      "y": 354
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_hanna_riko-mouth_open-1522cf79.png",
+      "x": 298,
+      "y": 354
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_nanakorobi_yaoki_kumanomi_nimo",
+   "pixelBytes": 39225,
+   "base": "images/avatar/heroines_nanakorobi_yaoki_kumanomi_nimo-base-120563a8.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_kumanomi_nimo-eyes_closed-da4b299b.png",
+      "x": 262,
+      "y": 314
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_kumanomi_nimo-eyes_happy-13ae5e4a.png",
+      "x": 262,
+      "y": 314
+     },
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_kumanomi_nimo-mouth_open-16d51a30.png",
+      "x": 314,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_kumanomi_nimo-mouth_open-16d51a30.png",
+      "x": 314,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_nanakorobi_yaoki_mizuta_mari_heroines",
+   "pixelBytes": 40742,
+   "base": "images/avatar/heroines_nanakorobi_yaoki_mizuta_mari_heroines-base-ac00dd70.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_mizuta_mari_heroines-eyes_closed-3be3b4bb.png",
+      "x": 248,
+      "y": 248
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_mizuta_mari_heroines-eyes_happy-62fa1fd5.png",
+      "x": 248,
+      "y": 248
+     },
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_mizuta_mari_heroines-mouth_open-2612043e.png",
+      "x": 300,
+      "y": 306
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_mizuta_mari_heroines-mouth_open-2612043e.png",
+      "x": 300,
+      "y": 306
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_nanakorobi_yaoki_nagai_shiina",
+   "pixelBytes": 43364,
+   "base": "images/avatar/heroines_nanakorobi_yaoki_nagai_shiina-base-6af944d6.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_nagai_shiina-eyes_closed-5b73a283.png",
+      "x": 262,
+      "y": 360
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_nagai_shiina-eyes_happy-b22ceb67.png",
+      "x": 262,
+      "y": 360
+     },
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_nagai_shiina-mouth_open-d9bf741b.png",
+      "x": 316,
+      "y": 420
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_nagai_shiina-mouth_open-d9bf741b.png",
+      "x": 316,
+      "y": 420
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_nanakorobi_yaoki_setouchi_lemon",
+   "pixelBytes": 43715,
+   "base": "images/avatar/heroines_nanakorobi_yaoki_setouchi_lemon-base-b7887dc3.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_setouchi_lemon-eyes_closed-70449de9.png",
+      "x": 258,
+      "y": 334
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_setouchi_lemon-eyes_happy-3aedda3e.png",
+      "x": 258,
+      "y": 334
+     },
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_setouchi_lemon-mouth_open-9a79b41a.png",
+      "x": 310,
+      "y": 396
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_setouchi_lemon-mouth_open-9a79b41a.png",
+      "x": 310,
+      "y": 396
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_nanakorobi_yaoki_utage_tenka",
+   "pixelBytes": 47602,
+   "base": "images/avatar/heroines_nanakorobi_yaoki_utage_tenka-base-29822880.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_utage_tenka-eyes_closed-8058184a.png",
+      "x": 252,
+      "y": 300
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_utage_tenka-eyes_happy-26f59bc8.png",
+      "x": 252,
+      "y": 300
+     },
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_utage_tenka-mouth_open-0f629774.png",
+      "x": 306,
+      "y": 358
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_utage_tenka-mouth_open-0f629774.png",
+      "x": 306,
+      "y": 358
      }
     ]
    }

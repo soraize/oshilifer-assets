@@ -3,6 +3,138 @@
  "note": "アバター（推しが立つ画面）の表情とゆれの設定。無い推しは、共通の弱いゆれ・表情なし。pixel-originals/tools/build_avatars.py で作る。",
  "avatars": [
   {
+   "masterId": "heroines_dress_code_hayasaka_wamu",
+   "pixelBytes": 42454,
+   "base": "images/avatar/heroines_dress_code_hayasaka_wamu-base-b2f1de37.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_hayasaka_wamu-eyes_closed-ac68fae4.png",
+      "x": 244,
+      "y": 304
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_hayasaka_wamu-eyes_happy-24b0dba1.png",
+      "x": 244,
+      "y": 304
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_hayasaka_wamu-mouth_open-23f952b8.png",
+      "x": 298,
+      "y": 362
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_hayasaka_wamu-mouth_open-23f952b8.png",
+      "x": 298,
+      "y": 362
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_dress_code_momomiya_mimo",
+   "pixelBytes": 52851,
+   "base": "images/avatar/heroines_dress_code_momomiya_mimo-base-569c5192.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo-eyes_closed-618ef022.png",
+      "x": 234,
+      "y": 328
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo-eyes_happy-50e50b58.png",
+      "x": 234,
+      "y": 328
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo-mouth_open-d0ee4dcf.png",
+      "x": 284,
+      "y": 386
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo-mouth_open-d0ee4dcf.png",
+      "x": 284,
+      "y": 386
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_dress_code_otogi_rilum",
+   "pixelBytes": 46977,
+   "base": "images/avatar/heroines_dress_code_otogi_rilum-base-2e3b93fd.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum-eyes_closed-90c21aff.png",
+      "x": 256,
+      "y": 316
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum-eyes_happy-ccf25f42.png",
+      "x": 256,
+      "y": 316
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum-mouth_open-f954f220.png",
+      "x": 312,
+      "y": 374
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum-mouth_open-f954f220.png",
+      "x": 312,
+      "y": 374
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_dress_code_tsukino_anon",
+   "pixelBytes": 52733,
+   "base": "images/avatar/heroines_dress_code_tsukino_anon-base-c1ea0f56.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_tsukino_anon-eyes_closed-141b9c20.png",
+      "x": 244,
+      "y": 292
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_tsukino_anon-eyes_happy-adbd8735.png",
+      "x": 244,
+      "y": 292
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_tsukino_anon-mouth_open-43cd6044.png",
+      "x": 296,
+      "y": 348
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_tsukino_anon-mouth_open-43cd6044.png",
+      "x": 296,
+      "y": 348
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_gagapiero_akitsuki_emu",
    "pixelBytes": 46217,
    "base": "images/avatar/heroines_gagapiero_akitsuki_emu-base-c64a5f63.webp",

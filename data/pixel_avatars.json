@@ -4731,6 +4731,270 @@
    }
   },
   {
+   "masterId": "heroines_tenrin_amane_yua",
+   "pixelBytes": 44456,
+   "base": "images/avatar/heroines_tenrin_amane_yua-base-bf648d28.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_amane_yua-eyes_closed-fca8f1d8.png",
+      "x": 248,
+      "y": 270
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_amane_yua-eyes_happy-5beb9b67.png",
+      "x": 248,
+      "y": 270
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_amane_yua-mouth_open-9f4fdf6c.png",
+      "x": 312,
+      "y": 330
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_amane_yua-mouth_open-9f4fdf6c.png",
+      "x": 312,
+      "y": 330
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_kasumi_ageha",
+   "pixelBytes": 45068,
+   "base": "images/avatar/heroines_tenrin_kasumi_ageha-base-8e58556d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha-eyes_closed-6b24d2d0.png",
+      "x": 274,
+      "y": 302
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha-eyes_happy-268d3a6a.png",
+      "x": 274,
+      "y": 302
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha-mouth_open-9b8c5a67.png",
+      "x": 326,
+      "y": 356
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha-mouth_open-9b8c5a67.png",
+      "x": 326,
+      "y": 356
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_nanase_nico",
+   "pixelBytes": 40889,
+   "base": "images/avatar/heroines_tenrin_nanase_nico-base-6f8d5ed8.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_nanase_nico-eyes_closed-216a21f7.png",
+      "x": 250,
+      "y": 330
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_nanase_nico-eyes_happy-bbb75ec0.png",
+      "x": 250,
+      "y": 330
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_nanase_nico-mouth_open-d78dcc5b.png",
+      "x": 302,
+      "y": 386
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_nanase_nico-mouth_open-d78dcc5b.png",
+      "x": 302,
+      "y": 386
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_no_more_chacha",
+   "pixelBytes": 52495,
+   "base": "images/avatar/heroines_tenrin_no_more_chacha-base-d0543ad4.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_no_more_chacha-eyes_closed-9bcbaa9e.png",
+      "x": 234,
+      "y": 354
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_no_more_chacha-eyes_happy-4b1fc8de.png",
+      "x": 234,
+      "y": 354
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_no_more_chacha-mouth_open-ce4873e4.png",
+      "x": 296,
+      "y": 414
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_no_more_chacha-mouth_open-ce4873e4.png",
+      "x": 296,
+      "y": 414
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_otose_alto",
+   "pixelBytes": 46665,
+   "base": "images/avatar/heroines_tenrin_otose_alto-base-9433d861.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_otose_alto-eyes_closed-beaabd3e.png",
+      "x": 262,
+      "y": 224
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_otose_alto-eyes_happy-8a2b93d5.png",
+      "x": 262,
+      "y": 224
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_otose_alto-mouth_open-36b6d58b.png",
+      "x": 314,
+      "y": 280
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_otose_alto-mouth_open-36b6d58b.png",
+      "x": 314,
+      "y": 280
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_renge_urara",
+   "pixelBytes": 44547,
+   "base": "images/avatar/heroines_tenrin_renge_urara-base-e8bf102a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_renge_urara-eyes_closed-5d98e256.png",
+      "x": 302,
+      "y": 320
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_renge_urara-eyes_happy-0210396f.png",
+      "x": 302,
+      "y": 320
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_renge_urara-mouth_open-60e8aa9f.png",
+      "x": 358,
+      "y": 382
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_renge_urara-mouth_open-60e8aa9f.png",
+      "x": 358,
+      "y": 382
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_shirasu_ayan",
+   "pixelBytes": 45911,
+   "base": "images/avatar/heroines_tenrin_shirasu_ayan-base-af25f02a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_shirasu_ayan-eyes_closed-aeead500.png",
+      "x": 300,
+      "y": 274
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_shirasu_ayan-eyes_happy-a3cdec78.png",
+      "x": 300,
+      "y": 274
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_shirasu_ayan-mouth_open-a25a0fec.png",
+      "x": 352,
+      "y": 330
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_shirasu_ayan-mouth_open-a25a0fec.png",
+      "x": 352,
+      "y": 330
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_tokino_now",
+   "pixelBytes": 41941,
+   "base": "images/avatar/heroines_tenrin_tokino_now-base-955e418d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_tokino_now-eyes_closed-0aafb871.png",
+      "x": 266,
+      "y": 278
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_tokino_now-eyes_happy-675164ea.png",
+      "x": 266,
+      "y": 278
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_tokino_now-mouth_open-4b51326c.png",
+      "x": 322,
+      "y": 332
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_tokino_now-mouth_open-4b51326c.png",
+      "x": 322,
+      "y": 332
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_tenshinranman_ebihara_ten_heroines",
    "pixelBytes": 49478,
    "base": "images/avatar/heroines_tenshinranman_ebihara_ten_heroines-base-2fb4c477.webp",

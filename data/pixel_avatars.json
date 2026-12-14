@@ -1950,6 +1950,138 @@
    }
   },
   {
+   "masterId": "heroines_ill_aoi_kanau",
+   "pixelBytes": 38972,
+   "base": "images/avatar/heroines_ill_aoi_kanau-base-4903cf2c.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ill_aoi_kanau-eyes_closed-22df1f65.png",
+      "x": 268,
+      "y": 278
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ill_aoi_kanau-eyes_happy-67e30c93.png",
+      "x": 268,
+      "y": 278
+     },
+     {
+      "file": "images/avatar/heroines_ill_aoi_kanau-mouth_open-9b6729b8.png",
+      "x": 318,
+      "y": 332
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ill_aoi_kanau-mouth_open-9b6729b8.png",
+      "x": 318,
+      "y": 332
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ill_mori_marimo",
+   "pixelBytes": 42913,
+   "base": "images/avatar/heroines_ill_mori_marimo-base-09c27d33.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ill_mori_marimo-eyes_closed-723a4d5d.png",
+      "x": 270,
+      "y": 240
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ill_mori_marimo-eyes_happy-f6e259e5.png",
+      "x": 270,
+      "y": 240
+     },
+     {
+      "file": "images/avatar/heroines_ill_mori_marimo-mouth_open-7873da6e.png",
+      "x": 320,
+      "y": 300
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ill_mori_marimo-mouth_open-7873da6e.png",
+      "x": 320,
+      "y": 300
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ill_shikino_shiki",
+   "pixelBytes": 44155,
+   "base": "images/avatar/heroines_ill_shikino_shiki-base-2a0f93b5.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ill_shikino_shiki-eyes_closed-2d9a6b84.png",
+      "x": 208,
+      "y": 292
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ill_shikino_shiki-eyes_happy-64e9f411.png",
+      "x": 208,
+      "y": 292
+     },
+     {
+      "file": "images/avatar/heroines_ill_shikino_shiki-mouth_open-c3859840.png",
+      "x": 258,
+      "y": 350
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ill_shikino_shiki-mouth_open-c3859840.png",
+      "x": 258,
+      "y": 350
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ill_shirayuki_himeno",
+   "pixelBytes": 47426,
+   "base": "images/avatar/heroines_ill_shirayuki_himeno-base-99efeb8f.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ill_shirayuki_himeno-eyes_closed-3403e1c9.png",
+      "x": 274,
+      "y": 246
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ill_shirayuki_himeno-eyes_happy-9626e43e.png",
+      "x": 274,
+      "y": 246
+     },
+     {
+      "file": "images/avatar/heroines_ill_shirayuki_himeno-mouth_open-64d9d935.png",
+      "x": 330,
+      "y": 306
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ill_shirayuki_himeno-mouth_open-64d9d935.png",
+      "x": 330,
+      "y": 306
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_imin_akane_latte",
    "pixelBytes": 50294,
    "base": "images/avatar/heroines_imin_akane_latte-base-cc6fb4ec.webp",

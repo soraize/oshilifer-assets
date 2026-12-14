@@ -1950,6 +1950,138 @@
    }
   },
   {
+   "masterId": "heroines_ladybaby_kanrei_mia",
+   "pixelBytes": 42194,
+   "base": "images/avatar/heroines_ladybaby_kanrei_mia-base-2d4bc00f.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ladybaby_kanrei_mia-eyes_closed-86fcb197.png",
+      "x": 258,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ladybaby_kanrei_mia-eyes_happy-598d60bf.png",
+      "x": 258,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/heroines_ladybaby_kanrei_mia-mouth_open-0aadbc4e.png",
+      "x": 308,
+      "y": 370
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ladybaby_kanrei_mia-mouth_open-0aadbc4e.png",
+      "x": 308,
+      "y": 370
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ladybaby_kurusaki_sena",
+   "pixelBytes": 42879,
+   "base": "images/avatar/heroines_ladybaby_kurusaki_sena-base-50bd9fe4.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ladybaby_kurusaki_sena-eyes_closed-983c1d36.png",
+      "x": 290,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ladybaby_kurusaki_sena-eyes_happy-33899664.png",
+      "x": 290,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/heroines_ladybaby_kurusaki_sena-mouth_open-7a08754a.png",
+      "x": 344,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ladybaby_kurusaki_sena-mouth_open-7a08754a.png",
+      "x": 344,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ladybaby_ochi_kino",
+   "pixelBytes": 49692,
+   "base": "images/avatar/heroines_ladybaby_ochi_kino-base-a28f5086.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ladybaby_ochi_kino-eyes_closed-4d0f4814.png",
+      "x": 226,
+      "y": 292
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ladybaby_ochi_kino-eyes_happy-ccba455d.png",
+      "x": 226,
+      "y": 292
+     },
+     {
+      "file": "images/avatar/heroines_ladybaby_ochi_kino-mouth_open-280b27f5.png",
+      "x": 282,
+      "y": 352
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ladybaby_ochi_kino-mouth_open-280b27f5.png",
+      "x": 282,
+      "y": 352
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ladybaby_tsukimachi_ei",
+   "pixelBytes": 40564,
+   "base": "images/avatar/heroines_ladybaby_tsukimachi_ei-base-0c042127.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ladybaby_tsukimachi_ei-eyes_closed-5ad43929.png",
+      "x": 272,
+      "y": 200
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ladybaby_tsukimachi_ei-eyes_happy-d08e8db5.png",
+      "x": 272,
+      "y": 200
+     },
+     {
+      "file": "images/avatar/heroines_ladybaby_tsukimachi_ei-mouth_open-8c0364cb.png",
+      "x": 318,
+      "y": 270
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ladybaby_tsukimachi_ei-mouth_open-8c0364cb.png",
+      "x": 318,
+      "y": 270
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_last_scene_amo_shiori",
    "pixelBytes": 45522,
    "base": "images/avatar/heroines_last_scene_amo_shiori-base-eafceea9.webp",

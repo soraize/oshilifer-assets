@@ -234,6 +234,237 @@
    }
   },
   {
+   "masterId": "heroines_calandres_asumi_maaya",
+   "pixelBytes": 42621,
+   "base": "images/avatar/heroines_calandres_asumi_maaya-base-58124bec.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_asumi_maaya-eyes_closed-2990bbf7.png",
+      "x": 294,
+      "y": 294
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_asumi_maaya-eyes_happy-a08e5f54.png",
+      "x": 294,
+      "y": 294
+     },
+     {
+      "file": "images/avatar/heroines_calandres_asumi_maaya-mouth_open-4733f7b5.png",
+      "x": 346,
+      "y": 352
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_asumi_maaya-mouth_open-4733f7b5.png",
+      "x": 346,
+      "y": 352
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_calandres_fujimura_ayame",
+   "pixelBytes": 41626,
+   "base": "images/avatar/heroines_calandres_fujimura_ayame-base-2c4b8f2f.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_fujimura_ayame-eyes_closed-11ef0a8e.png",
+      "x": 240,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_fujimura_ayame-eyes_happy-0bb605d8.png",
+      "x": 240,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/heroines_calandres_fujimura_ayame-mouth_open-56f1ff1c.png",
+      "x": 294,
+      "y": 366
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_fujimura_ayame-mouth_open-56f1ff1c.png",
+      "x": 294,
+      "y": 366
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_calandres_kujo_asuna",
+   "pixelBytes": 46812,
+   "base": "images/avatar/heroines_calandres_kujo_asuna-base-5cdd2114.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_kujo_asuna-eyes_closed-f077c594.png",
+      "x": 278,
+      "y": 288
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_kujo_asuna-eyes_happy-6014fe5a.png",
+      "x": 278,
+      "y": 288
+     },
+     {
+      "file": "images/avatar/heroines_calandres_kujo_asuna-mouth_open-ab4ea34d.png",
+      "x": 330,
+      "y": 344
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_kujo_asuna-mouth_open-ab4ea34d.png",
+      "x": 330,
+      "y": 344
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_calandres_lime_neo",
+   "pixelBytes": 41315,
+   "base": "images/avatar/heroines_calandres_lime_neo-base-6145c226.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_lime_neo-eyes_closed-94c63d0f.png",
+      "x": 232,
+      "y": 310
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_lime_neo-eyes_happy-1a0e3c7f.png",
+      "x": 232,
+      "y": 310
+     },
+     {
+      "file": "images/avatar/heroines_calandres_lime_neo-mouth_open-62026565.png",
+      "x": 282,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_lime_neo-mouth_open-62026565.png",
+      "x": 282,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_calandres_miyamoto_mii",
+   "pixelBytes": 51552,
+   "base": "images/avatar/heroines_calandres_miyamoto_mii-base-02bc12af.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_miyamoto_mii-eyes_closed-bbde36fc.png",
+      "x": 288,
+      "y": 292
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_miyamoto_mii-eyes_happy-48e51637.png",
+      "x": 288,
+      "y": 292
+     },
+     {
+      "file": "images/avatar/heroines_calandres_miyamoto_mii-mouth_open-a87ece5e.png",
+      "x": 350,
+      "y": 362
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_miyamoto_mii-mouth_open-a87ece5e.png",
+      "x": 350,
+      "y": 362
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_calandres_moegi_ririna",
+   "pixelBytes": 48904,
+   "base": "images/avatar/heroines_calandres_moegi_ririna-base-2426def2.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_moegi_ririna-eyes_closed-2b55ca8b.png",
+      "x": 252,
+      "y": 300
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_moegi_ririna-eyes_happy-6a17e79a.png",
+      "x": 252,
+      "y": 300
+     },
+     {
+      "file": "images/avatar/heroines_calandres_moegi_ririna-mouth_open-ed56d63b.png",
+      "x": 302,
+      "y": 356
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_moegi_ririna-mouth_open-ed56d63b.png",
+      "x": 302,
+      "y": 356
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_calandres_yumeha_ruru",
+   "pixelBytes": 48750,
+   "base": "images/avatar/heroines_calandres_yumeha_ruru-base-0a70d7af.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_yumeha_ruru-eyes_closed-675c2724.png",
+      "x": 284,
+      "y": 298
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_yumeha_ruru-eyes_happy-60596c6c.png",
+      "x": 284,
+      "y": 298
+     },
+     {
+      "file": "images/avatar/heroines_calandres_yumeha_ruru-mouth_open-bd4e1f1c.png",
+      "x": 334,
+      "y": 352
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_yumeha_ruru-mouth_open-bd4e1f1c.png",
+      "x": 334,
+      "y": 352
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_chula_ameiro_ringo",
    "pixelBytes": 48431,
    "base": "images/avatar/heroines_chula_ameiro_ringo-base-9f5212f0.webp",

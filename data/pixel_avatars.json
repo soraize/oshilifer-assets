@@ -1092,6 +1092,171 @@
    }
   },
   {
+   "masterId": "heroines_last_scene_amo_shiori",
+   "pixelBytes": 45522,
+   "base": "images/avatar/heroines_last_scene_amo_shiori-base-eafceea9.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori-eyes_closed-6111bf0f.png",
+      "x": 282,
+      "y": 320
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori-eyes_happy-94348984.png",
+      "x": 282,
+      "y": 320
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori-mouth_open-c0e71ab1.png",
+      "x": 332,
+      "y": 380
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori-mouth_open-c0e71ab1.png",
+      "x": 332,
+      "y": 380
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_ayano_mona",
+   "pixelBytes": 38234,
+   "base": "images/avatar/heroines_last_scene_ayano_mona-base-90f1504a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_ayano_mona-eyes_closed-deb5809e.png",
+      "x": 248,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_ayano_mona-eyes_happy-ff8116ff.png",
+      "x": 248,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_ayano_mona-mouth_open-2eb8a0de.png",
+      "x": 298,
+      "y": 370
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_ayano_mona-mouth_open-2eb8a0de.png",
+      "x": 298,
+      "y": 370
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_koga_mirei",
+   "pixelBytes": 46015,
+   "base": "images/avatar/heroines_last_scene_koga_mirei-base-aaad44c2.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei-eyes_closed-a56ba39a.png",
+      "x": 248,
+      "y": 336
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei-eyes_happy-c785c8fd.png",
+      "x": 248,
+      "y": 336
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei-mouth_open-0c7d4839.png",
+      "x": 300,
+      "y": 394
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei-mouth_open-0c7d4839.png",
+      "x": 300,
+      "y": 394
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_misora_yun",
+   "pixelBytes": 40234,
+   "base": "images/avatar/heroines_last_scene_misora_yun-base-5f6ab627.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_misora_yun-eyes_closed-c7fe1c2a.png",
+      "x": 244,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_misora_yun-eyes_happy-75660acf.png",
+      "x": 244,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_misora_yun-mouth_open-c558f43b.png",
+      "x": 294,
+      "y": 364
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_misora_yun-mouth_open-c558f43b.png",
+      "x": 294,
+      "y": 364
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_yuzuki_ichika",
+   "pixelBytes": 43442,
+   "base": "images/avatar/heroines_last_scene_yuzuki_ichika-base-ec8db3c1.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_yuzuki_ichika-eyes_closed-0471d875.png",
+      "x": 246,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_yuzuki_ichika-eyes_happy-1d9606c5.png",
+      "x": 246,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_yuzuki_ichika-mouth_open-5156d62a.png",
+      "x": 294,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_yuzuki_ichika-mouth_open-5156d62a.png",
+      "x": 294,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_megafon_himari_kii",
    "pixelBytes": 45183,
    "base": "images/avatar/heroines_megafon_himari_kii-base-67efae60.webp",

@@ -3,6 +3,138 @@
  "note": "アバター（推しが立つ画面）の表情とゆれの設定。無い推しは、共通の弱いゆれ・表情なし。pixel-originals/tools/build_avatars.py で作る。",
  "avatars": [
   {
+   "masterId": "heroines_adamlilith_miki_ray",
+   "pixelBytes": 46174,
+   "base": "images/avatar/heroines_adamlilith_miki_ray-base-3ed1129d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray-eyes_closed-c508ce7d.png",
+      "x": 240,
+      "y": 268
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray-eyes_happy-7fea0c54.png",
+      "x": 240,
+      "y": 268
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray-mouth_open-e7deaa82.png",
+      "x": 296,
+      "y": 326
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray-mouth_open-e7deaa82.png",
+      "x": 296,
+      "y": 326
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_adamlilith_miyako_yuna",
+   "pixelBytes": 55250,
+   "base": "images/avatar/heroines_adamlilith_miyako_yuna-base-c55aa6aa.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna-eyes_closed-314089e3.png",
+      "x": 186,
+      "y": 220
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna-eyes_happy-dcc258e7.png",
+      "x": 186,
+      "y": 220
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna-mouth_open-91f82766.png",
+      "x": 242,
+      "y": 282
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna-mouth_open-91f82766.png",
+      "x": 242,
+      "y": 282
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_adamlilith_otoha_rizu",
+   "pixelBytes": 43696,
+   "base": "images/avatar/heroines_adamlilith_otoha_rizu-base-b1b78e66.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu-eyes_closed-5a63789c.png",
+      "x": 258,
+      "y": 348
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu-eyes_happy-8bddfdc2.png",
+      "x": 258,
+      "y": 348
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu-mouth_open-7eea51bd.png",
+      "x": 308,
+      "y": 402
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu-mouth_open-7eea51bd.png",
+      "x": 308,
+      "y": 402
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_adamlilith_yayoi_yamu",
+   "pixelBytes": 55428,
+   "base": "images/avatar/heroines_adamlilith_yayoi_yamu-base-4d63d720.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu-eyes_closed-0df3f25a.png",
+      "x": 246,
+      "y": 302
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu-eyes_happy-fb220af7.png",
+      "x": 246,
+      "y": 302
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu-mouth_open-b3a4aa2f.png",
+      "x": 300,
+      "y": 362
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu-mouth_open-b3a4aa2f.png",
+      "x": 300,
+      "y": 362
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_akishibu_project_amakawa_hotaru",
    "pixelBytes": 49232,
    "base": "images/avatar/heroines_akishibu_project_amakawa_hotaru-base-ff508806.webp",

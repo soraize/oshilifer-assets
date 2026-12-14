@@ -564,6 +564,237 @@
    }
   },
   {
+   "masterId": "heroines_ion_hakane_kono",
+   "pixelBytes": 44879,
+   "base": "images/avatar/heroines_ion_hakane_kono-base-2eb736d3.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_hakane_kono-eyes_closed-9d8641ee.png",
+      "x": 242,
+      "y": 314
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_hakane_kono-eyes_happy-6763ebba.png",
+      "x": 242,
+      "y": 314
+     },
+     {
+      "file": "images/avatar/heroines_ion_hakane_kono-mouth_open-202ffe0e.png",
+      "x": 294,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_hakane_kono-mouth_open-202ffe0e.png",
+      "x": 294,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_hanamaru_peco",
+   "pixelBytes": 48846,
+   "base": "images/avatar/heroines_ion_hanamaru_peco-base-b951e477.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_hanamaru_peco-eyes_closed-1f563a66.png",
+      "x": 210,
+      "y": 310
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_hanamaru_peco-eyes_happy-27bf97a2.png",
+      "x": 210,
+      "y": 310
+     },
+     {
+      "file": "images/avatar/heroines_ion_hanamaru_peco-mouth_open-e092457c.png",
+      "x": 270,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_hanamaru_peco-mouth_open-e092457c.png",
+      "x": 270,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_kaguya_kurara",
+   "pixelBytes": 49013,
+   "base": "images/avatar/heroines_ion_kaguya_kurara-base-3e6527c2.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_kaguya_kurara-eyes_closed-10bc67af.png",
+      "x": 250,
+      "y": 336
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_kaguya_kurara-eyes_happy-b24ec8e3.png",
+      "x": 250,
+      "y": 336
+     },
+     {
+      "file": "images/avatar/heroines_ion_kaguya_kurara-mouth_open-b999ca3d.png",
+      "x": 302,
+      "y": 396
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_kaguya_kurara-mouth_open-b999ca3d.png",
+      "x": 302,
+      "y": 396
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_kohina_little",
+   "pixelBytes": 43225,
+   "base": "images/avatar/heroines_ion_kohina_little-base-eda9ffec.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_kohina_little-eyes_closed-c378c3a1.png",
+      "x": 256,
+      "y": 374
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_kohina_little-eyes_happy-89f32756.png",
+      "x": 256,
+      "y": 374
+     },
+     {
+      "file": "images/avatar/heroines_ion_kohina_little-mouth_open-fe982c59.png",
+      "x": 308,
+      "y": 430
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_kohina_little-mouth_open-fe982c59.png",
+      "x": 308,
+      "y": 430
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_kurisu_mugi",
+   "pixelBytes": 44596,
+   "base": "images/avatar/heroines_ion_kurisu_mugi-base-f938b179.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_kurisu_mugi-eyes_closed-89971a36.png",
+      "x": 278,
+      "y": 314
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_kurisu_mugi-eyes_happy-6816a453.png",
+      "x": 278,
+      "y": 314
+     },
+     {
+      "file": "images/avatar/heroines_ion_kurisu_mugi-mouth_open-cdd32456.png",
+      "x": 334,
+      "y": 374
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_kurisu_mugi-mouth_open-cdd32456.png",
+      "x": 334,
+      "y": 374
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_nakumo_menma",
+   "pixelBytes": 56221,
+   "base": "images/avatar/heroines_ion_nakumo_menma-base-d47dc52f.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_nakumo_menma-eyes_closed-267e6b34.png",
+      "x": 220,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_nakumo_menma-eyes_happy-b03c4d6a.png",
+      "x": 220,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/heroines_ion_nakumo_menma-mouth_open-8bab0705.png",
+      "x": 274,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_nakumo_menma-mouth_open-8bab0705.png",
+      "x": 274,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_suzumiya_rise",
+   "pixelBytes": 47473,
+   "base": "images/avatar/heroines_ion_suzumiya_rise-base-a807856f.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_suzumiya_rise-eyes_closed-e47e77f7.png",
+      "x": 256,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_suzumiya_rise-eyes_happy-78e56360.png",
+      "x": 256,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/heroines_ion_suzumiya_rise-mouth_open-9b6afb84.png",
+      "x": 304,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_suzumiya_rise-mouth_open-9b6afb84.png",
+      "x": 304,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ion_tomari_kuria",
    "pixelBytes": 54558,
    "base": "images/avatar/heroines_ion_tomari_kuria-base-a0ec95bc.webp",
@@ -592,6 +823,39 @@
       "file": "images/avatar/heroines_ion_tomari_kuria-mouth_open-405193b1.png",
       "x": 298,
       "y": 254
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_uno_yuri",
+   "pixelBytes": 52298,
+   "base": "images/avatar/heroines_ion_uno_yuri-base-decf2785.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri-eyes_closed-9fb9d94d.png",
+      "x": 260,
+      "y": 322
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri-eyes_happy-8daacb0c.png",
+      "x": 260,
+      "y": 322
+     },
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri-mouth_open-500e0295.png",
+      "x": 308,
+      "y": 376
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri-mouth_open-500e0295.png",
+      "x": 308,
+      "y": 376
      }
     ]
    }

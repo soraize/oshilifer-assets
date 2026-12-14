@@ -3,6 +3,237 @@
  "note": "アバター（推しが立つ画面）の表情とゆれの設定。無い推しは、共通の弱いゆれ・表情なし。pixel-originals/tools/build_avatars.py で作る。",
  "avatars": [
   {
+   "masterId": "heroines_akishibu_project_amakawa_hotaru",
+   "pixelBytes": 49232,
+   "base": "images/avatar/heroines_akishibu_project_amakawa_hotaru-base-ff508806.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_amakawa_hotaru-eyes_closed-76741b99.png",
+      "x": 286,
+      "y": 294
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_amakawa_hotaru-eyes_happy-87704d70.png",
+      "x": 286,
+      "y": 294
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_amakawa_hotaru-mouth_open-5a5152c7.png",
+      "x": 336,
+      "y": 350
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_amakawa_hotaru-mouth_open-5a5152c7.png",
+      "x": 336,
+      "y": 350
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_akishibu_project_aoi_fuu_akishibu_project",
+   "pixelBytes": 44862,
+   "base": "images/avatar/heroines_akishibu_project_aoi_fuu_akishibu_project-base-298b2372.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_aoi_fuu_akishibu_project-eyes_closed-eee83963.png",
+      "x": 276,
+      "y": 302
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_aoi_fuu_akishibu_project-eyes_happy-96ce6bc3.png",
+      "x": 276,
+      "y": 302
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_aoi_fuu_akishibu_project-mouth_open-bed3c779.png",
+      "x": 328,
+      "y": 358
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_aoi_fuu_akishibu_project-mouth_open-bed3c779.png",
+      "x": 328,
+      "y": 358
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_akishibu_project_kisaragi_nana",
+   "pixelBytes": 54846,
+   "base": "images/avatar/heroines_akishibu_project_kisaragi_nana-base-d029400a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kisaragi_nana-eyes_closed-d52e09cf.png",
+      "x": 242,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kisaragi_nana-eyes_happy-72029973.png",
+      "x": 242,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_kisaragi_nana-mouth_open-c3481d7b.png",
+      "x": 298,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kisaragi_nana-mouth_open-c3481d7b.png",
+      "x": 298,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_akishibu_project_kiyomi_run",
+   "pixelBytes": 55907,
+   "base": "images/avatar/heroines_akishibu_project_kiyomi_run-base-6b8a1bbb.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kiyomi_run-eyes_closed-ac878804.png",
+      "x": 236,
+      "y": 324
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kiyomi_run-eyes_happy-5b15e961.png",
+      "x": 236,
+      "y": 324
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_kiyomi_run-mouth_open-c9a0119f.png",
+      "x": 292,
+      "y": 380
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kiyomi_run-mouth_open-c9a0119f.png",
+      "x": 292,
+      "y": 380
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_akishibu_project_matsui_rana",
+   "pixelBytes": 52857,
+   "base": "images/avatar/heroines_akishibu_project_matsui_rana-base-1ba810fa.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_matsui_rana-eyes_closed-bf6f6bb1.png",
+      "x": 252,
+      "y": 290
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_matsui_rana-eyes_happy-05ced950.png",
+      "x": 252,
+      "y": 290
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_matsui_rana-mouth_open-4b8aec2a.png",
+      "x": 302,
+      "y": 346
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_matsui_rana-mouth_open-4b8aec2a.png",
+      "x": 302,
+      "y": 346
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_akishibu_project_mikoto_manami",
+   "pixelBytes": 52126,
+   "base": "images/avatar/heroines_akishibu_project_mikoto_manami-base-208e7767.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_mikoto_manami-eyes_closed-1be38755.png",
+      "x": 246,
+      "y": 242
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_mikoto_manami-eyes_happy-b4b954f9.png",
+      "x": 246,
+      "y": 242
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_mikoto_manami-mouth_open-c5698853.png",
+      "x": 302,
+      "y": 298
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_mikoto_manami-mouth_open-c5698853.png",
+      "x": 302,
+      "y": 298
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_akishibu_project_yumesaki_arisa",
+   "pixelBytes": 50397,
+   "base": "images/avatar/heroines_akishibu_project_yumesaki_arisa-base-470c600d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_yumesaki_arisa-eyes_closed-431ca91f.png",
+      "x": 246,
+      "y": 326
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_yumesaki_arisa-eyes_happy-2ce48e47.png",
+      "x": 246,
+      "y": 326
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_yumesaki_arisa-mouth_open-9a3ea621.png",
+      "x": 298,
+      "y": 380
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_yumesaki_arisa-mouth_open-9a3ea621.png",
+      "x": 298,
+      "y": 380
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_chula_ameiro_ringo",
    "pixelBytes": 48431,
    "base": "images/avatar/heroines_chula_ameiro_ringo-base-9f5212f0.webp",

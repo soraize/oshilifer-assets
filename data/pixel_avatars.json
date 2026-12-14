@@ -1,0 +1,147 @@
+{
+ "version": 1,
+ "note": "アバター（推しが立つ画面）の表情とゆれの設定。無い推しは、共通の弱いゆれ・表情なし。pixel-originals/tools/build_avatars.py で作る。",
+ "avatars": [
+  {
+   "masterId": "heroines_ponkotsu_konpo_norimaki_uni",
+   "pixelBytes": 45907,
+   "base": "images/avatar/heroines_ponkotsu_konpo_norimaki_uni-base-fab5ccee.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ponkotsu_konpo_norimaki_uni-eyes_closed-9a709995.png",
+      "x": 272,
+      "y": 336
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ponkotsu_konpo_norimaki_uni-eyes_happy-52a030a9.png",
+      "x": 272,
+      "y": 336
+     },
+     {
+      "file": "images/avatar/heroines_ponkotsu_konpo_norimaki_uni-mouth_open-3ac586dd.png",
+      "x": 320,
+      "y": 392
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ponkotsu_konpo_norimaki_uni-mouth_open-3ac586dd.png",
+      "x": 320,
+      "y": 392
+     }
+    ]
+   },
+   "rig": {
+    "centerOffset": 0.0185,
+    "neck": 0.7333,
+    "masks": [
+     [
+      -0.0643,
+      0.6585,
+      0.0317,
+      0.0511
+     ],
+     [
+      0.0766,
+      0.6585,
+      0.0317,
+      0.0511
+     ],
+     [
+      -0.1083,
+      0.7421,
+      0.0229,
+      0.0546
+     ]
+    ],
+    "amounts": [
+     0.0053,
+     0.0053,
+     0.004
+    ],
+    "hem": [
+     0.5484,
+     0.4648,
+     0.4428,
+     0.4032
+    ],
+    "hemAmount": 1
+   }
+  },
+  {
+   "masterId": "heroines_ponkotsu_konpo_norimaki_uni__100",
+   "rig": {
+    "centerOffset": 0,
+    "neck": 0.6333,
+    "masks": [
+     [
+      -0.1096,
+      0.9645,
+      0.0591,
+      0.0434
+     ],
+     [
+      0.1136,
+      0.9645,
+      0.0591,
+      0.0434
+     ],
+     [
+      -0.0781,
+      0.4519,
+      0.0284,
+      0.0868
+     ]
+    ],
+    "amounts": [
+     0.0039,
+     0.0039,
+     0.0024
+    ],
+    "hemAmount": 0
+   }
+  },
+  {
+   "masterId": "heroines_ponkotsu_konpo_norimaki_uni__2",
+   "rig": {
+    "centerOffset": 0.0009,
+    "neck": 0.7538,
+    "masks": [
+     [
+      -0.1307,
+      0.6071,
+      0.0373,
+      0.0844
+     ],
+     [
+      0.1218,
+      0.5982,
+      0.0302,
+      0.08
+     ],
+     [
+      0,
+      0.6827,
+      0.1333,
+      0.0533
+     ]
+    ],
+    "amounts": [
+     0.0071,
+     0.0071,
+     0.0018
+    ],
+    "hem": [
+     0.4916,
+     0.3671,
+     0.3564,
+     0.3271
+    ],
+    "hemAmount": 1
+   }
+  }
+ ]
+}

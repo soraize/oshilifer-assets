@@ -630,6 +630,171 @@
    }
   },
   {
+   "masterId": "heroines_haruka_echo_amamiya_ruri",
+   "pixelBytes": 32125,
+   "base": "images/avatar/heroines_haruka_echo_amamiya_ruri-base-76704fac.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_amamiya_ruri-eyes_closed-15ebdb06.png",
+      "x": 246,
+      "y": 336
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_amamiya_ruri-eyes_happy-86825697.png",
+      "x": 246,
+      "y": 336
+     },
+     {
+      "file": "images/avatar/heroines_haruka_echo_amamiya_ruri-mouth_open-6f84ed75.png",
+      "x": 294,
+      "y": 388
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_amamiya_ruri-mouth_open-6f84ed75.png",
+      "x": 294,
+      "y": 388
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_haruka_echo_hirasawa_kae",
+   "pixelBytes": 41214,
+   "base": "images/avatar/heroines_haruka_echo_hirasawa_kae-base-209a18a7.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae-eyes_closed-43ab5390.png",
+      "x": 256,
+      "y": 272
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae-eyes_happy-fa12bb48.png",
+      "x": 256,
+      "y": 272
+     },
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae-mouth_open-fad6fdb0.png",
+      "x": 316,
+      "y": 334
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae-mouth_open-fad6fdb0.png",
+      "x": 316,
+      "y": 334
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_haruka_echo_kannagi_mifuyu",
+   "pixelBytes": 30707,
+   "base": "images/avatar/heroines_haruka_echo_kannagi_mifuyu-base-21c96eac.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_kannagi_mifuyu-eyes_closed-2e3f9caa.png",
+      "x": 252,
+      "y": 316
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_kannagi_mifuyu-eyes_happy-80183afb.png",
+      "x": 252,
+      "y": 316
+     },
+     {
+      "file": "images/avatar/heroines_haruka_echo_kannagi_mifuyu-mouth_open-801c7757.png",
+      "x": 300,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_kannagi_mifuyu-mouth_open-801c7757.png",
+      "x": 300,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_haruka_echo_kousaka_rin",
+   "pixelBytes": 32679,
+   "base": "images/avatar/heroines_haruka_echo_kousaka_rin-base-d7c998ee.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_kousaka_rin-eyes_closed-67072388.png",
+      "x": 288,
+      "y": 300
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_kousaka_rin-eyes_happy-d4ce68dc.png",
+      "x": 288,
+      "y": 300
+     },
+     {
+      "file": "images/avatar/heroines_haruka_echo_kousaka_rin-mouth_open-7eb75065.png",
+      "x": 340,
+      "y": 360
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_kousaka_rin-mouth_open-7eb75065.png",
+      "x": 340,
+      "y": 360
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_haruka_echo_tokiwa_uta",
+   "pixelBytes": 31423,
+   "base": "images/avatar/heroines_haruka_echo_tokiwa_uta-base-bc5263e1.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_tokiwa_uta-eyes_closed-67494cf0.png",
+      "x": 250,
+      "y": 326
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_tokiwa_uta-eyes_happy-a76dddc5.png",
+      "x": 250,
+      "y": 326
+     },
+     {
+      "file": "images/avatar/heroines_haruka_echo_tokiwa_uta-mouth_open-3edf1512.png",
+      "x": 300,
+      "y": 382
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_tokiwa_uta-mouth_open-3edf1512.png",
+      "x": 300,
+      "y": 382
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ilife_aisu",
    "pixelBytes": 44428,
    "base": "images/avatar/heroines_ilife_aisu-base-3992f504.webp",

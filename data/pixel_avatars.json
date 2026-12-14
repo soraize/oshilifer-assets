@@ -1422,6 +1422,39 @@
    }
   },
   {
+   "masterId": "heroines_ion_osu_kanon",
+   "pixelBytes": 50589,
+   "base": "images/avatar/heroines_ion_osu_kanon-base-d00e5c8d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_osu_kanon-eyes_closed-81a8237d.png",
+      "x": 256,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_osu_kanon-eyes_happy-44eaf34d.png",
+      "x": 256,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/heroines_ion_osu_kanon-mouth_open-9fe93573.png",
+      "x": 314,
+      "y": 376
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_osu_kanon-mouth_open-9fe93573.png",
+      "x": 314,
+      "y": 376
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ion_suzumiya_rise",
    "pixelBytes": 47473,
    "base": "images/avatar/heroines_ion_suzumiya_rise-base-a807856f.webp",
@@ -3274,6 +3307,171 @@
       "file": "images/avatar/heroines_ponkotsu_konpo_yubari_meron-mouth_open-9c531ec5.png",
       "x": 310,
       "y": 378
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenshinranman_ebihara_ten_heroines",
+   "pixelBytes": 49478,
+   "base": "images/avatar/heroines_tenshinranman_ebihara_ten_heroines-base-2fb4c477.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_ebihara_ten_heroines-eyes_closed-b20241e6.png",
+      "x": 262,
+      "y": 278
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_ebihara_ten_heroines-eyes_happy-bc2b650a.png",
+      "x": 262,
+      "y": 278
+     },
+     {
+      "file": "images/avatar/heroines_tenshinranman_ebihara_ten_heroines-mouth_open-c94dc604.png",
+      "x": 316,
+      "y": 336
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_ebihara_ten_heroines-mouth_open-c94dc604.png",
+      "x": 316,
+      "y": 336
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenshinranman_kotone_una",
+   "pixelBytes": 43268,
+   "base": "images/avatar/heroines_tenshinranman_kotone_una-base-b6c92295.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_kotone_una-eyes_closed-bde4df71.png",
+      "x": 256,
+      "y": 316
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_kotone_una-eyes_happy-2b64172b.png",
+      "x": 256,
+      "y": 316
+     },
+     {
+      "file": "images/avatar/heroines_tenshinranman_kotone_una-mouth_open-bf068ba2.png",
+      "x": 308,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_kotone_una-mouth_open-bf068ba2.png",
+      "x": 308,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenshinranman_misono_sora",
+   "pixelBytes": 43547,
+   "base": "images/avatar/heroines_tenshinranman_misono_sora-base-b75bc66e.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_misono_sora-eyes_closed-44d67fd7.png",
+      "x": 244,
+      "y": 286
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_misono_sora-eyes_happy-a7dfd785.png",
+      "x": 244,
+      "y": 286
+     },
+     {
+      "file": "images/avatar/heroines_tenshinranman_misono_sora-mouth_open-b6640a1f.png",
+      "x": 294,
+      "y": 346
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_misono_sora-mouth_open-b6640a1f.png",
+      "x": 294,
+      "y": 346
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenshinranman_oda_koyun",
+   "pixelBytes": 47734,
+   "base": "images/avatar/heroines_tenshinranman_oda_koyun-base-9b98333f.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_oda_koyun-eyes_closed-9b5dc927.png",
+      "x": 254,
+      "y": 358
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_oda_koyun-eyes_happy-b56b79e7.png",
+      "x": 254,
+      "y": 358
+     },
+     {
+      "file": "images/avatar/heroines_tenshinranman_oda_koyun-mouth_open-891b8fa4.png",
+      "x": 306,
+      "y": 418
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_oda_koyun-mouth_open-891b8fa4.png",
+      "x": 306,
+      "y": 418
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenshinranman_ogura_azuki",
+   "pixelBytes": 52447,
+   "base": "images/avatar/heroines_tenshinranman_ogura_azuki-base-d98912d7.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_ogura_azuki-eyes_closed-05f14363.png",
+      "x": 274,
+      "y": 268
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_ogura_azuki-eyes_happy-28f173fd.png",
+      "x": 274,
+      "y": 268
+     },
+     {
+      "file": "images/avatar/heroines_tenshinranman_ogura_azuki-mouth_open-a66bc7ae.png",
+      "x": 336,
+      "y": 334
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenshinranman_ogura_azuki-mouth_open-a66bc7ae.png",
+      "x": 336,
+      "y": 334
      }
     ]
    }

@@ -3,6 +3,270 @@
  "note": "アバター（推しが立つ画面）の表情とゆれの設定。無い推しは、共通の弱いゆれ・表情なし。pixel-originals/tools/build_avatars.py で作る。",
  "avatars": [
   {
+   "masterId": "heroines_chula_ameiro_ringo",
+   "pixelBytes": 48431,
+   "base": "images/avatar/heroines_chula_ameiro_ringo-base-9f5212f0.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_chula_ameiro_ringo-eyes_closed-e026a1fc.png",
+      "x": 262,
+      "y": 360
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_chula_ameiro_ringo-eyes_happy-a99e71c4.png",
+      "x": 262,
+      "y": 360
+     },
+     {
+      "file": "images/avatar/heroines_chula_ameiro_ringo-mouth_open-1de48353.png",
+      "x": 312,
+      "y": 418
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_chula_ameiro_ringo-mouth_open-1de48353.png",
+      "x": 312,
+      "y": 418
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_chula_hamachi_hiyo",
+   "pixelBytes": 38148,
+   "base": "images/avatar/heroines_chula_hamachi_hiyo-base-35e0ae48.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_chula_hamachi_hiyo-eyes_closed-729884e5.png",
+      "x": 302,
+      "y": 336
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_chula_hamachi_hiyo-eyes_happy-03469319.png",
+      "x": 302,
+      "y": 336
+     },
+     {
+      "file": "images/avatar/heroines_chula_hamachi_hiyo-mouth_open-b4c74111.png",
+      "x": 354,
+      "y": 394
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_chula_hamachi_hiyo-mouth_open-b4c74111.png",
+      "x": 354,
+      "y": 394
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_chula_hisaki_mio",
+   "pixelBytes": 51024,
+   "base": "images/avatar/heroines_chula_hisaki_mio-base-98a7cb1e.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_chula_hisaki_mio-eyes_closed-fd7ae2dc.png",
+      "x": 258,
+      "y": 300
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_chula_hisaki_mio-eyes_happy-d862390f.png",
+      "x": 258,
+      "y": 300
+     },
+     {
+      "file": "images/avatar/heroines_chula_hisaki_mio-mouth_open-f72f1605.png",
+      "x": 310,
+      "y": 358
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_chula_hisaki_mio-mouth_open-f72f1605.png",
+      "x": 310,
+      "y": 358
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_chula_kagami_mirano",
+   "pixelBytes": 51101,
+   "base": "images/avatar/heroines_chula_kagami_mirano-base-f29d7edd.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_chula_kagami_mirano-eyes_closed-74c1f036.png",
+      "x": 244,
+      "y": 272
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_chula_kagami_mirano-eyes_happy-36af6bd7.png",
+      "x": 244,
+      "y": 272
+     },
+     {
+      "file": "images/avatar/heroines_chula_kagami_mirano-mouth_open-c8b42c22.png",
+      "x": 290,
+      "y": 344
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_chula_kagami_mirano-mouth_open-c8b42c22.png",
+      "x": 290,
+      "y": 344
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_chula_mano_yuni",
+   "pixelBytes": 41693,
+   "base": "images/avatar/heroines_chula_mano_yuni-base-60bfd000.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_chula_mano_yuni-eyes_closed-4ee37d66.png",
+      "x": 246,
+      "y": 328
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_chula_mano_yuni-eyes_happy-460919c2.png",
+      "x": 246,
+      "y": 328
+     },
+     {
+      "file": "images/avatar/heroines_chula_mano_yuni-mouth_open-7880f1c2.png",
+      "x": 298,
+      "y": 388
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_chula_mano_yuni-mouth_open-7880f1c2.png",
+      "x": 298,
+      "y": 388
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_chula_seno_tsubasa",
+   "pixelBytes": 39956,
+   "base": "images/avatar/heroines_chula_seno_tsubasa-base-a4347187.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_chula_seno_tsubasa-eyes_closed-bc12f87e.png",
+      "x": 252,
+      "y": 294
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_chula_seno_tsubasa-eyes_happy-b62ca435.png",
+      "x": 252,
+      "y": 294
+     },
+     {
+      "file": "images/avatar/heroines_chula_seno_tsubasa-mouth_open-ce37d640.png",
+      "x": 302,
+      "y": 348
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_chula_seno_tsubasa-mouth_open-ce37d640.png",
+      "x": 302,
+      "y": 348
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_chula_shirokami_level",
+   "pixelBytes": 49179,
+   "base": "images/avatar/heroines_chula_shirokami_level-base-53d0aa6c.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_chula_shirokami_level-eyes_closed-06af2a39.png",
+      "x": 250,
+      "y": 288
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_chula_shirokami_level-eyes_happy-ee4ce0ea.png",
+      "x": 250,
+      "y": 288
+     },
+     {
+      "file": "images/avatar/heroines_chula_shirokami_level-mouth_open-a1d4c58d.png",
+      "x": 312,
+      "y": 358
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_chula_shirokami_level-mouth_open-a1d4c58d.png",
+      "x": 312,
+      "y": 358
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_chula_tsurara_rara",
+   "pixelBytes": 48602,
+   "base": "images/avatar/heroines_chula_tsurara_rara-base-87cf923b.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_chula_tsurara_rara-eyes_closed-6d8bf90d.png",
+      "x": 254,
+      "y": 264
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_chula_tsurara_rara-eyes_happy-e9a855db.png",
+      "x": 254,
+      "y": 264
+     },
+     {
+      "file": "images/avatar/heroines_chula_tsurara_rara-mouth_open-201c50da.png",
+      "x": 310,
+      "y": 322
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_chula_tsurara_rara-mouth_open-201c50da.png",
+      "x": 310,
+      "y": 322
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_dress_code_hayasaka_wamu",
    "pixelBytes": 42454,
    "base": "images/avatar/heroines_dress_code_hayasaka_wamu-base-b2f1de37.webp",
@@ -2187,26 +2451,26 @@
    "faces": {
     "closed": [
      {
-      "file": "images/avatar/heroines_ponkotsu_konpo_amasugi_apollo-eyes_closed-08fbbe15.png",
+      "file": "images/avatar/heroines_ponkotsu_konpo_amasugi_apollo-eyes_closed-798b640f.png",
       "x": 260,
       "y": 280
      }
     ],
     "happy": [
      {
-      "file": "images/avatar/heroines_ponkotsu_konpo_amasugi_apollo-eyes_happy-d6f62f34.png",
+      "file": "images/avatar/heroines_ponkotsu_konpo_amasugi_apollo-eyes_happy-37248b71.png",
       "x": 260,
       "y": 280
      },
      {
-      "file": "images/avatar/heroines_ponkotsu_konpo_amasugi_apollo-mouth_open-72079866.png",
+      "file": "images/avatar/heroines_ponkotsu_konpo_amasugi_apollo-mouth_open-d70877e0.png",
       "x": 320,
       "y": 344
      }
     ],
     "open": [
      {
-      "file": "images/avatar/heroines_ponkotsu_konpo_amasugi_apollo-mouth_open-72079866.png",
+      "file": "images/avatar/heroines_ponkotsu_konpo_amasugi_apollo-mouth_open-d70877e0.png",
       "x": 320,
       "y": 344
      }

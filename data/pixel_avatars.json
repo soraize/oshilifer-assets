@@ -36,6 +36,204 @@
    }
   },
   {
+   "masterId": "heroines_gagapiero_amagami_mero",
+   "pixelBytes": 55330,
+   "base": "images/avatar/heroines_gagapiero_amagami_mero-base-c9b62512.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_gagapiero_amagami_mero-eyes_closed-bc7ad395.png",
+      "x": 214,
+      "y": 298
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_gagapiero_amagami_mero-eyes_happy-95d02990.png",
+      "x": 214,
+      "y": 298
+     },
+     {
+      "file": "images/avatar/heroines_gagapiero_amagami_mero-mouth_open-6ee792b3.png",
+      "x": 270,
+      "y": 360
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_gagapiero_amagami_mero-mouth_open-6ee792b3.png",
+      "x": 270,
+      "y": 360
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_gagapiero_chigusa_chima",
+   "pixelBytes": 40546,
+   "base": "images/avatar/heroines_gagapiero_chigusa_chima-base-e9039c3a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_gagapiero_chigusa_chima-eyes_closed-3aa52376.png",
+      "x": 266,
+      "y": 310
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_gagapiero_chigusa_chima-eyes_happy-ee9cb28b.png",
+      "x": 266,
+      "y": 310
+     },
+     {
+      "file": "images/avatar/heroines_gagapiero_chigusa_chima-mouth_open-afbceef1.png",
+      "x": 326,
+      "y": 374
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_gagapiero_chigusa_chima-mouth_open-afbceef1.png",
+      "x": 326,
+      "y": 374
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_gagapiero_fukamachi_akari",
+   "pixelBytes": 35940,
+   "base": "images/avatar/heroines_gagapiero_fukamachi_akari-base-3c36b669.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_gagapiero_fukamachi_akari-eyes_closed-1152830a.png",
+      "x": 244,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_gagapiero_fukamachi_akari-eyes_happy-a1b7a66c.png",
+      "x": 244,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/heroines_gagapiero_fukamachi_akari-mouth_open-688e2ca1.png",
+      "x": 294,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_gagapiero_fukamachi_akari-mouth_open-688e2ca1.png",
+      "x": 294,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_gagapiero_hibiki_razu",
+   "pixelBytes": 40043,
+   "base": "images/avatar/heroines_gagapiero_hibiki_razu-base-79015ad6.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_gagapiero_hibiki_razu-eyes_closed-f9779fbd.png",
+      "x": 250,
+      "y": 286
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_gagapiero_hibiki_razu-eyes_happy-546f421d.png",
+      "x": 250,
+      "y": 286
+     },
+     {
+      "file": "images/avatar/heroines_gagapiero_hibiki_razu-mouth_open-1d8615d2.png",
+      "x": 298,
+      "y": 354
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_gagapiero_hibiki_razu-mouth_open-1d8615d2.png",
+      "x": 298,
+      "y": 354
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_gagapiero_mino_mariru",
+   "pixelBytes": 40609,
+   "base": "images/avatar/heroines_gagapiero_mino_mariru-base-dbdd5b7f.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_gagapiero_mino_mariru-eyes_closed-99f9a646.png",
+      "x": 250,
+      "y": 314
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_gagapiero_mino_mariru-eyes_happy-7aab26d9.png",
+      "x": 250,
+      "y": 314
+     },
+     {
+      "file": "images/avatar/heroines_gagapiero_mino_mariru-mouth_open-879d0601.png",
+      "x": 302,
+      "y": 370
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_gagapiero_mino_mariru-mouth_open-879d0601.png",
+      "x": 302,
+      "y": 370
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_gagapiero_tamashiro_mimi",
+   "pixelBytes": 46632,
+   "base": "images/avatar/heroines_gagapiero_tamashiro_mimi-base-8070561b.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_gagapiero_tamashiro_mimi-eyes_closed-75fcd07f.png",
+      "x": 266,
+      "y": 306
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_gagapiero_tamashiro_mimi-eyes_happy-81a83625.png",
+      "x": 266,
+      "y": 306
+     },
+     {
+      "file": "images/avatar/heroines_gagapiero_tamashiro_mimi-mouth_open-c2a58810.png",
+      "x": 318,
+      "y": 364
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_gagapiero_tamashiro_mimi-mouth_open-c2a58810.png",
+      "x": 318,
+      "y": 364
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ilife_aisu",
    "pixelBytes": 44428,
    "base": "images/avatar/heroines_ilife_aisu-base-3992f504.webp",

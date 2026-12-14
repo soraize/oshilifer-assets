@@ -3,6 +3,72 @@
  "note": "アバター（推しが立つ画面）の表情とゆれの設定。無い推しは、共通の弱いゆれ・表情なし。pixel-originals/tools/build_avatars.py で作る。",
  "avatars": [
   {
+   "masterId": "heroines_gagapiero_akitsuki_emu",
+   "pixelBytes": 46217,
+   "base": "images/avatar/heroines_gagapiero_akitsuki_emu-base-c64a5f63.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_gagapiero_akitsuki_emu-eyes_closed-bca1d182.png",
+      "x": 278,
+      "y": 230
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_gagapiero_akitsuki_emu-eyes_happy-334567d5.png",
+      "x": 278,
+      "y": 230
+     },
+     {
+      "file": "images/avatar/heroines_gagapiero_akitsuki_emu-mouth_open-92a9af8f.png",
+      "x": 326,
+      "y": 284
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_gagapiero_akitsuki_emu-mouth_open-92a9af8f.png",
+      "x": 326,
+      "y": 284
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_tomari_kuria",
+   "pixelBytes": 54558,
+   "base": "images/avatar/heroines_ion_tomari_kuria-base-a0ec95bc.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_tomari_kuria-eyes_closed-502cd9b5.png",
+      "x": 244,
+      "y": 196
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_tomari_kuria-eyes_happy-3ac01a80.png",
+      "x": 244,
+      "y": 196
+     },
+     {
+      "file": "images/avatar/heroines_ion_tomari_kuria-mouth_open-405193b1.png",
+      "x": 298,
+      "y": 254
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_tomari_kuria-mouth_open-405193b1.png",
+      "x": 298,
+      "y": 254
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ponkotsu_konpo_norimaki_uni",
    "pixelBytes": 44720,
    "base": "images/avatar/heroines_ponkotsu_konpo_norimaki_uni-base-fab5ccee.webp",

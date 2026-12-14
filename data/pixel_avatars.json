@@ -1092,6 +1092,270 @@
    }
   },
   {
+   "masterId": "heroines_pastel_closet_anzai_minori",
+   "pixelBytes": 38934,
+   "base": "images/avatar/heroines_pastel_closet_anzai_minori-base-8e58d990.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_anzai_minori-eyes_closed-83178142.png",
+      "x": 258,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_anzai_minori-eyes_happy-f0dc35fb.png",
+      "x": 258,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/heroines_pastel_closet_anzai_minori-mouth_open-fd8e0ccb.png",
+      "x": 304,
+      "y": 374
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_anzai_minori-mouth_open-fd8e0ccb.png",
+      "x": 304,
+      "y": 374
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_pastel_closet_hanaki_maika",
+   "pixelBytes": 50952,
+   "base": "images/avatar/heroines_pastel_closet_hanaki_maika-base-3ade317b.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_hanaki_maika-eyes_closed-995b00f2.png",
+      "x": 252,
+      "y": 332
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_hanaki_maika-eyes_happy-eb6f903d.png",
+      "x": 252,
+      "y": 332
+     },
+     {
+      "file": "images/avatar/heroines_pastel_closet_hanaki_maika-mouth_open-e749bd24.png",
+      "x": 300,
+      "y": 388
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_hanaki_maika-mouth_open-e749bd24.png",
+      "x": 300,
+      "y": 388
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_pastel_closet_hinaki_nonoka",
+   "pixelBytes": 47926,
+   "base": "images/avatar/heroines_pastel_closet_hinaki_nonoka-base-6adaa6a1.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_hinaki_nonoka-eyes_closed-37d3578e.png",
+      "x": 250,
+      "y": 270
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_hinaki_nonoka-eyes_happy-f5110021.png",
+      "x": 250,
+      "y": 270
+     },
+     {
+      "file": "images/avatar/heroines_pastel_closet_hinaki_nonoka-mouth_open-a9b956fc.png",
+      "x": 304,
+      "y": 328
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_hinaki_nonoka-mouth_open-a9b956fc.png",
+      "x": 304,
+      "y": 328
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_pastel_closet_kanno_ai",
+   "pixelBytes": 52577,
+   "base": "images/avatar/heroines_pastel_closet_kanno_ai-base-cd16bc8c.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_kanno_ai-eyes_closed-59ddd28a.png",
+      "x": 278,
+      "y": 272
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_kanno_ai-eyes_happy-0c4c477a.png",
+      "x": 278,
+      "y": 272
+     },
+     {
+      "file": "images/avatar/heroines_pastel_closet_kanno_ai-mouth_open-5bd3edf8.png",
+      "x": 330,
+      "y": 328
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_kanno_ai-mouth_open-5bd3edf8.png",
+      "x": 330,
+      "y": 328
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_pastel_closet_nishina_mitsu",
+   "pixelBytes": 44874,
+   "base": "images/avatar/heroines_pastel_closet_nishina_mitsu-base-4cd14902.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_nishina_mitsu-eyes_closed-93dd9926.png",
+      "x": 248,
+      "y": 290
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_nishina_mitsu-eyes_happy-48a6c252.png",
+      "x": 248,
+      "y": 290
+     },
+     {
+      "file": "images/avatar/heroines_pastel_closet_nishina_mitsu-mouth_open-d9ebe3c9.png",
+      "x": 300,
+      "y": 346
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_nishina_mitsu-mouth_open-d9ebe3c9.png",
+      "x": 300,
+      "y": 346
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_pastel_closet_shinohara_sakura",
+   "pixelBytes": 49837,
+   "base": "images/avatar/heroines_pastel_closet_shinohara_sakura-base-20a4f10e.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_shinohara_sakura-eyes_closed-eb4846cd.png",
+      "x": 260,
+      "y": 284
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_shinohara_sakura-eyes_happy-82ff195a.png",
+      "x": 260,
+      "y": 284
+     },
+     {
+      "file": "images/avatar/heroines_pastel_closet_shinohara_sakura-mouth_open-1b3d86f8.png",
+      "x": 312,
+      "y": 340
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_shinohara_sakura-mouth_open-1b3d86f8.png",
+      "x": 312,
+      "y": 340
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_pastel_closet_sumihara_kaho",
+   "pixelBytes": 43102,
+   "base": "images/avatar/heroines_pastel_closet_sumihara_kaho-base-b47b245a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_sumihara_kaho-eyes_closed-0f527323.png",
+      "x": 250,
+      "y": 302
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_sumihara_kaho-eyes_happy-575cb8e3.png",
+      "x": 250,
+      "y": 302
+     },
+     {
+      "file": "images/avatar/heroines_pastel_closet_sumihara_kaho-mouth_open-32fce2d5.png",
+      "x": 302,
+      "y": 356
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_sumihara_kaho-mouth_open-32fce2d5.png",
+      "x": 302,
+      "y": 356
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_pastel_closet_yukino_reia",
+   "pixelBytes": 43881,
+   "base": "images/avatar/heroines_pastel_closet_yukino_reia-base-684a8193.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_yukino_reia-eyes_closed-45ee517d.png",
+      "x": 238,
+      "y": 238
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_yukino_reia-eyes_happy-3e9e3c3a.png",
+      "x": 238,
+      "y": 238
+     },
+     {
+      "file": "images/avatar/heroines_pastel_closet_yukino_reia-mouth_open-ac1222db.png",
+      "x": 290,
+      "y": 296
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_pastel_closet_yukino_reia-mouth_open-ac1222db.png",
+      "x": 290,
+      "y": 296
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ponkotsu_konpo_akita_komachi",
    "pixelBytes": 40199,
    "base": "images/avatar/heroines_ponkotsu_konpo_akita_komachi-base-739162e4.webp",

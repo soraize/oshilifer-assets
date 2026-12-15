@@ -2445,6 +2445,39 @@
    }
   },
   {
+   "masterId": "heroines_ilife_aisu__100",
+   "pixelBytes": 58781,
+   "base": "images/avatar/heroines_ilife_aisu__100-base-84272bf2.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_aisu__100-eyes_closed-00b5b0f9.png",
+      "x": 220,
+      "y": 328
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_aisu__100-eyes_happy-369e5e35.png",
+      "x": 220,
+      "y": 328
+     },
+     {
+      "file": "images/avatar/heroines_ilife_aisu__100-mouth_open-e7f3e159.png",
+      "x": 276,
+      "y": 390
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_aisu__100-mouth_open-e7f3e159.png",
+      "x": 276,
+      "y": 390
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ilife_aisu__2",
    "pixelBytes": 47197,
    "base": "images/avatar/heroines_ilife_aisu__2-base-5895bf06.webp",
@@ -2709,6 +2742,39 @@
    }
   },
   {
+   "masterId": "heroines_ilife_koguma_mamu__4",
+   "pixelBytes": 48312,
+   "base": "images/avatar/heroines_ilife_koguma_mamu__4-base-ff34b6df.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_koguma_mamu__4-eyes_closed-527c696f.png",
+      "x": 250,
+      "y": 256
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_koguma_mamu__4-eyes_happy-d7282e97.png",
+      "x": 250,
+      "y": 256
+     },
+     {
+      "file": "images/avatar/heroines_ilife_koguma_mamu__4-mouth_open-a0cabc18.png",
+      "x": 300,
+      "y": 314
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_koguma_mamu__4-mouth_open-a0cabc18.png",
+      "x": 300,
+      "y": 314
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ilife_kohane_mini",
    "pixelBytes": 42651,
    "base": "images/avatar/heroines_ilife_kohane_mini-base-6f052c73.webp",
@@ -2769,6 +2835,72 @@
      {
       "file": "images/avatar/heroines_ilife_kohane_mini__2-mouth_open-ea59009c.png",
       "x": 294,
+      "y": 392
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ilife_kohane_mini__3",
+   "pixelBytes": 45702,
+   "base": "images/avatar/heroines_ilife_kohane_mini__3-base-adc608d3.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_kohane_mini__3-eyes_closed-fbc40619.png",
+      "x": 248,
+      "y": 334
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_kohane_mini__3-eyes_happy-4943f8a5.png",
+      "x": 248,
+      "y": 334
+     },
+     {
+      "file": "images/avatar/heroines_ilife_kohane_mini__3-mouth_open-4b923738.png",
+      "x": 300,
+      "y": 390
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_kohane_mini__3-mouth_open-4b923738.png",
+      "x": 300,
+      "y": 390
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ilife_kohane_mini__4",
+   "pixelBytes": 42930,
+   "base": "images/avatar/heroines_ilife_kohane_mini__4-base-5220baa4.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_kohane_mini__4-eyes_closed-69da7085.png",
+      "x": 248,
+      "y": 332
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_kohane_mini__4-eyes_happy-ae9a0325.png",
+      "x": 248,
+      "y": 332
+     },
+     {
+      "file": "images/avatar/heroines_ilife_kohane_mini__4-mouth_open-7a7fdecd.png",
+      "x": 302,
+      "y": 392
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_kohane_mini__4-mouth_open-7a7fdecd.png",
+      "x": 302,
       "y": 392
      }
     ]
@@ -2841,6 +2973,72 @@
    }
   },
   {
+   "masterId": "heroines_ilife_konoka_riri__3",
+   "pixelBytes": 48577,
+   "base": "images/avatar/heroines_ilife_konoka_riri__3-base-7a7d84cf.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_konoka_riri__3-eyes_closed-05f22e26.png",
+      "x": 268,
+      "y": 346
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_konoka_riri__3-eyes_happy-1279c9a5.png",
+      "x": 268,
+      "y": 346
+     },
+     {
+      "file": "images/avatar/heroines_ilife_konoka_riri__3-mouth_open-bf1e5395.png",
+      "x": 328,
+      "y": 410
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_konoka_riri__3-mouth_open-bf1e5395.png",
+      "x": 328,
+      "y": 410
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ilife_konoka_riri__4",
+   "pixelBytes": 45508,
+   "base": "images/avatar/heroines_ilife_konoka_riri__4-base-108bbbd1.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_konoka_riri__4-eyes_closed-26b93e8a.png",
+      "x": 240,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_konoka_riri__4-eyes_happy-4fa799a6.png",
+      "x": 240,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/heroines_ilife_konoka_riri__4-mouth_open-1e23f7ac.png",
+      "x": 290,
+      "y": 366
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_konoka_riri__4-mouth_open-1e23f7ac.png",
+      "x": 290,
+      "y": 366
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ilife_mamori_mew",
    "pixelBytes": 54960,
    "base": "images/avatar/heroines_ilife_mamori_mew-base-bfda9d04.webp",
@@ -2902,6 +3100,72 @@
       "file": "images/avatar/heroines_ilife_mamori_mew__2-mouth_open-2f35499d.png",
       "x": 298,
       "y": 336
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ilife_mamori_mew__3",
+   "pixelBytes": 54124,
+   "base": "images/avatar/heroines_ilife_mamori_mew__3-base-c6c09f37.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_mamori_mew__3-eyes_closed-26791e16.png",
+      "x": 258,
+      "y": 276
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_mamori_mew__3-eyes_happy-dc3c7177.png",
+      "x": 258,
+      "y": 276
+     },
+     {
+      "file": "images/avatar/heroines_ilife_mamori_mew__3-mouth_open-e64ef12d.png",
+      "x": 310,
+      "y": 332
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_mamori_mew__3-mouth_open-e64ef12d.png",
+      "x": 310,
+      "y": 332
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ilife_mamori_mew__4",
+   "pixelBytes": 50643,
+   "base": "images/avatar/heroines_ilife_mamori_mew__4-base-5df6968d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_mamori_mew__4-eyes_closed-4fa9e854.png",
+      "x": 228,
+      "y": 274
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_mamori_mew__4-eyes_happy-476d0fc9.png",
+      "x": 228,
+      "y": 274
+     },
+     {
+      "file": "images/avatar/heroines_ilife_mamori_mew__4-mouth_open-686191c9.png",
+      "x": 272,
+      "y": 332
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_mamori_mew__4-mouth_open-686191c9.png",
+      "x": 272,
+      "y": 332
      }
     ]
    }
@@ -3006,6 +3270,39 @@
    }
   },
   {
+   "masterId": "heroines_ilife_sonata_karen__3",
+   "pixelBytes": 43472,
+   "base": "images/avatar/heroines_ilife_sonata_karen__3-base-b8a07522.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_sonata_karen__3-eyes_closed-d9c1f06e.png",
+      "x": 268,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_sonata_karen__3-eyes_happy-f88baba9.png",
+      "x": 268,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/heroines_ilife_sonata_karen__3-mouth_open-aa655471.png",
+      "x": 318,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_sonata_karen__3-mouth_open-aa655471.png",
+      "x": 318,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ilife_sumire_miki",
    "pixelBytes": 44605,
    "base": "images/avatar/heroines_ilife_sumire_miki-base-0a0ebf82.webp",
@@ -3072,6 +3369,39 @@
    }
   },
   {
+   "masterId": "heroines_ilife_sumire_miki__3",
+   "pixelBytes": 42191,
+   "base": "images/avatar/heroines_ilife_sumire_miki__3-base-2eaf2217.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_sumire_miki__3-eyes_closed-a6c697f0.png",
+      "x": 260,
+      "y": 276
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_sumire_miki__3-eyes_happy-3817bf46.png",
+      "x": 260,
+      "y": 276
+     },
+     {
+      "file": "images/avatar/heroines_ilife_sumire_miki__3-mouth_open-0f5a7799.png",
+      "x": 314,
+      "y": 336
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_sumire_miki__3-mouth_open-0f5a7799.png",
+      "x": 314,
+      "y": 336
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ilife_wakaba_noa",
    "pixelBytes": 51114,
    "base": "images/avatar/heroines_ilife_wakaba_noa-base-d4c68152.webp",
@@ -3133,6 +3463,72 @@
       "file": "images/avatar/heroines_ilife_wakaba_noa__2-mouth_open-fefd8279.png",
       "x": 298,
       "y": 320
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ilife_wakaba_noa__3",
+   "pixelBytes": 48339,
+   "base": "images/avatar/heroines_ilife_wakaba_noa__3-base-7f014ced.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_wakaba_noa__3-eyes_closed-f8f2687e.png",
+      "x": 254,
+      "y": 264
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_wakaba_noa__3-eyes_happy-8c432926.png",
+      "x": 254,
+      "y": 264
+     },
+     {
+      "file": "images/avatar/heroines_ilife_wakaba_noa__3-mouth_open-38339d0e.png",
+      "x": 306,
+      "y": 320
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_wakaba_noa__3-mouth_open-38339d0e.png",
+      "x": 306,
+      "y": 320
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ilife_wakaba_noa__4",
+   "pixelBytes": 44015,
+   "base": "images/avatar/heroines_ilife_wakaba_noa__4-base-e42ede8a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_wakaba_noa__4-eyes_closed-12ce9798.png",
+      "x": 256,
+      "y": 264
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_wakaba_noa__4-eyes_happy-5ec20b3a.png",
+      "x": 256,
+      "y": 264
+     },
+     {
+      "file": "images/avatar/heroines_ilife_wakaba_noa__4-mouth_open-96afc0ee.png",
+      "x": 302,
+      "y": 318
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_wakaba_noa__4-mouth_open-96afc0ee.png",
+      "x": 302,
+      "y": 318
      }
     ]
    }

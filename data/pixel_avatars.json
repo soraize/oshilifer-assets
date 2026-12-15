@@ -7350,6 +7350,39 @@
      }
     ]
    }
+  },
+  {
+   "masterId": "jpop_rock_dennou_himeca_naochi",
+   "pixelBytes": 54167,
+   "base": "images/avatar/jpop_rock_dennou_himeca_naochi-base-0a1532c9.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/jpop_rock_dennou_himeca_naochi-eyes_closed-87fce36d.png",
+      "x": 284,
+      "y": 276
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/jpop_rock_dennou_himeca_naochi-eyes_happy-dff7cb38.png",
+      "x": 284,
+      "y": 276
+     },
+     {
+      "file": "images/avatar/jpop_rock_dennou_himeca_naochi-mouth_open-ac37dda8.png",
+      "x": 332,
+      "y": 332
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/jpop_rock_dennou_himeca_naochi-mouth_open-ac37dda8.png",
+      "x": 332,
+      "y": 332
+     }
+    ]
+   }
   }
  ]
 }

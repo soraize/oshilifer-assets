@@ -5785,6 +5785,237 @@
      }
     ]
    }
+  },
+  {
+   "masterId": "heroines_yakousei_amuse_hakuu_coai",
+   "pixelBytes": 55532,
+   "base": "images/avatar/heroines_yakousei_amuse_hakuu_coai-base-9bac7ae3.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_hakuu_coai-eyes_closed-c8bd6dee.png",
+      "x": 274,
+      "y": 286
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_hakuu_coai-eyes_happy-2b92e6ed.png",
+      "x": 274,
+      "y": 286
+     },
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_hakuu_coai-mouth_open-b48b8d28.png",
+      "x": 326,
+      "y": 346
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_hakuu_coai-mouth_open-b48b8d28.png",
+      "x": 326,
+      "y": 346
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_yakousei_amuse_inori_maria",
+   "pixelBytes": 40573,
+   "base": "images/avatar/heroines_yakousei_amuse_inori_maria-base-8a193bb1.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_inori_maria-eyes_closed-fd302d19.png",
+      "x": 228,
+      "y": 322
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_inori_maria-eyes_happy-e5c19c84.png",
+      "x": 228,
+      "y": 322
+     },
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_inori_maria-mouth_open-0de07c23.png",
+      "x": 280,
+      "y": 382
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_inori_maria-mouth_open-0de07c23.png",
+      "x": 280,
+      "y": 382
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_yakousei_amuse_kobayashi_rina",
+   "pixelBytes": 51356,
+   "base": "images/avatar/heroines_yakousei_amuse_kobayashi_rina-base-0957e7f4.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kobayashi_rina-eyes_closed-cd46916c.png",
+      "x": 282,
+      "y": 280
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kobayashi_rina-eyes_happy-f7f8062f.png",
+      "x": 282,
+      "y": 280
+     },
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kobayashi_rina-mouth_open-d01d79ab.png",
+      "x": 332,
+      "y": 334
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kobayashi_rina-mouth_open-d01d79ab.png",
+      "x": 332,
+      "y": 334
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_yakousei_amuse_kokoro_kyun",
+   "pixelBytes": 51520,
+   "base": "images/avatar/heroines_yakousei_amuse_kokoro_kyun-base-de90d997.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kokoro_kyun-eyes_closed-09098680.png",
+      "x": 266,
+      "y": 260
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kokoro_kyun-eyes_happy-d0cfa876.png",
+      "x": 266,
+      "y": 260
+     },
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kokoro_kyun-mouth_open-7c435e58.png",
+      "x": 316,
+      "y": 320
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kokoro_kyun-mouth_open-7c435e58.png",
+      "x": 316,
+      "y": 320
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_yakousei_amuse_kotone_furiru",
+   "pixelBytes": 44025,
+   "base": "images/avatar/heroines_yakousei_amuse_kotone_furiru-base-b1334bf8.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kotone_furiru-eyes_closed-a852b4b7.png",
+      "x": 270,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kotone_furiru-eyes_happy-87c61f22.png",
+      "x": 270,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kotone_furiru-mouth_open-2c982529.png",
+      "x": 320,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kotone_furiru-mouth_open-2c982529.png",
+      "x": 320,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_yakousei_amuse_kusumoto_miho",
+   "pixelBytes": 48809,
+   "base": "images/avatar/heroines_yakousei_amuse_kusumoto_miho-base-8c3e3f1d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kusumoto_miho-eyes_closed-9e8ac386.png",
+      "x": 280,
+      "y": 290
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kusumoto_miho-eyes_happy-82148c7f.png",
+      "x": 280,
+      "y": 290
+     },
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kusumoto_miho-mouth_open-e77f9446.png",
+      "x": 340,
+      "y": 358
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kusumoto_miho-mouth_open-e77f9446.png",
+      "x": 340,
+      "y": 358
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_yakousei_amuse_minamo_shuru",
+   "pixelBytes": 49672,
+   "base": "images/avatar/heroines_yakousei_amuse_minamo_shuru-base-a41c4793.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_minamo_shuru-eyes_closed-54c4e095.png",
+      "x": 290,
+      "y": 320
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_minamo_shuru-eyes_happy-bfe4b132.png",
+      "x": 290,
+      "y": 320
+     },
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_minamo_shuru-mouth_open-d38866b0.png",
+      "x": 342,
+      "y": 382
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_minamo_shuru-mouth_open-d38866b0.png",
+      "x": 342,
+      "y": 382
+     }
+    ]
+   }
   }
  ]
 }

@@ -8811,6 +8811,39 @@
    }
   },
   {
+   "masterId": "heroines_ion_hakane_kono__2",
+   "pixelBytes": 41264,
+   "base": "images/avatar/heroines_ion_hakane_kono__2-base-818d2ea1.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_hakane_kono__2-eyes_closed-440b53d2.png",
+      "x": 250,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_hakane_kono__2-eyes_happy-fdc0e331.png",
+      "x": 250,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/heroines_ion_hakane_kono__2-mouth_open-89c860e0.png",
+      "x": 300,
+      "y": 370
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_hakane_kono__2-mouth_open-89c860e0.png",
+      "x": 300,
+      "y": 370
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ion_hanamaru_peco",
    "pixelBytes": 48846,
    "base": "images/avatar/heroines_ion_hanamaru_peco-base-b951e477.webp",
@@ -8844,6 +8877,39 @@
    }
   },
   {
+   "masterId": "heroines_ion_hanamaru_peco__2",
+   "pixelBytes": 51594,
+   "base": "images/avatar/heroines_ion_hanamaru_peco__2-base-d4b41004.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_hanamaru_peco__2-eyes_closed-cb8747ff.png",
+      "x": 220,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_hanamaru_peco__2-eyes_happy-c83e7bb4.png",
+      "x": 220,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/heroines_ion_hanamaru_peco__2-mouth_open-4be00a18.png",
+      "x": 278,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_hanamaru_peco__2-mouth_open-4be00a18.png",
+      "x": 278,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ion_kaguya_kurara",
    "pixelBytes": 49013,
    "base": "images/avatar/heroines_ion_kaguya_kurara-base-3e6527c2.webp",
@@ -8872,6 +8938,39 @@
       "file": "images/avatar/heroines_ion_kaguya_kurara-mouth_open-b999ca3d.png",
       "x": 302,
       "y": 396
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_kaguya_kurara__2",
+   "pixelBytes": 42866,
+   "base": "images/avatar/heroines_ion_kaguya_kurara__2-base-995ec0a2.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_kaguya_kurara__2-eyes_closed-9761b43b.png",
+      "x": 252,
+      "y": 314
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_kaguya_kurara__2-eyes_happy-5f9353fb.png",
+      "x": 252,
+      "y": 314
+     },
+     {
+      "file": "images/avatar/heroines_ion_kaguya_kurara__2-mouth_open-0a1e5ac4.png",
+      "x": 300,
+      "y": 366
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_kaguya_kurara__2-mouth_open-0a1e5ac4.png",
+      "x": 300,
+      "y": 366
      }
     ]
    }
@@ -8943,6 +9042,39 @@
    }
   },
   {
+   "masterId": "heroines_ion_kurisu_mugi__2",
+   "pixelBytes": 45020,
+   "base": "images/avatar/heroines_ion_kurisu_mugi__2-base-cfc3d3ec.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_kurisu_mugi__2-eyes_closed-7e941adb.png",
+      "x": 250,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_kurisu_mugi__2-eyes_happy-ca60638b.png",
+      "x": 250,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/heroines_ion_kurisu_mugi__2-mouth_open-0c47d627.png",
+      "x": 302,
+      "y": 370
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_kurisu_mugi__2-mouth_open-0c47d627.png",
+      "x": 302,
+      "y": 370
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ion_maisen_ekubo",
    "pixelBytes": 45779,
    "base": "images/avatar/heroines_ion_maisen_ekubo-base-b896855b.webp",
@@ -9003,6 +9135,39 @@
      {
       "file": "images/avatar/heroines_ion_nakumo_menma-mouth_open-8bab0705.png",
       "x": 274,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_nakumo_menma__2",
+   "pixelBytes": 40791,
+   "base": "images/avatar/heroines_ion_nakumo_menma__2-base-81ba6742.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_nakumo_menma__2-eyes_closed-a58cf4fd.png",
+      "x": 300,
+      "y": 316
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_nakumo_menma__2-eyes_happy-4117ec8f.png",
+      "x": 300,
+      "y": 316
+     },
+     {
+      "file": "images/avatar/heroines_ion_nakumo_menma__2-mouth_open-d8f9fa96.png",
+      "x": 346,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_nakumo_menma__2-mouth_open-d8f9fa96.png",
+      "x": 346,
       "y": 368
      }
     ]
@@ -9075,6 +9240,39 @@
    }
   },
   {
+   "masterId": "heroines_ion_suzumiya_rise__2",
+   "pixelBytes": 43426,
+   "base": "images/avatar/heroines_ion_suzumiya_rise__2-base-fafb3454.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_suzumiya_rise__2-eyes_closed-7197330f.png",
+      "x": 254,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_suzumiya_rise__2-eyes_happy-43fc4e1a.png",
+      "x": 254,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/heroines_ion_suzumiya_rise__2-mouth_open-18f3cbe4.png",
+      "x": 306,
+      "y": 364
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_suzumiya_rise__2-mouth_open-18f3cbe4.png",
+      "x": 306,
+      "y": 364
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ion_tomari_kuria",
    "pixelBytes": 54558,
    "base": "images/avatar/heroines_ion_tomari_kuria-base-a0ec95bc.webp",
@@ -9108,6 +9306,39 @@
    }
   },
   {
+   "masterId": "heroines_ion_tomari_kuria__2",
+   "pixelBytes": 46528,
+   "base": "images/avatar/heroines_ion_tomari_kuria__2-base-0c6e606d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_tomari_kuria__2-eyes_closed-d02f9c39.png",
+      "x": 250,
+      "y": 230
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_tomari_kuria__2-eyes_happy-c453d300.png",
+      "x": 250,
+      "y": 230
+     },
+     {
+      "file": "images/avatar/heroines_ion_tomari_kuria__2-mouth_open-fc9d4f29.png",
+      "x": 300,
+      "y": 280
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_tomari_kuria__2-mouth_open-fc9d4f29.png",
+      "x": 300,
+      "y": 280
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ion_uno_yuri",
    "pixelBytes": 52298,
    "base": "images/avatar/heroines_ion_uno_yuri-base-decf2785.webp",
@@ -9136,6 +9367,72 @@
       "file": "images/avatar/heroines_ion_uno_yuri-mouth_open-500e0295.png",
       "x": 308,
       "y": 376
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_uno_yuri__2",
+   "pixelBytes": 47013,
+   "base": "images/avatar/heroines_ion_uno_yuri__2-base-97a401c4.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri__2-eyes_closed-e279c6e2.png",
+      "x": 268,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri__2-eyes_happy-151a38b5.png",
+      "x": 268,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri__2-mouth_open-9a3b35b1.png",
+      "x": 324,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri__2-mouth_open-9a3b35b1.png",
+      "x": 324,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ion_uno_yuri__3",
+   "pixelBytes": 53224,
+   "base": "images/avatar/heroines_ion_uno_yuri__3-base-52e11db7.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri__3-eyes_closed-c8c918cb.png",
+      "x": 264,
+      "y": 314
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri__3-eyes_happy-5f067293.png",
+      "x": 264,
+      "y": 314
+     },
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri__3-mouth_open-88e246f2.png",
+      "x": 318,
+      "y": 378
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ion_uno_yuri__3-mouth_open-88e246f2.png",
+      "x": 318,
+      "y": 378
      }
     ]
    }
@@ -10428,6 +10725,39 @@
    }
   },
   {
+   "masterId": "heroines_nonfiction_colne__107",
+   "pixelBytes": 48711,
+   "base": "images/avatar/heroines_nonfiction_colne__107-base-f0cabbba.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_nonfiction_colne__107-eyes_closed-67a8a85f.png",
+      "x": 216,
+      "y": 300
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_nonfiction_colne__107-eyes_happy-92fccc95.png",
+      "x": 216,
+      "y": 300
+     },
+     {
+      "file": "images/avatar/heroines_nonfiction_colne__107-mouth_open-e4d59c8d.png",
+      "x": 268,
+      "y": 352
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_nonfiction_colne__107-mouth_open-e4d59c8d.png",
+      "x": 268,
+      "y": 352
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_nonfiction_colne__2",
    "pixelBytes": 39342,
    "base": "images/avatar/heroines_nonfiction_colne__2-base-bd3fc1b3.webp",
@@ -10683,6 +11013,72 @@
      }
     ],
     "open": []
+   }
+  },
+  {
+   "masterId": "heroines_nonfiction_konose_haruka__105",
+   "pixelBytes": 41826,
+   "base": "images/avatar/heroines_nonfiction_konose_haruka__105-base-09bec637.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_nonfiction_konose_haruka__105-eyes_closed-fd6142f3.png",
+      "x": 262,
+      "y": 352
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_nonfiction_konose_haruka__105-eyes_happy-cf0cefd0.png",
+      "x": 262,
+      "y": 352
+     },
+     {
+      "file": "images/avatar/heroines_nonfiction_konose_haruka__105-mouth_open-c5bcf630.png",
+      "x": 310,
+      "y": 414
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_nonfiction_konose_haruka__105-mouth_open-c5bcf630.png",
+      "x": 310,
+      "y": 414
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_nonfiction_konose_haruka__106",
+   "pixelBytes": 37346,
+   "base": "images/avatar/heroines_nonfiction_konose_haruka__106-base-ca4a08fe.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_nonfiction_konose_haruka__106-eyes_closed-ddc5983f.png",
+      "x": 226,
+      "y": 362
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_nonfiction_konose_haruka__106-eyes_happy-c133c422.png",
+      "x": 226,
+      "y": 362
+     },
+     {
+      "file": "images/avatar/heroines_nonfiction_konose_haruka__106-mouth_open-438f7e3b.png",
+      "x": 278,
+      "y": 416
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_nonfiction_konose_haruka__106-mouth_open-438f7e3b.png",
+      "x": 278,
+      "y": 416
+     }
+    ]
    }
   },
   {

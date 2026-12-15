@@ -5787,6 +5787,20 @@
    }
   },
   {
+   "masterId": "heroines_yakousei_amuse_futeko",
+   "pixelBytes": 41207,
+   "base": "images/avatar/heroines_yakousei_amuse_futeko-base-5b5e226c.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_futeko-eyes_closed-25797479.png",
+      "x": 266,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_yakousei_amuse_hakuu_coai",
    "pixelBytes": 55532,
    "base": "images/avatar/heroines_yakousei_amuse_hakuu_coai-base-9bac7ae3.webp",

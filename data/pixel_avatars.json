@@ -1686,6 +1686,39 @@
    }
   },
   {
+   "masterId": "heroines_heroines_kenkyuusei_asahi_maru",
+   "pixelBytes": 42016,
+   "base": "images/avatar/heroines_heroines_kenkyuusei_asahi_maru-base-d3393f53.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_asahi_maru-eyes_closed-85a172a9.png",
+      "x": 260,
+      "y": 294
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_asahi_maru-eyes_happy-500e1c61.png",
+      "x": 260,
+      "y": 294
+     },
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_asahi_maru-mouth_open-1221ad91.png",
+      "x": 306,
+      "y": 352
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_asahi_maru-mouth_open-1221ad91.png",
+      "x": 306,
+      "y": 352
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_heroines_kenkyuusei_ayase_meme",
    "pixelBytes": 52172,
    "base": "images/avatar/heroines_heroines_kenkyuusei_ayase_meme-base-05342438.webp",
@@ -6541,6 +6574,204 @@
       "file": "images/avatar/heroines_umekomachi_wakataka_nozomi-mouth_open-d35e1118.png",
       "x": 310,
       "y": 384
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_unfil_kanmochi_mieru",
+   "pixelBytes": 44751,
+   "base": "images/avatar/heroines_unfil_kanmochi_mieru-base-3fd661fb.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_unfil_kanmochi_mieru-eyes_closed-96cebae8.png",
+      "x": 254,
+      "y": 302
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_unfil_kanmochi_mieru-eyes_happy-53893293.png",
+      "x": 254,
+      "y": 302
+     },
+     {
+      "file": "images/avatar/heroines_unfil_kanmochi_mieru-mouth_open-ff92c5b5.png",
+      "x": 308,
+      "y": 362
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_unfil_kanmochi_mieru-mouth_open-ff92c5b5.png",
+      "x": 308,
+      "y": 362
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_unfil_konosaki_mirai",
+   "pixelBytes": 48232,
+   "base": "images/avatar/heroines_unfil_konosaki_mirai-base-931151a2.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_unfil_konosaki_mirai-eyes_closed-e53f657b.png",
+      "x": 246,
+      "y": 282
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_unfil_konosaki_mirai-eyes_happy-655e6af7.png",
+      "x": 246,
+      "y": 282
+     },
+     {
+      "file": "images/avatar/heroines_unfil_konosaki_mirai-mouth_open-43bae258.png",
+      "x": 294,
+      "y": 340
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_unfil_konosaki_mirai-mouth_open-43bae258.png",
+      "x": 294,
+      "y": 340
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_unfil_menegi_nayu",
+   "pixelBytes": 48155,
+   "base": "images/avatar/heroines_unfil_menegi_nayu-base-b8fff05f.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_unfil_menegi_nayu-eyes_closed-ee1a7612.png",
+      "x": 240,
+      "y": 248
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_unfil_menegi_nayu-eyes_happy-b7c208af.png",
+      "x": 240,
+      "y": 248
+     },
+     {
+      "file": "images/avatar/heroines_unfil_menegi_nayu-mouth_open-1a94070e.png",
+      "x": 304,
+      "y": 318
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_unfil_menegi_nayu-mouth_open-1a94070e.png",
+      "x": 304,
+      "y": 318
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_unfil_sutera_karin",
+   "pixelBytes": 48984,
+   "base": "images/avatar/heroines_unfil_sutera_karin-base-a6ce6c54.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_unfil_sutera_karin-eyes_closed-5a7aa2d0.png",
+      "x": 240,
+      "y": 304
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_unfil_sutera_karin-eyes_happy-d03828e6.png",
+      "x": 240,
+      "y": 304
+     },
+     {
+      "file": "images/avatar/heroines_unfil_sutera_karin-mouth_open-b66f69a0.png",
+      "x": 290,
+      "y": 360
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_unfil_sutera_karin-mouth_open-b66f69a0.png",
+      "x": 290,
+      "y": 360
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_unfil_tateshiro_rui",
+   "pixelBytes": 49732,
+   "base": "images/avatar/heroines_unfil_tateshiro_rui-base-3a14c2b2.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_unfil_tateshiro_rui-eyes_closed-eb51c112.png",
+      "x": 280,
+      "y": 298
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_unfil_tateshiro_rui-eyes_happy-2bed796b.png",
+      "x": 280,
+      "y": 298
+     },
+     {
+      "file": "images/avatar/heroines_unfil_tateshiro_rui-mouth_open-ac19ecf1.png",
+      "x": 334,
+      "y": 360
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_unfil_tateshiro_rui-mouth_open-ac19ecf1.png",
+      "x": 334,
+      "y": 360
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_unfil_usagi_meyu",
+   "pixelBytes": 51271,
+   "base": "images/avatar/heroines_unfil_usagi_meyu-base-3b95fc2b.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_unfil_usagi_meyu-eyes_closed-a8462d85.png",
+      "x": 248,
+      "y": 252
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_unfil_usagi_meyu-eyes_happy-198e8b93.png",
+      "x": 248,
+      "y": 252
+     },
+     {
+      "file": "images/avatar/heroines_unfil_usagi_meyu-mouth_open-d3ec8bdf.png",
+      "x": 298,
+      "y": 322
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_unfil_usagi_meyu-mouth_open-d3ec8bdf.png",
+      "x": 298,
+      "y": 322
      }
     ]
    }

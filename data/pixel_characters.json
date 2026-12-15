@@ -7746,6 +7746,61 @@
       "name": "伏見はお",
       "groupId": "heroines_naniwa_noise",
       "groupName": "NANIWA NOISE"
+    },
+    {
+      "masterId": "heroines_dress_code_kosuzu_moyu",
+      "file": "images/pixel/heroines_dress_code_kosuzu_moyu.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 41076,
+      "name": "小鈴もゆ",
+      "groupId": "heroines_dress_code",
+      "groupName": "ドレスコード"
+    },
+    {
+      "masterId": "heroines_dress_code_kosuzu_moyu__2",
+      "file": "images/pixel/heroines_dress_code_kosuzu_moyu__2.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 38933,
+      "name": "小鈴もゆ",
+      "groupId": "heroines_dress_code",
+      "groupName": "ドレスコード"
+    },
+    {
+      "masterId": "heroines_dress_code_kosuzu_moyu__3",
+      "file": "images/pixel/heroines_dress_code_kosuzu_moyu__3.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 50434,
+      "name": "小鈴もゆ",
+      "groupId": "heroines_dress_code",
+      "groupName": "ドレスコード"
+    },
+    {
+      "masterId": "heroines_dress_code_kosuzu_moyu__4",
+      "file": "images/pixel/heroines_dress_code_kosuzu_moyu__4.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 35570,
+      "name": "小鈴もゆ",
+      "groupId": "heroines_dress_code",
+      "groupName": "ドレスコード"
+    },
+    {
+      "masterId": "heroines_dress_code_kosuzu_moyu__5",
+      "file": "images/pixel/heroines_dress_code_kosuzu_moyu__5.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 26781,
+      "name": "小鈴もゆ",
+      "groupId": "heroines_dress_code",
+      "groupName": "ドレスコード"
     }
   ]
 }

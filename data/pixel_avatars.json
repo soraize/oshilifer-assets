@@ -4194,6 +4194,204 @@
    }
   },
   {
+   "masterId": "heroines_naniwa_noise_dojima_bell",
+   "pixelBytes": 37500,
+   "base": "images/avatar/heroines_naniwa_noise_dojima_bell-base-dd25bb13.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_dojima_bell-eyes_closed-38c9b63b.png",
+      "x": 252,
+      "y": 272
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_dojima_bell-eyes_happy-deb5f655.png",
+      "x": 252,
+      "y": 272
+     },
+     {
+      "file": "images/avatar/heroines_naniwa_noise_dojima_bell-mouth_open-250e28af.png",
+      "x": 304,
+      "y": 330
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_dojima_bell-mouth_open-250e28af.png",
+      "x": 304,
+      "y": 330
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_naniwa_noise_kifune_sui",
+   "pixelBytes": 43537,
+   "base": "images/avatar/heroines_naniwa_noise_kifune_sui-base-4d8df974.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_kifune_sui-eyes_closed-5818b3e3.png",
+      "x": 234,
+      "y": 282
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_kifune_sui-eyes_happy-5746242c.png",
+      "x": 234,
+      "y": 282
+     },
+     {
+      "file": "images/avatar/heroines_naniwa_noise_kifune_sui-mouth_open-2461d1e5.png",
+      "x": 284,
+      "y": 338
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_kifune_sui-mouth_open-2461d1e5.png",
+      "x": 284,
+      "y": 338
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_naniwa_noise_konohana_iori",
+   "pixelBytes": 50285,
+   "base": "images/avatar/heroines_naniwa_noise_konohana_iori-base-c77ad446.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_konohana_iori-eyes_closed-d7050633.png",
+      "x": 292,
+      "y": 276
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_konohana_iori-eyes_happy-b7eb4eaf.png",
+      "x": 292,
+      "y": 276
+     },
+     {
+      "file": "images/avatar/heroines_naniwa_noise_konohana_iori-mouth_open-85bf29f1.png",
+      "x": 340,
+      "y": 336
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_konohana_iori-mouth_open-85bf29f1.png",
+      "x": 340,
+      "y": 336
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_naniwa_noise_maizuru_toki",
+   "pixelBytes": 44121,
+   "base": "images/avatar/heroines_naniwa_noise_maizuru_toki-base-8abe8e63.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_maizuru_toki-eyes_closed-37c467cb.png",
+      "x": 258,
+      "y": 282
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_maizuru_toki-eyes_happy-6eeae3c1.png",
+      "x": 258,
+      "y": 282
+     },
+     {
+      "file": "images/avatar/heroines_naniwa_noise_maizuru_toki-mouth_open-fb847785.png",
+      "x": 306,
+      "y": 336
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_maizuru_toki-mouth_open-fb847785.png",
+      "x": 306,
+      "y": 336
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_naniwa_noise_namba_minami",
+   "pixelBytes": 43698,
+   "base": "images/avatar/heroines_naniwa_noise_namba_minami-base-0d10462b.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_namba_minami-eyes_closed-ff614cf7.png",
+      "x": 260,
+      "y": 278
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_namba_minami-eyes_happy-03a8b818.png",
+      "x": 260,
+      "y": 278
+     },
+     {
+      "file": "images/avatar/heroines_naniwa_noise_namba_minami-mouth_open-ec59bdd2.png",
+      "x": 304,
+      "y": 336
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_namba_minami-mouth_open-ec59bdd2.png",
+      "x": 304,
+      "y": 336
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_naniwa_noise_yoshino_kotoka",
+   "pixelBytes": 42002,
+   "base": "images/avatar/heroines_naniwa_noise_yoshino_kotoka-base-5c724082.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_yoshino_kotoka-eyes_closed-d4d972a1.png",
+      "x": 258,
+      "y": 278
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_yoshino_kotoka-eyes_happy-cbecf543.png",
+      "x": 258,
+      "y": 278
+     },
+     {
+      "file": "images/avatar/heroines_naniwa_noise_yoshino_kotoka-mouth_open-5e1e2e71.png",
+      "x": 306,
+      "y": 342
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_naniwa_noise_yoshino_kotoka-mouth_open-5e1e2e71.png",
+      "x": 306,
+      "y": 342
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_nonfiction_aqua_marin",
    "pixelBytes": 54993,
    "base": "images/avatar/heroines_nonfiction_aqua_marin-base-069baa55.webp",

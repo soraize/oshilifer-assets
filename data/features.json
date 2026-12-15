@@ -1,4 +1,5 @@
 {
   "liveLog": true,
-  "nearby": true
+  "nearby": true,
+  "avatar": false
 }

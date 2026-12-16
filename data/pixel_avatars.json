@@ -10956,6 +10956,72 @@
    }
   },
   {
+   "masterId": "heroines_megafon_himari_kii__2",
+   "pixelBytes": 46779,
+   "base": "images/avatar/heroines_megafon_himari_kii__2-base-9a5abf81.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_himari_kii__2-eyes_closed-7665cde6.png",
+      "x": 260,
+      "y": 338
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_himari_kii__2-eyes_happy-b0921afe.png",
+      "x": 260,
+      "y": 338
+     },
+     {
+      "file": "images/avatar/heroines_megafon_himari_kii__2-mouth_open-f108b161.png",
+      "x": 310,
+      "y": 390
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_himari_kii__2-mouth_open-f108b161.png",
+      "x": 310,
+      "y": 390
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_megafon_himari_kii__3",
+   "pixelBytes": 47179,
+   "base": "images/avatar/heroines_megafon_himari_kii__3-base-6804a3bb.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_himari_kii__3-eyes_closed-e4e62cf2.png",
+      "x": 264,
+      "y": 336
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_himari_kii__3-eyes_happy-cc03c47c.png",
+      "x": 264,
+      "y": 336
+     },
+     {
+      "file": "images/avatar/heroines_megafon_himari_kii__3-mouth_open-64d00474.png",
+      "x": 312,
+      "y": 392
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_himari_kii__3-mouth_open-64d00474.png",
+      "x": 312,
+      "y": 392
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_megafon_hoshino_ami_megafon",
    "pixelBytes": 44459,
    "base": "images/avatar/heroines_megafon_hoshino_ami_megafon-base-6ba8e764.webp",
@@ -10984,6 +11050,72 @@
       "file": "images/avatar/heroines_megafon_hoshino_ami_megafon-mouth_open-adb9ee22.png",
       "x": 316,
       "y": 404
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_megafon_hoshino_ami_megafon__2",
+   "pixelBytes": 43540,
+   "base": "images/avatar/heroines_megafon_hoshino_ami_megafon__2-base-8f4ad12b.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_hoshino_ami_megafon__2-eyes_closed-f2f8c74d.png",
+      "x": 250,
+      "y": 348
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_hoshino_ami_megafon__2-eyes_happy-e5d42aa5.png",
+      "x": 250,
+      "y": 348
+     },
+     {
+      "file": "images/avatar/heroines_megafon_hoshino_ami_megafon__2-mouth_open-b6870ac7.png",
+      "x": 302,
+      "y": 402
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_hoshino_ami_megafon__2-mouth_open-b6870ac7.png",
+      "x": 302,
+      "y": 402
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_megafon_hoshino_ami_megafon__3",
+   "pixelBytes": 43219,
+   "base": "images/avatar/heroines_megafon_hoshino_ami_megafon__3-base-09408533.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_hoshino_ami_megafon__3-eyes_closed-6155dad6.png",
+      "x": 270,
+      "y": 338
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_hoshino_ami_megafon__3-eyes_happy-a2139633.png",
+      "x": 270,
+      "y": 338
+     },
+     {
+      "file": "images/avatar/heroines_megafon_hoshino_ami_megafon__3-mouth_open-6df36bf2.png",
+      "x": 314,
+      "y": 396
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_hoshino_ami_megafon__3-mouth_open-6df36bf2.png",
+      "x": 314,
+      "y": 396
      }
     ]
    }
@@ -11022,6 +11154,72 @@
    }
   },
   {
+   "masterId": "heroines_megafon_koharu_noka__2",
+   "pixelBytes": 42772,
+   "base": "images/avatar/heroines_megafon_koharu_noka__2-base-b7ae7b76.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_koharu_noka__2-eyes_closed-89fbfef8.png",
+      "x": 272,
+      "y": 256
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_koharu_noka__2-eyes_happy-cf7fecf9.png",
+      "x": 272,
+      "y": 256
+     },
+     {
+      "file": "images/avatar/heroines_megafon_koharu_noka__2-mouth_open-9f7599ea.png",
+      "x": 318,
+      "y": 310
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_koharu_noka__2-mouth_open-9f7599ea.png",
+      "x": 318,
+      "y": 310
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_megafon_koharu_noka__3",
+   "pixelBytes": 46809,
+   "base": "images/avatar/heroines_megafon_koharu_noka__3-base-a3c190ad.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_koharu_noka__3-eyes_closed-8611c803.png",
+      "x": 292,
+      "y": 290
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_koharu_noka__3-eyes_happy-70bbc999.png",
+      "x": 292,
+      "y": 290
+     },
+     {
+      "file": "images/avatar/heroines_megafon_koharu_noka__3-mouth_open-aa689305.png",
+      "x": 338,
+      "y": 346
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_koharu_noka__3-mouth_open-aa689305.png",
+      "x": 338,
+      "y": 346
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_megafon_miyashiro_yuki",
    "pixelBytes": 42855,
    "base": "images/avatar/heroines_megafon_miyashiro_yuki-base-b18e020e.webp",
@@ -11050,6 +11248,72 @@
       "file": "images/avatar/heroines_megafon_miyashiro_yuki-mouth_open-6ab78a84.png",
       "x": 348,
       "y": 392
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_megafon_miyashiro_yuki__2",
+   "pixelBytes": 45274,
+   "base": "images/avatar/heroines_megafon_miyashiro_yuki__2-base-6a9e4fcf.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_miyashiro_yuki__2-eyes_closed-a256fd73.png",
+      "x": 254,
+      "y": 330
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_miyashiro_yuki__2-eyes_happy-4dcb01c3.png",
+      "x": 254,
+      "y": 330
+     },
+     {
+      "file": "images/avatar/heroines_megafon_miyashiro_yuki__2-mouth_open-c63ad63e.png",
+      "x": 302,
+      "y": 384
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_miyashiro_yuki__2-mouth_open-c63ad63e.png",
+      "x": 302,
+      "y": 384
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_megafon_miyashiro_yuki__3",
+   "pixelBytes": 41247,
+   "base": "images/avatar/heroines_megafon_miyashiro_yuki__3-base-cb6ea14d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_miyashiro_yuki__3-eyes_closed-595ecb89.png",
+      "x": 242,
+      "y": 328
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_miyashiro_yuki__3-eyes_happy-5073b6e9.png",
+      "x": 242,
+      "y": 328
+     },
+     {
+      "file": "images/avatar/heroines_megafon_miyashiro_yuki__3-mouth_open-be081578.png",
+      "x": 292,
+      "y": 386
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_miyashiro_yuki__3-mouth_open-be081578.png",
+      "x": 292,
+      "y": 386
      }
     ]
    }
@@ -11088,6 +11352,72 @@
    }
   },
   {
+   "masterId": "heroines_megafon_ramune_iroha__2",
+   "pixelBytes": 42445,
+   "base": "images/avatar/heroines_megafon_ramune_iroha__2-base-2ceaabdf.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_ramune_iroha__2-eyes_closed-a489e908.png",
+      "x": 250,
+      "y": 326
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_ramune_iroha__2-eyes_happy-41b86f4a.png",
+      "x": 250,
+      "y": 326
+     },
+     {
+      "file": "images/avatar/heroines_megafon_ramune_iroha__2-mouth_open-269b6f82.png",
+      "x": 298,
+      "y": 382
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_ramune_iroha__2-mouth_open-269b6f82.png",
+      "x": 298,
+      "y": 382
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_megafon_ramune_iroha__3",
+   "pixelBytes": 50020,
+   "base": "images/avatar/heroines_megafon_ramune_iroha__3-base-112aab42.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_ramune_iroha__3-eyes_closed-58b0e053.png",
+      "x": 240,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_ramune_iroha__3-eyes_happy-6e7e595b.png",
+      "x": 240,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/heroines_megafon_ramune_iroha__3-mouth_open-ac5f7cb2.png",
+      "x": 280,
+      "y": 362
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_ramune_iroha__3-mouth_open-ac5f7cb2.png",
+      "x": 280,
+      "y": 362
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_megafon_wakumo_roko",
    "pixelBytes": 41153,
    "base": "images/avatar/heroines_megafon_wakumo_roko-base-fca2daa6.webp",
@@ -11116,6 +11446,72 @@
       "file": "images/avatar/heroines_megafon_wakumo_roko-mouth_open-4d183096.png",
       "x": 340,
       "y": 380
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_megafon_wakumo_roko__2",
+   "pixelBytes": 44502,
+   "base": "images/avatar/heroines_megafon_wakumo_roko__2-base-51aa0f66.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__2-eyes_closed-d18cb69f.png",
+      "x": 262,
+      "y": 324
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__2-eyes_happy-f1e5cb13.png",
+      "x": 262,
+      "y": 324
+     },
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__2-mouth_open-33e04fd1.png",
+      "x": 312,
+      "y": 382
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__2-mouth_open-33e04fd1.png",
+      "x": 312,
+      "y": 382
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_megafon_wakumo_roko__3",
+   "pixelBytes": 54947,
+   "base": "images/avatar/heroines_megafon_wakumo_roko__3-base-98a2aab7.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__3-eyes_closed-bbc90af7.png",
+      "x": 358,
+      "y": 322
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__3-eyes_happy-789b9868.png",
+      "x": 358,
+      "y": 322
+     },
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__3-mouth_open-2a3d0e2f.png",
+      "x": 404,
+      "y": 378
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__3-mouth_open-2a3d0e2f.png",
+      "x": 404,
+      "y": 378
      }
     ]
    }

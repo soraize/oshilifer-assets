@@ -1158,6 +1158,39 @@
    }
   },
   {
+   "masterId": "heroines_dress_code_hayasaka_wamu__2",
+   "pixelBytes": 49316,
+   "base": "images/avatar/heroines_dress_code_hayasaka_wamu__2-base-f39d9d78.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_hayasaka_wamu__2-eyes_closed-e120afdf.png",
+      "x": 264,
+      "y": 310
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_hayasaka_wamu__2-eyes_happy-69b22ebf.png",
+      "x": 264,
+      "y": 310
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_hayasaka_wamu__2-mouth_open-91b7c9cf.png",
+      "x": 310,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_hayasaka_wamu__2-mouth_open-91b7c9cf.png",
+      "x": 310,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_dress_code_momomiya_mimo",
    "pixelBytes": 52851,
    "base": "images/avatar/heroines_dress_code_momomiya_mimo-base-569c5192.webp",
@@ -1186,6 +1219,105 @@
       "file": "images/avatar/heroines_dress_code_momomiya_mimo-mouth_open-d0ee4dcf.png",
       "x": 284,
       "y": 386
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_dress_code_momomiya_mimo__2",
+   "pixelBytes": 49705,
+   "base": "images/avatar/heroines_dress_code_momomiya_mimo__2-base-7a27c642.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__2-eyes_closed-5d019614.png",
+      "x": 244,
+      "y": 342
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__2-eyes_happy-a43b2078.png",
+      "x": 244,
+      "y": 342
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__2-mouth_open-848a4dbc.png",
+      "x": 292,
+      "y": 398
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__2-mouth_open-848a4dbc.png",
+      "x": 292,
+      "y": 398
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_dress_code_momomiya_mimo__3",
+   "pixelBytes": 35026,
+   "base": "images/avatar/heroines_dress_code_momomiya_mimo__3-base-39331226.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__3-eyes_closed-b6a633e1.png",
+      "x": 244,
+      "y": 340
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__3-eyes_happy-3ee66aac.png",
+      "x": 244,
+      "y": 340
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__3-mouth_open-7c32351c.png",
+      "x": 290,
+      "y": 392
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__3-mouth_open-7c32351c.png",
+      "x": 290,
+      "y": 392
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_dress_code_momomiya_mimo__4",
+   "pixelBytes": 41159,
+   "base": "images/avatar/heroines_dress_code_momomiya_mimo__4-base-4efb8d30.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__4-eyes_closed-a4fea0a1.png",
+      "x": 250,
+      "y": 218
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__4-eyes_happy-35247ff3.png",
+      "x": 250,
+      "y": 218
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__4-mouth_open-ccd544c3.png",
+      "x": 296,
+      "y": 274
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_momomiya_mimo__4-mouth_open-ccd544c3.png",
+      "x": 296,
+      "y": 274
      }
     ]
    }
@@ -1224,6 +1356,72 @@
    }
   },
   {
+   "masterId": "heroines_dress_code_otogi_rilum__2",
+   "pixelBytes": 49423,
+   "base": "images/avatar/heroines_dress_code_otogi_rilum__2-base-435c7a2d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum__2-eyes_closed-2da1dbe1.png",
+      "x": 266,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum__2-eyes_happy-408fb1b7.png",
+      "x": 266,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum__2-mouth_open-47def5e0.png",
+      "x": 312,
+      "y": 374
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum__2-mouth_open-47def5e0.png",
+      "x": 312,
+      "y": 374
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_dress_code_otogi_rilum__3",
+   "pixelBytes": 45587,
+   "base": "images/avatar/heroines_dress_code_otogi_rilum__3-base-d253c26a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum__3-eyes_closed-8fe19088.png",
+      "x": 254,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum__3-eyes_happy-fcbe9308.png",
+      "x": 254,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum__3-mouth_open-d7bbdff6.png",
+      "x": 300,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_otogi_rilum__3-mouth_open-d7bbdff6.png",
+      "x": 300,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_dress_code_tsukino_anon",
    "pixelBytes": 52733,
    "base": "images/avatar/heroines_dress_code_tsukino_anon-base-c1ea0f56.webp",
@@ -1251,6 +1449,39 @@
      {
       "file": "images/avatar/heroines_dress_code_tsukino_anon-mouth_open-43cd6044.png",
       "x": 296,
+      "y": 348
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_dress_code_tsukino_anon__2",
+   "pixelBytes": 52258,
+   "base": "images/avatar/heroines_dress_code_tsukino_anon__2-base-4f7bb6fa.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_tsukino_anon__2-eyes_closed-2e69803a.png",
+      "x": 254,
+      "y": 286
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_tsukino_anon__2-eyes_happy-b5a14385.png",
+      "x": 254,
+      "y": 286
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_tsukino_anon__2-mouth_open-5e5d3a3f.png",
+      "x": 298,
+      "y": 348
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_tsukino_anon__2-mouth_open-5e5d3a3f.png",
+      "x": 298,
       "y": 348
      }
     ]
@@ -14772,6 +15003,39 @@
    }
   },
   {
+   "masterId": "heroines_parallel_cider_hazuki_mitsuha__2",
+   "pixelBytes": 41866,
+   "base": "images/avatar/heroines_parallel_cider_hazuki_mitsuha__2-base-bfab0b90.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_hazuki_mitsuha__2-eyes_closed-ed6c2447.png",
+      "x": 250,
+      "y": 282
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_hazuki_mitsuha__2-eyes_happy-a0858097.png",
+      "x": 250,
+      "y": 282
+     },
+     {
+      "file": "images/avatar/heroines_parallel_cider_hazuki_mitsuha__2-mouth_open-1418ee6e.png",
+      "x": 296,
+      "y": 338
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_hazuki_mitsuha__2-mouth_open-1418ee6e.png",
+      "x": 296,
+      "y": 338
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_parallel_cider_kano_kurea",
    "pixelBytes": 51157,
    "base": "images/avatar/heroines_parallel_cider_kano_kurea-base-84277b9b.webp",
@@ -14833,6 +15097,39 @@
       "file": "images/avatar/heroines_parallel_cider_kosaka_mion-mouth_open-a6c229c7.png",
       "x": 300,
       "y": 418
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_parallel_cider_kosaka_mion__2",
+   "pixelBytes": 50315,
+   "base": "images/avatar/heroines_parallel_cider_kosaka_mion__2-base-fad748ce.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_kosaka_mion__2-eyes_closed-9c50bc29.png",
+      "x": 220,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_kosaka_mion__2-eyes_happy-17f3806d.png",
+      "x": 220,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/heroines_parallel_cider_kosaka_mion__2-mouth_open-d8c672f9.png",
+      "x": 270,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_kosaka_mion__2-mouth_open-d8c672f9.png",
+      "x": 270,
+      "y": 372
      }
     ]
    }
@@ -14904,6 +15201,39 @@
    }
   },
   {
+   "masterId": "heroines_parallel_cider_usami_ako__2",
+   "pixelBytes": 42842,
+   "base": "images/avatar/heroines_parallel_cider_usami_ako__2-base-8e176b4d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_usami_ako__2-eyes_closed-6ad55008.png",
+      "x": 264,
+      "y": 298
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_usami_ako__2-eyes_happy-6de9a73b.png",
+      "x": 264,
+      "y": 298
+     },
+     {
+      "file": "images/avatar/heroines_parallel_cider_usami_ako__2-mouth_open-b2fffd96.png",
+      "x": 308,
+      "y": 348
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_usami_ako__2-mouth_open-b2fffd96.png",
+      "x": 308,
+      "y": 348
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_parallel_cider_yuuki_ai",
    "pixelBytes": 46845,
    "base": "images/avatar/heroines_parallel_cider_yuuki_ai-base-68976d93.webp",
@@ -14931,6 +15261,39 @@
      {
       "file": "images/avatar/heroines_parallel_cider_yuuki_ai-mouth_open-6e266409.png",
       "x": 312,
+      "y": 328
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_parallel_cider_yuuki_ai__2",
+   "pixelBytes": 41361,
+   "base": "images/avatar/heroines_parallel_cider_yuuki_ai__2-base-53b8447f.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_yuuki_ai__2-eyes_closed-3ba874b5.png",
+      "x": 244,
+      "y": 270
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_yuuki_ai__2-eyes_happy-35f4f24b.png",
+      "x": 244,
+      "y": 270
+     },
+     {
+      "file": "images/avatar/heroines_parallel_cider_yuuki_ai__2-mouth_open-5d152f93.png",
+      "x": 290,
+      "y": 328
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_parallel_cider_yuuki_ai__2-mouth_open-5d152f93.png",
+      "x": 290,
       "y": 328
      }
     ]
@@ -16159,6 +16522,39 @@
       "file": "images/avatar/heroines_tenrin_nanase_nico-mouth_open-d78dcc5b.png",
       "x": 302,
       "y": 386
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_nanase_nico__2",
+   "pixelBytes": 45318,
+   "base": "images/avatar/heroines_tenrin_nanase_nico__2-base-29050b02.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_nanase_nico__2-eyes_closed-66d07d13.png",
+      "x": 256,
+      "y": 366
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_nanase_nico__2-eyes_happy-eb95c2ca.png",
+      "x": 256,
+      "y": 366
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_nanase_nico__2-mouth_open-3b42eef1.png",
+      "x": 302,
+      "y": 420
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_nanase_nico__2-mouth_open-3b42eef1.png",
+      "x": 302,
+      "y": 420
      }
     ]
    }

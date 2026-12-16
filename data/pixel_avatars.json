@@ -3336,6 +3336,39 @@
    }
   },
   {
+   "masterId": "heroines_heroines_kenkyuusei_hirose_rimu__2",
+   "pixelBytes": 50386,
+   "base": "images/avatar/heroines_heroines_kenkyuusei_hirose_rimu__2-base-f55fb53d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_hirose_rimu__2-eyes_closed-5cc32f97.png",
+      "x": 248,
+      "y": 276
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_hirose_rimu__2-eyes_happy-1613d760.png",
+      "x": 248,
+      "y": 276
+     },
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_hirose_rimu__2-mouth_open-9c30feb4.png",
+      "x": 298,
+      "y": 334
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_hirose_rimu__2-mouth_open-9c30feb4.png",
+      "x": 298,
+      "y": 334
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_heroines_kenkyuusei_konami_koyu",
    "pixelBytes": 42799,
    "base": "images/avatar/heroines_heroines_kenkyuusei_konami_koyu-base-b8efd1b7.webp",

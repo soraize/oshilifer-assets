@@ -36,6 +36,72 @@
    }
   },
   {
+   "masterId": "heroines_adamlilith_miki_ray__2",
+   "pixelBytes": 56968,
+   "base": "images/avatar/heroines_adamlilith_miki_ray__2-base-c9cc06a2.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray__2-eyes_closed-c4e70838.png",
+      "x": 268,
+      "y": 306
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray__2-eyes_happy-d06cd0d1.png",
+      "x": 268,
+      "y": 306
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray__2-mouth_open-a79cbaf6.png",
+      "x": 316,
+      "y": 362
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray__2-mouth_open-a79cbaf6.png",
+      "x": 316,
+      "y": 362
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_adamlilith_miki_ray__3",
+   "pixelBytes": 54619,
+   "base": "images/avatar/heroines_adamlilith_miki_ray__3-base-a91a647a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray__3-eyes_closed-187c43f2.png",
+      "x": 220,
+      "y": 264
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray__3-eyes_happy-ef8d1517.png",
+      "x": 220,
+      "y": 264
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray__3-mouth_open-62b4bf55.png",
+      "x": 286,
+      "y": 334
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miki_ray__3-mouth_open-62b4bf55.png",
+      "x": 286,
+      "y": 334
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_adamlilith_miyako_yuna",
    "pixelBytes": 55250,
    "base": "images/avatar/heroines_adamlilith_miyako_yuna-base-c55aa6aa.webp",
@@ -64,6 +130,72 @@
       "file": "images/avatar/heroines_adamlilith_miyako_yuna-mouth_open-91f82766.png",
       "x": 242,
       "y": 282
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_adamlilith_miyako_yuna__2",
+   "pixelBytes": 55316,
+   "base": "images/avatar/heroines_adamlilith_miyako_yuna__2-base-225a6cd5.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna__2-eyes_closed-e4585bd4.png",
+      "x": 264,
+      "y": 274
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna__2-eyes_happy-a2f1cdd0.png",
+      "x": 264,
+      "y": 274
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna__2-mouth_open-4b2fb06a.png",
+      "x": 310,
+      "y": 330
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna__2-mouth_open-4b2fb06a.png",
+      "x": 310,
+      "y": 330
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_adamlilith_miyako_yuna__3",
+   "pixelBytes": 46849,
+   "base": "images/avatar/heroines_adamlilith_miyako_yuna__3-base-ed941a24.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna__3-eyes_closed-5d491d26.png",
+      "x": 262,
+      "y": 284
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna__3-eyes_happy-8714a935.png",
+      "x": 262,
+      "y": 284
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna__3-mouth_open-a61d14f3.png",
+      "x": 306,
+      "y": 342
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_miyako_yuna__3-mouth_open-a61d14f3.png",
+      "x": 306,
+      "y": 342
      }
     ]
    }
@@ -102,6 +234,72 @@
    }
   },
   {
+   "masterId": "heroines_adamlilith_otoha_rizu__2",
+   "pixelBytes": 53070,
+   "base": "images/avatar/heroines_adamlilith_otoha_rizu__2-base-79930bf2.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu__2-eyes_closed-fb34116f.png",
+      "x": 276,
+      "y": 332
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu__2-eyes_happy-225d0c89.png",
+      "x": 276,
+      "y": 332
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu__2-mouth_open-b8467d1f.png",
+      "x": 324,
+      "y": 398
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu__2-mouth_open-b8467d1f.png",
+      "x": 324,
+      "y": 398
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_adamlilith_otoha_rizu__3",
+   "pixelBytes": 51994,
+   "base": "images/avatar/heroines_adamlilith_otoha_rizu__3-base-2160ea5a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu__3-eyes_closed-e9b41586.png",
+      "x": 290,
+      "y": 348
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu__3-eyes_happy-c22240fe.png",
+      "x": 290,
+      "y": 348
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu__3-mouth_open-98215206.png",
+      "x": 342,
+      "y": 402
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_otoha_rizu__3-mouth_open-98215206.png",
+      "x": 342,
+      "y": 402
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_adamlilith_yayoi_yamu",
    "pixelBytes": 55428,
    "base": "images/avatar/heroines_adamlilith_yayoi_yamu-base-4d63d720.webp",
@@ -129,6 +327,72 @@
      {
       "file": "images/avatar/heroines_adamlilith_yayoi_yamu-mouth_open-b3a4aa2f.png",
       "x": 300,
+      "y": 362
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_adamlilith_yayoi_yamu__2",
+   "pixelBytes": 64637,
+   "base": "images/avatar/heroines_adamlilith_yayoi_yamu__2-base-860d3319.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu__2-eyes_closed-5c7e1108.png",
+      "x": 214,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu__2-eyes_happy-3e351090.png",
+      "x": 214,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu__2-mouth_open-e7aadab6.png",
+      "x": 266,
+      "y": 362
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu__2-mouth_open-e7aadab6.png",
+      "x": 266,
+      "y": 362
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_adamlilith_yayoi_yamu__3",
+   "pixelBytes": 54271,
+   "base": "images/avatar/heroines_adamlilith_yayoi_yamu__3-base-4b28f3ba.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu__3-eyes_closed-b5d0de3f.png",
+      "x": 290,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu__3-eyes_happy-01cc0c76.png",
+      "x": 290,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu__3-mouth_open-2a051b4c.png",
+      "x": 336,
+      "y": 362
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_adamlilith_yayoi_yamu__3-mouth_open-2a051b4c.png",
+      "x": 336,
       "y": 362
      }
     ]
@@ -15834,6 +16098,39 @@
    }
   },
   {
+   "masterId": "heroines_tenrin_kasumi_ageha__2",
+   "pixelBytes": 54751,
+   "base": "images/avatar/heroines_tenrin_kasumi_ageha__2-base-a20e01d4.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha__2-eyes_closed-f3373b78.png",
+      "x": 264,
+      "y": 300
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha__2-eyes_happy-5e9ee577.png",
+      "x": 264,
+      "y": 300
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha__2-mouth_open-8951c632.png",
+      "x": 310,
+      "y": 354
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha__2-mouth_open-8951c632.png",
+      "x": 310,
+      "y": 354
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_tenrin_nanase_nico",
    "pixelBytes": 40889,
    "base": "images/avatar/heroines_tenrin_nanase_nico-base-6f8d5ed8.webp",
@@ -15895,6 +16192,39 @@
       "file": "images/avatar/heroines_tenrin_no_more_chacha-mouth_open-ce4873e4.png",
       "x": 296,
       "y": 414
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_no_more_chacha__2",
+   "pixelBytes": 48811,
+   "base": "images/avatar/heroines_tenrin_no_more_chacha__2-base-952a0248.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_no_more_chacha__2-eyes_closed-e25fae28.png",
+      "x": 258,
+      "y": 330
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_no_more_chacha__2-eyes_happy-de419e78.png",
+      "x": 258,
+      "y": 330
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_no_more_chacha__2-mouth_open-4d6776c6.png",
+      "x": 304,
+      "y": 388
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_no_more_chacha__2-mouth_open-4d6776c6.png",
+      "x": 304,
+      "y": 388
      }
     ]
    }
@@ -15966,6 +16296,39 @@
    }
   },
   {
+   "masterId": "heroines_tenrin_renge_urara__2",
+   "pixelBytes": 59274,
+   "base": "images/avatar/heroines_tenrin_renge_urara__2-base-1cd64783.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_renge_urara__2-eyes_closed-80d37e9d.png",
+      "x": 344,
+      "y": 324
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_renge_urara__2-eyes_happy-d5e7400b.png",
+      "x": 344,
+      "y": 324
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_renge_urara__2-mouth_open-c8b54762.png",
+      "x": 392,
+      "y": 378
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_renge_urara__2-mouth_open-c8b54762.png",
+      "x": 392,
+      "y": 378
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_tenrin_shirasu_ayan",
    "pixelBytes": 45911,
    "base": "images/avatar/heroines_tenrin_shirasu_ayan-base-af25f02a.webp",
@@ -15994,6 +16357,39 @@
       "file": "images/avatar/heroines_tenrin_shirasu_ayan-mouth_open-a25a0fec.png",
       "x": 352,
       "y": 330
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_shirasu_ayan__2",
+   "pixelBytes": 51895,
+   "base": "images/avatar/heroines_tenrin_shirasu_ayan__2-base-8e50f051.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_shirasu_ayan__2-eyes_closed-d078a40b.png",
+      "x": 260,
+      "y": 286
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_shirasu_ayan__2-eyes_happy-f6dbbedf.png",
+      "x": 260,
+      "y": 286
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_shirasu_ayan__2-mouth_open-6f3f3c45.png",
+      "x": 308,
+      "y": 344
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_shirasu_ayan__2-mouth_open-6f3f3c45.png",
+      "x": 308,
+      "y": 344
      }
     ]
    }

@@ -432,6 +432,39 @@
    }
   },
   {
+   "masterId": "heroines_akishibu_project_amakawa_hotaru__101",
+   "pixelBytes": 50100,
+   "base": "images/avatar/heroines_akishibu_project_amakawa_hotaru__101-base-8fd4e0d8.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_amakawa_hotaru__101-eyes_closed-5568d9a4.png",
+      "x": 276,
+      "y": 286
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_amakawa_hotaru__101-eyes_happy-617fbda6.png",
+      "x": 276,
+      "y": 286
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_amakawa_hotaru__101-mouth_open-90762837.png",
+      "x": 328,
+      "y": 342
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_amakawa_hotaru__101-mouth_open-90762837.png",
+      "x": 328,
+      "y": 342
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_akishibu_project_aoi_fuu_akishibu_project",
    "pixelBytes": 44862,
    "base": "images/avatar/heroines_akishibu_project_aoi_fuu_akishibu_project-base-298b2372.webp",
@@ -724,6 +757,39 @@
       "file": "images/avatar/heroines_akishibu_project_mikoto_manami-mouth_open-c5698853.png",
       "x": 302,
       "y": 298
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_akishibu_project_mikoto_manami__2",
+   "pixelBytes": 37410,
+   "base": "images/avatar/heroines_akishibu_project_mikoto_manami__2-base-655fc992.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_mikoto_manami__2-eyes_closed-e283ce99.png",
+      "x": 260,
+      "y": 248
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_mikoto_manami__2-eyes_happy-7beb8284.png",
+      "x": 260,
+      "y": 248
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_mikoto_manami__2-mouth_open-3bbfe7a0.png",
+      "x": 318,
+      "y": 300
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_mikoto_manami__2-mouth_open-3bbfe7a0.png",
+      "x": 318,
+      "y": 300
      }
     ]
    }
@@ -2968,6 +3034,39 @@
       "file": "images/avatar/heroines_haruka_echo_hirasawa_kae-mouth_open-fad6fdb0.png",
       "x": 316,
       "y": 334
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_haruka_echo_hirasawa_kae__100",
+   "pixelBytes": 41405,
+   "base": "images/avatar/heroines_haruka_echo_hirasawa_kae__100-base-f621f529.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae__100-eyes_closed-6096492e.png",
+      "x": 246,
+      "y": 262
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae__100-eyes_happy-1bf66550.png",
+      "x": 246,
+      "y": 262
+     },
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae__100-mouth_open-d62207b4.png",
+      "x": 300,
+      "y": 314
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae__100-mouth_open-d62207b4.png",
+      "x": 300,
+      "y": 314
      }
     ]
    }
@@ -13068,6 +13167,105 @@
    }
   },
   {
+   "masterId": "heroines_last_scene_amo_shiori__100",
+   "pixelBytes": 33515,
+   "base": "images/avatar/heroines_last_scene_amo_shiori__100-base-3b08f995.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__100-eyes_closed-73497dbf.png",
+      "x": 258,
+      "y": 328
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__100-eyes_happy-a42d9870.png",
+      "x": 258,
+      "y": 328
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__100-mouth_open-daeecaa0.png",
+      "x": 302,
+      "y": 388
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__100-mouth_open-daeecaa0.png",
+      "x": 302,
+      "y": 388
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_amo_shiori__101",
+   "pixelBytes": 35592,
+   "base": "images/avatar/heroines_last_scene_amo_shiori__101-base-c46817eb.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__101-eyes_closed-d0ecb75e.png",
+      "x": 260,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__101-eyes_happy-0f6e53ba.png",
+      "x": 260,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__101-mouth_open-dcd5b51a.png",
+      "x": 308,
+      "y": 380
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__101-mouth_open-dcd5b51a.png",
+      "x": 308,
+      "y": 380
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_amo_shiori__102",
+   "pixelBytes": 41981,
+   "base": "images/avatar/heroines_last_scene_amo_shiori__102-base-f847ffe6.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__102-eyes_closed-1bcbf42c.png",
+      "x": 312,
+      "y": 338
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__102-eyes_happy-131008d5.png",
+      "x": 312,
+      "y": 338
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__102-mouth_open-49142a5d.png",
+      "x": 366,
+      "y": 396
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__102-mouth_open-49142a5d.png",
+      "x": 366,
+      "y": 396
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_last_scene_amo_shiori__2",
    "pixelBytes": 44600,
    "base": "images/avatar/heroines_last_scene_amo_shiori__2-base-bebf4ce6.webp",
@@ -13162,6 +13360,138 @@
       "file": "images/avatar/heroines_last_scene_koga_mirei-mouth_open-0c7d4839.png",
       "x": 300,
       "y": 394
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_koga_mirei__100",
+   "pixelBytes": 37877,
+   "base": "images/avatar/heroines_last_scene_koga_mirei__100-base-c05e012b.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__100-eyes_closed-e53b2824.png",
+      "x": 262,
+      "y": 334
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__100-eyes_happy-ced8c293.png",
+      "x": 262,
+      "y": 334
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__100-mouth_open-4915355f.png",
+      "x": 318,
+      "y": 392
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__100-mouth_open-4915355f.png",
+      "x": 318,
+      "y": 392
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_koga_mirei__101",
+   "pixelBytes": 41488,
+   "base": "images/avatar/heroines_last_scene_koga_mirei__101-base-6f6ad6da.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__101-eyes_closed-eb78ba7b.png",
+      "x": 252,
+      "y": 338
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__101-eyes_happy-a59fade6.png",
+      "x": 252,
+      "y": 338
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__101-mouth_open-6b070d0d.png",
+      "x": 300,
+      "y": 392
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__101-mouth_open-6b070d0d.png",
+      "x": 300,
+      "y": 392
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_koga_mirei__102",
+   "pixelBytes": 40397,
+   "base": "images/avatar/heroines_last_scene_koga_mirei__102-base-e1537552.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__102-eyes_closed-1ac0efca.png",
+      "x": 298,
+      "y": 328
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__102-eyes_happy-ef04ebe3.png",
+      "x": 298,
+      "y": 328
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__102-mouth_open-fb27bb51.png",
+      "x": 334,
+      "y": 394
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__102-mouth_open-fb27bb51.png",
+      "x": 334,
+      "y": 394
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_koga_mirei__103",
+   "pixelBytes": 36212,
+   "base": "images/avatar/heroines_last_scene_koga_mirei__103-base-731cc394.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__103-eyes_closed-557b1427.png",
+      "x": 256,
+      "y": 332
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__103-eyes_happy-5b426640.png",
+      "x": 256,
+      "y": 332
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__103-mouth_open-f5766c44.png",
+      "x": 310,
+      "y": 392
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_koga_mirei__103-mouth_open-f5766c44.png",
+      "x": 310,
+      "y": 392
      }
     ]
    }

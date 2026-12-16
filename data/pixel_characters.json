@@ -7900,6 +7900,17 @@
       "name": "小熊まむ",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_heroines_kenkyuusei_hirose_rimu__2",
+      "file": "images/pixel/heroines_heroines_kenkyuusei_hirose_rimu__2.png",
+      "heightCm": 162,
+      "width": 324,
+      "height": 652,
+      "bytes": 50386,
+      "name": "広瀬こより",
+      "groupId": "heroines_megafon",
+      "groupName": "MEGAFON"
     }
   ]
 }

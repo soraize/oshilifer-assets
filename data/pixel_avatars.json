@@ -11121,6 +11121,39 @@
    }
   },
   {
+   "masterId": "heroines_imin_hanasaki_furan__101",
+   "pixelBytes": 44936,
+   "base": "images/avatar/heroines_imin_hanasaki_furan__101-base-12b8ea41.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_imin_hanasaki_furan__101-eyes_closed-e6feba70.png",
+      "x": 254,
+      "y": 294
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_imin_hanasaki_furan__101-eyes_happy-586faa9a.png",
+      "x": 254,
+      "y": 294
+     },
+     {
+      "file": "images/avatar/heroines_imin_hanasaki_furan__101-mouth_open-f142f4f7.png",
+      "x": 304,
+      "y": 352
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_imin_hanasaki_furan__101-mouth_open-f142f4f7.png",
+      "x": 304,
+      "y": 352
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_imin_hanasaki_furan__2",
    "pixelBytes": 48016,
    "base": "images/avatar/heroines_imin_hanasaki_furan__2-base-872af322.webp",
@@ -21048,6 +21081,39 @@
    }
   },
   {
+   "masterId": "heroines_umekomachi_amaou_ichigo__100",
+   "pixelBytes": 40517,
+   "base": "images/avatar/heroines_umekomachi_amaou_ichigo__100-base-9581f1bf.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_umekomachi_amaou_ichigo__100-eyes_closed-c1c8ad54.png",
+      "x": 250,
+      "y": 272
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_umekomachi_amaou_ichigo__100-eyes_happy-5321ab4d.png",
+      "x": 250,
+      "y": 272
+     },
+     {
+      "file": "images/avatar/heroines_umekomachi_amaou_ichigo__100-mouth_open-279021fd.png",
+      "x": 300,
+      "y": 328
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_umekomachi_amaou_ichigo__100-mouth_open-279021fd.png",
+      "x": 300,
+      "y": 328
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_umekomachi_chano_wakana",
    "pixelBytes": 44244,
    "base": "images/avatar/heroines_umekomachi_chano_wakana-base-342c9407.webp",
@@ -21081,6 +21147,39 @@
    }
   },
   {
+   "masterId": "heroines_umekomachi_chano_wakana__100",
+   "pixelBytes": 39055,
+   "base": "images/avatar/heroines_umekomachi_chano_wakana__100-base-d78826e9.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_umekomachi_chano_wakana__100-eyes_closed-bd34bde4.png",
+      "x": 292,
+      "y": 284
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_umekomachi_chano_wakana__100-eyes_happy-de65cacd.png",
+      "x": 292,
+      "y": 284
+     },
+     {
+      "file": "images/avatar/heroines_umekomachi_chano_wakana__100-mouth_open-f6788199.png",
+      "x": 350,
+      "y": 344
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_umekomachi_chano_wakana__100-mouth_open-f6788199.png",
+      "x": 350,
+      "y": 344
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_umekomachi_deshima_minato",
    "pixelBytes": 39736,
    "base": "images/avatar/heroines_umekomachi_deshima_minato-base-1a5ce22d.webp",
@@ -21109,6 +21208,39 @@
       "file": "images/avatar/heroines_umekomachi_deshima_minato-mouth_open-fe29af36.png",
       "x": 312,
       "y": 322
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_umekomachi_deshima_minato__100",
+   "pixelBytes": 35677,
+   "base": "images/avatar/heroines_umekomachi_deshima_minato__100-base-2a410f21.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_umekomachi_deshima_minato__100-eyes_closed-3e107f77.png",
+      "x": 180,
+      "y": 260
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_umekomachi_deshima_minato__100-eyes_happy-a1000e83.png",
+      "x": 180,
+      "y": 260
+     },
+     {
+      "file": "images/avatar/heroines_umekomachi_deshima_minato__100-mouth_open-7e9b6697.png",
+      "x": 232,
+      "y": 316
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_umekomachi_deshima_minato__100-mouth_open-7e9b6697.png",
+      "x": 232,
+      "y": 316
      }
     ]
    }
@@ -21180,6 +21312,39 @@
    }
   },
   {
+   "masterId": "heroines_umekomachi_haruhi_non__100",
+   "pixelBytes": 31966,
+   "base": "images/avatar/heroines_umekomachi_haruhi_non__100-base-73f83b28.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_umekomachi_haruhi_non__100-eyes_closed-17eb973f.png",
+      "x": 256,
+      "y": 350
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_umekomachi_haruhi_non__100-eyes_happy-14799507.png",
+      "x": 256,
+      "y": 350
+     },
+     {
+      "file": "images/avatar/heroines_umekomachi_haruhi_non__100-mouth_open-b27f9a2b.png",
+      "x": 300,
+      "y": 408
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_umekomachi_haruhi_non__100-mouth_open-b27f9a2b.png",
+      "x": 300,
+      "y": 408
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_umekomachi_honjo_yukari",
    "pixelBytes": 40408,
    "base": "images/avatar/heroines_umekomachi_honjo_yukari-base-dabd258c.webp",
@@ -21206,6 +21371,39 @@
     "open": [
      {
       "file": "images/avatar/heroines_umekomachi_honjo_yukari-mouth_open-298310e8.png",
+      "x": 304,
+      "y": 374
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_umekomachi_honjo_yukari__100",
+   "pixelBytes": 33647,
+   "base": "images/avatar/heroines_umekomachi_honjo_yukari__100-base-2cf2d57d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_umekomachi_honjo_yukari__100-eyes_closed-b8e9b030.png",
+      "x": 256,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_umekomachi_honjo_yukari__100-eyes_happy-832b3041.png",
+      "x": 256,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/heroines_umekomachi_honjo_yukari__100-mouth_open-ba89ee07.png",
+      "x": 304,
+      "y": 374
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_umekomachi_honjo_yukari__100-mouth_open-ba89ee07.png",
       "x": 304,
       "y": 374
      }
@@ -21246,6 +21444,39 @@
    }
   },
   {
+   "masterId": "heroines_umekomachi_kotoori_mon__100",
+   "pixelBytes": 34885,
+   "base": "images/avatar/heroines_umekomachi_kotoori_mon__100-base-8322db94.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_umekomachi_kotoori_mon__100-eyes_closed-246583d9.png",
+      "x": 256,
+      "y": 354
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_umekomachi_kotoori_mon__100-eyes_happy-6ab1f836.png",
+      "x": 256,
+      "y": 354
+     },
+     {
+      "file": "images/avatar/heroines_umekomachi_kotoori_mon__100-mouth_open-17d04449.png",
+      "x": 308,
+      "y": 410
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_umekomachi_kotoori_mon__100-mouth_open-17d04449.png",
+      "x": 308,
+      "y": 410
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_umekomachi_matsugae_anko",
    "pixelBytes": 48117,
    "base": "images/avatar/heroines_umekomachi_matsugae_anko-base-f78d9188.webp",
@@ -21276,6 +21507,33 @@
       "y": 376
      }
     ]
+   }
+  },
+  {
+   "masterId": "heroines_umekomachi_matsugae_anko__100",
+   "pixelBytes": 40506,
+   "base": "images/avatar/heroines_umekomachi_matsugae_anko__100-base-9c894a7c.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_umekomachi_matsugae_anko__100-eyes_closed-2df7fb72.png",
+      "x": 264,
+      "y": 322
+     },
+     {
+      "file": "images/avatar/heroines_umekomachi_matsugae_anko__100-mouth_closed-95bc5af5.png",
+      "x": 312,
+      "y": 378
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_umekomachi_matsugae_anko__100-eyes_happy-3bb4a5f8.png",
+      "x": 264,
+      "y": 322
+     }
+    ],
+    "open": []
    }
   },
   {
@@ -21345,6 +21603,39 @@
    }
   },
   {
+   "masterId": "heroines_umekomachi_mentai_tarako__101",
+   "pixelBytes": 48172,
+   "base": "images/avatar/heroines_umekomachi_mentai_tarako__101-base-feeb4380.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_umekomachi_mentai_tarako__101-eyes_closed-141790bb.png",
+      "x": 250,
+      "y": 232
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_umekomachi_mentai_tarako__101-eyes_happy-0fa444fa.png",
+      "x": 250,
+      "y": 232
+     },
+     {
+      "file": "images/avatar/heroines_umekomachi_mentai_tarako__101-mouth_open-e43588e4.png",
+      "x": 304,
+      "y": 292
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_umekomachi_mentai_tarako__101-mouth_open-e43588e4.png",
+      "x": 304,
+      "y": 292
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_umekomachi_momochi_tsumugi",
    "pixelBytes": 47502,
    "base": "images/avatar/heroines_umekomachi_momochi_tsumugi-base-36b7d63f.webp",
@@ -21378,6 +21669,39 @@
    }
   },
   {
+   "masterId": "heroines_umekomachi_momochi_tsumugi__100",
+   "pixelBytes": 36765,
+   "base": "images/avatar/heroines_umekomachi_momochi_tsumugi__100-base-e7cd0518.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_umekomachi_momochi_tsumugi__100-eyes_closed-1aadb40a.png",
+      "x": 182,
+      "y": 252
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_umekomachi_momochi_tsumugi__100-eyes_happy-8ebd8867.png",
+      "x": 182,
+      "y": 252
+     },
+     {
+      "file": "images/avatar/heroines_umekomachi_momochi_tsumugi__100-mouth_open-78c3035a.png",
+      "x": 240,
+      "y": 312
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_umekomachi_momochi_tsumugi__100-mouth_open-78c3035a.png",
+      "x": 240,
+      "y": 312
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_umekomachi_wakataka_nozomi",
    "pixelBytes": 41785,
    "base": "images/avatar/heroines_umekomachi_wakataka_nozomi-base-4c901d2a.webp",
@@ -21406,6 +21730,39 @@
       "file": "images/avatar/heroines_umekomachi_wakataka_nozomi-mouth_open-d35e1118.png",
       "x": 310,
       "y": 384
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_umekomachi_wakataka_nozomi__100",
+   "pixelBytes": 35554,
+   "base": "images/avatar/heroines_umekomachi_wakataka_nozomi__100-base-29014185.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_umekomachi_wakataka_nozomi__100-eyes_closed-9a9a909e.png",
+      "x": 248,
+      "y": 326
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_umekomachi_wakataka_nozomi__100-eyes_happy-ea44e931.png",
+      "x": 248,
+      "y": 326
+     },
+     {
+      "file": "images/avatar/heroines_umekomachi_wakataka_nozomi__100-mouth_open-fc3df738.png",
+      "x": 298,
+      "y": 380
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_umekomachi_wakataka_nozomi__100-mouth_open-fc3df738.png",
+      "x": 298,
+      "y": 380
      }
     ]
    }

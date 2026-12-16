@@ -465,6 +465,39 @@
    }
   },
   {
+   "masterId": "heroines_akishibu_project_aoi_fuu_akishibu_project__2",
+   "pixelBytes": 42909,
+   "base": "images/avatar/heroines_akishibu_project_aoi_fuu_akishibu_project__2-base-a095834e.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_aoi_fuu_akishibu_project__2-eyes_closed-1de7b889.png",
+      "x": 212,
+      "y": 296
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_aoi_fuu_akishibu_project__2-eyes_happy-41a8d38f.png",
+      "x": 212,
+      "y": 296
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_aoi_fuu_akishibu_project__2-mouth_open-937310ce.png",
+      "x": 260,
+      "y": 354
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_aoi_fuu_akishibu_project__2-mouth_open-937310ce.png",
+      "x": 260,
+      "y": 354
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_akishibu_project_kisaragi_nana",
    "pixelBytes": 54846,
    "base": "images/avatar/heroines_akishibu_project_kisaragi_nana-base-d029400a.webp",
@@ -493,6 +526,39 @@
       "file": "images/avatar/heroines_akishibu_project_kisaragi_nana-mouth_open-c3481d7b.png",
       "x": 298,
       "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_akishibu_project_kisaragi_nana__2",
+   "pixelBytes": 38937,
+   "base": "images/avatar/heroines_akishibu_project_kisaragi_nana__2-base-06f6606a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kisaragi_nana__2-eyes_closed-32b7ac88.png",
+      "x": 286,
+      "y": 304
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kisaragi_nana__2-eyes_happy-76349c5f.png",
+      "x": 286,
+      "y": 304
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_kisaragi_nana__2-mouth_open-d531b3c8.png",
+      "x": 336,
+      "y": 362
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kisaragi_nana__2-mouth_open-d531b3c8.png",
+      "x": 336,
+      "y": 362
      }
     ]
    }
@@ -531,6 +597,39 @@
    }
   },
   {
+   "masterId": "heroines_akishibu_project_kiyomi_run__2",
+   "pixelBytes": 37341,
+   "base": "images/avatar/heroines_akishibu_project_kiyomi_run__2-base-aa586f6a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kiyomi_run__2-eyes_closed-f7d0eefe.png",
+      "x": 258,
+      "y": 290
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kiyomi_run__2-eyes_happy-9de60e16.png",
+      "x": 258,
+      "y": 290
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_kiyomi_run__2-mouth_open-a182d6b3.png",
+      "x": 312,
+      "y": 348
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_kiyomi_run__2-mouth_open-a182d6b3.png",
+      "x": 312,
+      "y": 348
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_akishibu_project_matsui_rana",
    "pixelBytes": 52857,
    "base": "images/avatar/heroines_akishibu_project_matsui_rana-base-1ba810fa.webp",
@@ -557,6 +656,39 @@
     "open": [
      {
       "file": "images/avatar/heroines_akishibu_project_matsui_rana-mouth_open-4b8aec2a.png",
+      "x": 302,
+      "y": 346
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_akishibu_project_matsui_rana__2",
+   "pixelBytes": 35753,
+   "base": "images/avatar/heroines_akishibu_project_matsui_rana__2-base-c5861cfb.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_matsui_rana__2-eyes_closed-857e3428.png",
+      "x": 250,
+      "y": 288
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_matsui_rana__2-eyes_happy-3ddc965e.png",
+      "x": 250,
+      "y": 288
+     },
+     {
+      "file": "images/avatar/heroines_akishibu_project_matsui_rana__2-mouth_open-db0ba394.png",
+      "x": 302,
+      "y": 346
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_akishibu_project_matsui_rana__2-mouth_open-db0ba394.png",
       "x": 302,
       "y": 346
      }
@@ -16257,6 +16389,39 @@
    }
   },
   {
+   "masterId": "heroines_paradeeq_akarida_niji__2",
+   "pixelBytes": 43728,
+   "base": "images/avatar/heroines_paradeeq_akarida_niji__2-base-821eec19.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_paradeeq_akarida_niji__2-eyes_closed-ef1bdeea.png",
+      "x": 254,
+      "y": 326
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_paradeeq_akarida_niji__2-eyes_happy-675108f0.png",
+      "x": 254,
+      "y": 326
+     },
+     {
+      "file": "images/avatar/heroines_paradeeq_akarida_niji__2-mouth_open-973679a4.png",
+      "x": 302,
+      "y": 380
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_paradeeq_akarida_niji__2-mouth_open-973679a4.png",
+      "x": 302,
+      "y": 380
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_paradeeq_araki_runo",
    "pixelBytes": 48596,
    "base": "images/avatar/heroines_paradeeq_araki_runo-base-377eeb86.webp",
@@ -16284,6 +16449,39 @@
      {
       "file": "images/avatar/heroines_paradeeq_araki_runo-mouth_open-5ffb1ec0.png",
       "x": 308,
+      "y": 332
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_paradeeq_araki_runo__2",
+   "pixelBytes": 50488,
+   "base": "images/avatar/heroines_paradeeq_araki_runo__2-base-903719cc.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_paradeeq_araki_runo__2-eyes_closed-f01a7d1b.png",
+      "x": 252,
+      "y": 276
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_paradeeq_araki_runo__2-eyes_happy-b8311725.png",
+      "x": 252,
+      "y": 276
+     },
+     {
+      "file": "images/avatar/heroines_paradeeq_araki_runo__2-mouth_open-969450f8.png",
+      "x": 298,
+      "y": 332
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_paradeeq_araki_runo__2-mouth_open-969450f8.png",
+      "x": 298,
       "y": 332
      }
     ]
@@ -16318,6 +16516,39 @@
       "file": "images/avatar/heroines_paradeeq_hamabe_shizuku-mouth_open-7ae26cf6.png",
       "x": 320,
       "y": 386
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_paradeeq_hamabe_shizuku__2",
+   "pixelBytes": 43626,
+   "base": "images/avatar/heroines_paradeeq_hamabe_shizuku__2-base-754d5f56.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_paradeeq_hamabe_shizuku__2-eyes_closed-308d6cea.png",
+      "x": 266,
+      "y": 328
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_paradeeq_hamabe_shizuku__2-eyes_happy-88465cee.png",
+      "x": 266,
+      "y": 328
+     },
+     {
+      "file": "images/avatar/heroines_paradeeq_hamabe_shizuku__2-mouth_open-0c394f06.png",
+      "x": 314,
+      "y": 382
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_paradeeq_hamabe_shizuku__2-mouth_open-0c394f06.png",
+      "x": 314,
+      "y": 382
      }
     ]
    }
@@ -16389,6 +16620,39 @@
    }
   },
   {
+   "masterId": "heroines_paradeeq_kurusu_yuru__2",
+   "pixelBytes": 49026,
+   "base": "images/avatar/heroines_paradeeq_kurusu_yuru__2-base-6137811a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_paradeeq_kurusu_yuru__2-eyes_closed-928d14ba.png",
+      "x": 256,
+      "y": 298
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_paradeeq_kurusu_yuru__2-eyes_happy-9b4c8a81.png",
+      "x": 256,
+      "y": 298
+     },
+     {
+      "file": "images/avatar/heroines_paradeeq_kurusu_yuru__2-mouth_open-6ab86671.png",
+      "x": 304,
+      "y": 354
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_paradeeq_kurusu_yuru__2-mouth_open-6ab86671.png",
+      "x": 304,
+      "y": 354
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_paradeeq_mizuno_mei",
    "pixelBytes": 48570,
    "base": "images/avatar/heroines_paradeeq_mizuno_mei-base-bc37cfc7.webp",
@@ -16416,6 +16680,39 @@
      {
       "file": "images/avatar/heroines_paradeeq_mizuno_mei-mouth_open-d5eb8a65.png",
       "x": 280,
+      "y": 380
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_paradeeq_mizuno_mei__2",
+   "pixelBytes": 45146,
+   "base": "images/avatar/heroines_paradeeq_mizuno_mei__2-base-c82e8bb7.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_paradeeq_mizuno_mei__2-eyes_closed-f28206f2.png",
+      "x": 266,
+      "y": 324
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_paradeeq_mizuno_mei__2-eyes_happy-8e1bb2b5.png",
+      "x": 266,
+      "y": 324
+     },
+     {
+      "file": "images/avatar/heroines_paradeeq_mizuno_mei__2-mouth_open-a45aeec9.png",
+      "x": 314,
+      "y": 380
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_paradeeq_mizuno_mei__2-mouth_open-a45aeec9.png",
+      "x": 314,
       "y": 380
      }
     ]
@@ -18177,6 +18474,39 @@
    }
   },
   {
+   "masterId": "heroines_tenrin_amane_yua__100",
+   "pixelBytes": 38503,
+   "base": "images/avatar/heroines_tenrin_amane_yua__100-base-aeef35b4.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_amane_yua__100-eyes_closed-53c98527.png",
+      "x": 326,
+      "y": 278
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_amane_yua__100-eyes_happy-4388f575.png",
+      "x": 326,
+      "y": 278
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_amane_yua__100-mouth_open-aaa1f66f.png",
+      "x": 376,
+      "y": 328
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_amane_yua__100-mouth_open-aaa1f66f.png",
+      "x": 376,
+      "y": 328
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_tenrin_kasumi_ageha",
    "pixelBytes": 45068,
    "base": "images/avatar/heroines_tenrin_kasumi_ageha-base-8e58556d.webp",
@@ -18205,6 +18535,39 @@
       "file": "images/avatar/heroines_tenrin_kasumi_ageha-mouth_open-9b8c5a67.png",
       "x": 326,
       "y": 356
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_kasumi_ageha__100",
+   "pixelBytes": 42613,
+   "base": "images/avatar/heroines_tenrin_kasumi_ageha__100-base-1eec66c2.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha__100-eyes_closed-8ef73fde.png",
+      "x": 246,
+      "y": 298
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha__100-eyes_happy-d975d575.png",
+      "x": 246,
+      "y": 298
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha__100-mouth_open-c98dea79.png",
+      "x": 300,
+      "y": 352
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_kasumi_ageha__100-mouth_open-c98dea79.png",
+      "x": 300,
+      "y": 352
      }
     ]
    }
@@ -18469,6 +18832,39 @@
       "file": "images/avatar/heroines_tenrin_otose_alto-mouth_open-36b6d58b.png",
       "x": 314,
       "y": 280
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_tenrin_otose_alto__100",
+   "pixelBytes": 53441,
+   "base": "images/avatar/heroines_tenrin_otose_alto__100-base-9a111f14.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_tenrin_otose_alto__100-eyes_closed-00229cc5.png",
+      "x": 248,
+      "y": 228
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_tenrin_otose_alto__100-eyes_happy-3750d7ab.png",
+      "x": 248,
+      "y": 228
+     },
+     {
+      "file": "images/avatar/heroines_tenrin_otose_alto__100-mouth_open-f3ff313e.png",
+      "x": 298,
+      "y": 282
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_tenrin_otose_alto__100-mouth_open-f3ff313e.png",
+      "x": 298,
+      "y": 282
      }
     ]
    }

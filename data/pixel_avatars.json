@@ -3402,6 +3402,39 @@
    }
   },
   {
+   "masterId": "heroines_haruka_echo_hirasawa_kae__101",
+   "pixelBytes": 35005,
+   "base": "images/avatar/heroines_haruka_echo_hirasawa_kae__101-base-2b73e5af.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae__101-eyes_closed-43b22eb2.png",
+      "x": 258,
+      "y": 252
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae__101-eyes_happy-cac3240c.png",
+      "x": 258,
+      "y": 252
+     },
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae__101-mouth_open-bd7505ef.png",
+      "x": 312,
+      "y": 316
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_haruka_echo_hirasawa_kae__101-mouth_open-bd7505ef.png",
+      "x": 312,
+      "y": 316
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_haruka_echo_hirasawa_kae__2",
    "pixelBytes": 41430,
    "base": "images/avatar/heroines_haruka_echo_hirasawa_kae__2-base-8fb2454f.webp",
@@ -21637,6 +21670,39 @@
       "file": "images/avatar/heroines_umekomachi_hakanabe_mochu-mouth_open-c04cce0f.png",
       "x": 300,
       "y": 402
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_umekomachi_hakanabe_mochu__100",
+   "pixelBytes": 33460,
+   "base": "images/avatar/heroines_umekomachi_hakanabe_mochu__100-base-c89abc20.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_umekomachi_hakanabe_mochu__100-eyes_closed-92db3ac3.png",
+      "x": 262,
+      "y": 320
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_umekomachi_hakanabe_mochu__100-eyes_happy-99556119.png",
+      "x": 262,
+      "y": 320
+     },
+     {
+      "file": "images/avatar/heroines_umekomachi_hakanabe_mochu__100-mouth_open-d6bc9077.png",
+      "x": 302,
+      "y": 384
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_umekomachi_hakanabe_mochu__100-mouth_open-d6bc9077.png",
+      "x": 302,
+      "y": 384
      }
     ]
    }

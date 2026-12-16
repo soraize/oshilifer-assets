@@ -1983,6 +1983,138 @@
    }
   },
   {
+   "masterId": "heroines_dress_code_kosuzu_moyu__2",
+   "pixelBytes": 38933,
+   "base": "images/avatar/heroines_dress_code_kosuzu_moyu__2-base-0b02e612.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__2-eyes_closed-30a90a05.png",
+      "x": 244,
+      "y": 284
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__2-eyes_happy-3b351aff.png",
+      "x": 244,
+      "y": 284
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__2-mouth_open-9fd01c29.png",
+      "x": 290,
+      "y": 342
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__2-mouth_open-9fd01c29.png",
+      "x": 290,
+      "y": 342
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_dress_code_kosuzu_moyu__3",
+   "pixelBytes": 50434,
+   "base": "images/avatar/heroines_dress_code_kosuzu_moyu__3-base-b29162c7.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__3-eyes_closed-fc2a3dd3.png",
+      "x": 252,
+      "y": 310
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__3-eyes_happy-37748deb.png",
+      "x": 252,
+      "y": 310
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__3-mouth_open-a51ffbc8.png",
+      "x": 300,
+      "y": 366
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__3-mouth_open-a51ffbc8.png",
+      "x": 300,
+      "y": 366
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_dress_code_kosuzu_moyu__4",
+   "pixelBytes": 35570,
+   "base": "images/avatar/heroines_dress_code_kosuzu_moyu__4-base-c804e7bd.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__4-eyes_closed-7c7fd0ab.png",
+      "x": 262,
+      "y": 298
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__4-eyes_happy-53deee23.png",
+      "x": 262,
+      "y": 298
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__4-mouth_open-2edf01fa.png",
+      "x": 308,
+      "y": 350
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__4-mouth_open-2edf01fa.png",
+      "x": 308,
+      "y": 350
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_dress_code_kosuzu_moyu__5",
+   "pixelBytes": 26781,
+   "base": "images/avatar/heroines_dress_code_kosuzu_moyu__5-base-ac61fb7a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__5-eyes_closed-8c016c5e.png",
+      "x": 266,
+      "y": 288
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__5-eyes_happy-c3514866.png",
+      "x": 266,
+      "y": 288
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__5-mouth_open-598aaf2d.png",
+      "x": 300,
+      "y": 344
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_kosuzu_moyu__5-mouth_open-598aaf2d.png",
+      "x": 300,
+      "y": 344
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_dress_code_momomiya_mimo",
    "pixelBytes": 52851,
    "base": "images/avatar/heroines_dress_code_momomiya_mimo-base-569c5192.webp",
@@ -4123,6 +4255,39 @@
       "file": "images/avatar/heroines_heroines_kenkyuusei_osaka_kohanai_hao-mouth_open-5e4cb122.png",
       "x": 300,
       "y": 332
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_heroines_kenkyuusei_osaka_kohanai_hao__2",
+   "pixelBytes": 40720,
+   "base": "images/avatar/heroines_heroines_kenkyuusei_osaka_kohanai_hao__2-base-ca59c684.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_osaka_kohanai_hao__2-eyes_closed-3ffa2dac.png",
+      "x": 260,
+      "y": 258
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_osaka_kohanai_hao__2-eyes_happy-85362c69.png",
+      "x": 260,
+      "y": 258
+     },
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_osaka_kohanai_hao__2-mouth_open-97a3893c.png",
+      "x": 302,
+      "y": 310
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_osaka_kohanai_hao__2-mouth_open-97a3893c.png",
+      "x": 302,
+      "y": 310
      }
     ]
    }
@@ -15411,6 +15576,39 @@
    }
   },
   {
+   "masterId": "heroines_megafon_wakumo_roko__100",
+   "pixelBytes": 51934,
+   "base": "images/avatar/heroines_megafon_wakumo_roko__100-base-628dff0d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__100-eyes_closed-99df83d5.png",
+      "x": 290,
+      "y": 310
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__100-eyes_happy-dfbe748e.png",
+      "x": 290,
+      "y": 310
+     },
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__100-mouth_open-4ad9eba7.png",
+      "x": 344,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_wakumo_roko__100-mouth_open-4ad9eba7.png",
+      "x": 344,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_megafon_wakumo_roko__2",
    "pixelBytes": 44502,
    "base": "images/avatar/heroines_megafon_wakumo_roko__2-base-51aa0f66.webp",
@@ -22272,6 +22470,39 @@
       "file": "images/avatar/heroines_yakousei_amuse_kotone_furiru__100-mouth_open-3840b9bc.png",
       "x": 286,
       "y": 362
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_yakousei_amuse_kotone_furiru__101",
+   "pixelBytes": 51049,
+   "base": "images/avatar/heroines_yakousei_amuse_kotone_furiru__101-base-5ba8ed10.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kotone_furiru__101-eyes_closed-3fadd7db.png",
+      "x": 256,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kotone_furiru__101-eyes_happy-aa34e39c.png",
+      "x": 256,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kotone_furiru__101-mouth_open-79c3ff12.png",
+      "x": 308,
+      "y": 378
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_yakousei_amuse_kotone_furiru__101-mouth_open-79c3ff12.png",
+      "x": 308,
+      "y": 378
      }
     ]
    }

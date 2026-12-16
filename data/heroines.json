@@ -2806,6 +2806,24 @@
           "joinDate": "2025-04-07"
         },
         {
+          "uuid": "E82FA432-7912-4C2B-8DA1-527684CB9A93",
+          "masterId": "heroines_heroines_kenkyuusei_hirose_rimu",
+          "name": "広瀬こより",
+          "mbti": "ISFP",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#12BFA6"
+          ],
+          "birthday": "11-01",
+          "sns": {
+            "twitter": "https://x.com/rimu_heroines",
+            "instagram": null,
+            "tiktok": null
+          },
+          "joinDate": "2026-12-16"
+        },
+        {
           "uuid": "D5861BD4-45AF-4ED9-8AC9-465223491972",
           "masterId": "heroines_megafon_himari_kii",
           "name": "日陽きい",

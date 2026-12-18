@@ -2923,6 +2923,42 @@
           "formerGroups": [
             "iLiFE!候補生"
           ]
+        },
+        {
+          "uuid": "BB24D50A-4AFC-48D4-BAB5-1DBB49810A8D",
+          "masterId": "heroines_megafon_isaki_risa",
+          "name": "伊咲りさ",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#9159BD"
+          ],
+          "birthday": null,
+          "sns": {
+            "twitter": "https://x.com/MEGAFON_risa",
+            "instagram": null,
+            "tiktok": null
+          },
+          "joinDate": "2026-12-17",
+          "debutDate": "2026-12-22"
+        },
+        {
+          "uuid": "6BEF7E29-F254-452A-9F9E-1DF2AD96DAD3",
+          "masterId": "heroines_megafon_chieri_suu",
+          "name": "桜桃すう",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#E070C0"
+          ],
+          "birthday": null,
+          "sns": {
+            "twitter": "https://x.com/MEGAFON__suu",
+            "instagram": null,
+            "tiktok": null
+          },
+          "joinDate": "2026-12-18",
+          "debutDate": "2026-12-22"
         }
       ],
       "formationDate": "2025-04-06",

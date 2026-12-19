@@ -14883,6 +14883,39 @@
    }
   },
   {
+   "masterId": "heroines_megafon_chieri_suu",
+   "pixelBytes": 41297,
+   "base": "images/avatar/heroines_megafon_chieri_suu-base-b15d7381.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_chieri_suu-eyes_closed-7047f615.png",
+      "x": 244,
+      "y": 300
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_chieri_suu-eyes_happy-8fcde895.png",
+      "x": 244,
+      "y": 300
+     },
+     {
+      "file": "images/avatar/heroines_megafon_chieri_suu-mouth_open-2e38a77c.png",
+      "x": 298,
+      "y": 360
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_chieri_suu-mouth_open-2e38a77c.png",
+      "x": 298,
+      "y": 360
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_megafon_himari_kii",
    "pixelBytes": 45183,
    "base": "images/avatar/heroines_megafon_himari_kii-base-67efae60.webp",
@@ -15208,6 +15241,39 @@
       "file": "images/avatar/heroines_megafon_hoshino_ami_megafon__4-mouth_open-8c14c0af.png",
       "x": 272,
       "y": 394
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_megafon_isaki_risa",
+   "pixelBytes": 39339,
+   "base": "images/avatar/heroines_megafon_isaki_risa-base-289193be.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_megafon_isaki_risa-eyes_closed-5fefd94e.png",
+      "x": 254,
+      "y": 302
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_megafon_isaki_risa-eyes_happy-bc3c7af0.png",
+      "x": 254,
+      "y": 302
+     },
+     {
+      "file": "images/avatar/heroines_megafon_isaki_risa-mouth_open-cf360ad9.png",
+      "x": 302,
+      "y": 354
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_megafon_isaki_risa-mouth_open-cf360ad9.png",
+      "x": 302,
+      "y": 354
      }
     ]
    }

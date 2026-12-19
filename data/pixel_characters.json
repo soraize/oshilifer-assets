@@ -7911,6 +7911,28 @@
       "name": "広瀬こより",
       "groupId": "heroines_megafon",
       "groupName": "MEGAFON"
+    },
+    {
+      "masterId": "heroines_megafon_isaki_risa",
+      "file": "images/pixel/heroines_megafon_isaki_risa.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 39361,
+      "name": "伊咲りさ",
+      "groupId": "heroines_megafon",
+      "groupName": "MEGAFON"
+    },
+    {
+      "masterId": "heroines_megafon_chieri_suu",
+      "file": "images/pixel/heroines_megafon_chieri_suu.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 41297,
+      "name": "桜桃すう",
+      "groupId": "heroines_megafon",
+      "groupName": "MEGAFON"
     }
   ]
 }

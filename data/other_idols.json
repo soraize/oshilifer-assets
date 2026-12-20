@@ -6790,6 +6790,133 @@
           }
         }
       ]
+    },
+    {
+      "uuid": "38F50C4D-6BC0-58F7-9C8A-6CCBCF99D6FB",
+      "masterId": "other_idols_pixel_ribbon",
+      "name": "Pixel Ribbon",
+      "isActive": true,
+      "profileURL": "https://pixelribbon.com/",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://pixelribbon.com/",
+        "twitter": "https://x.com/pixel_ribbon",
+        "instagram": "https://www.instagram.com/pixelribbon_official/",
+        "tiktok": "https://www.tiktok.com/@pixelribbon_official",
+        "youtube": "https://www.youtube.com/@PixelRibbon_official"
+      },
+      "timeTreeURL": null,
+      "members": [
+        {
+          "uuid": "4E92D969-B36F-5CC1-BEEE-5BC1DDCC6097",
+          "masterId": "other_idols_pixel_ribbon_tachibana_hina",
+          "name": "橘陽菜",
+          "mbti": "ESFP",
+          "profileURL": "https://pixelribbon.com/feature/profile-hina",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFF00"
+          ],
+          "birthday": "12-23",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/hina_pxrb",
+            "instagram": "https://www.instagram.com/hina_pxrb/",
+            "tiktok": "https://www.tiktok.com/@hina.pxrb"
+          }
+        },
+        {
+          "uuid": "7DD9065C-7949-554E-8783-1CD4C8E0A0C1",
+          "masterId": "other_idols_pixel_ribbon_hashimoto_meguna",
+          "name": "橋本恵菜",
+          "mbti": "INFP",
+          "profileURL": "https://pixelribbon.com/feature/profile-meguna",
+          "isGraduated": false,
+          "colorHex": [
+            "#008000"
+          ],
+          "birthday": "06-20",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/meguna_pxrb",
+            "instagram": "https://www.instagram.com/meguna_pxrb/",
+            "tiktok": "https://www.tiktok.com/@meguna.pxrb"
+          }
+        },
+        {
+          "uuid": "04ECE362-C2E2-5DC3-8F4A-16CB79EE31E0",
+          "masterId": "other_idols_pixel_ribbon_kano_nanami",
+          "name": "鹿野ななみ",
+          "mbti": "ENFJ",
+          "profileURL": "https://pixelribbon.com/feature/profile-nanami",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF69B4"
+          ],
+          "birthday": "01-11",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/nanami_pxrb",
+            "instagram": "https://www.instagram.com/nanami_pxrb/",
+            "tiktok": "https://www.tiktok.com/@nanami.pxrb"
+          }
+        },
+        {
+          "uuid": "2F3DE699-625E-539B-86A4-AD9D0A816DC5",
+          "masterId": "other_idols_pixel_ribbon_kurosaki_moe",
+          "name": "黒崎萌",
+          "mbti": "ENFJ",
+          "profileURL": "https://pixelribbon.com/feature/profile-moe",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF0000"
+          ],
+          "birthday": "03-24",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/moe_pxrb",
+            "instagram": "https://www.instagram.com/moe_pxrb/",
+            "tiktok": "https://www.tiktok.com/@moe.pxrb"
+          }
+        },
+        {
+          "uuid": "176D5A01-1B91-546B-971E-C2913846D1BA",
+          "masterId": "other_idols_pixel_ribbon_hayama_shizuku",
+          "name": "葉山雫",
+          "mbti": "ENFJ",
+          "profileURL": "https://pixelribbon.com/feature/profile-shizuku",
+          "isGraduated": false,
+          "colorHex": [
+            "#87CEEB"
+          ],
+          "birthday": "01-25",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/shizuku_pxrb",
+            "instagram": "https://www.instagram.com/shizuku_pxrb/",
+            "tiktok": "https://www.tiktok.com/@shizuku.pxrb"
+          }
+        },
+        {
+          "uuid": "55460281-073C-5610-BE7C-D03E7DDFDF83",
+          "masterId": "other_idols_pixel_ribbon_mashiro_mio",
+          "name": "真白美央",
+          "mbti": "ENFP",
+          "profileURL": "https://pixelribbon.com/feature/profile-mio",
+          "isGraduated": false,
+          "colorHex": [
+            "#800080"
+          ],
+          "birthday": "02-24",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/mio_pxrb",
+            "instagram": "https://www.instagram.com/mio_pxrb/",
+            "tiktok": "https://www.tiktok.com/@mio.pxrb"
+          }
+        }
+      ]
     }
   ]
 }

@@ -8199,6 +8199,17 @@
       "groupName": "Pixel Ribbon"
     },
     {
+      "masterId": "other_idols_switch_drop_tsukishima_kurumi",
+      "file": "images/pixel/other_idols_switch_drop_tsukishima_kurumi.png",
+      "heightCm": 162,
+      "width": 324,
+      "height": 652,
+      "bytes": 40524,
+      "name": "月島来実",
+      "groupId": "other_idols_switch_drop",
+      "groupName": "Switch Drop"
+    },
+    {
       "masterId": "other_idols_switch_drop_nakamura_rina",
       "file": "images/pixel/other_idols_switch_drop_nakamura_rina.png",
       "heightCm": 152,

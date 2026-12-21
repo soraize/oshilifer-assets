@@ -8204,7 +8204,7 @@
       "heightCm": 162,
       "width": 324,
       "height": 652,
-      "bytes": 37534,
+      "bytes": 35610,
       "name": "月島来実",
       "groupId": "other_idols_switch_drop",
       "groupName": "Switch Drop"
@@ -8216,6 +8216,17 @@
       "width": 324,
       "height": 652,
       "bytes": 37662,
+      "name": "月島来実",
+      "groupId": "other_idols_switch_drop",
+      "groupName": "Switch Drop"
+    },
+    {
+      "masterId": "other_idols_switch_drop_tsukishima_kurumi__3",
+      "file": "images/pixel/other_idols_switch_drop_tsukishima_kurumi__3.png",
+      "heightCm": 162,
+      "width": 324,
+      "height": 652,
+      "bytes": 41421,
       "name": "月島来実",
       "groupId": "other_idols_switch_drop",
       "groupName": "Switch Drop"
@@ -8243,6 +8254,17 @@
       "groupName": "Switch Drop"
     },
     {
+      "masterId": "other_idols_switch_drop_nakamura_rina__3",
+      "file": "images/pixel/other_idols_switch_drop_nakamura_rina__3.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 37093,
+      "name": "中村莉菜",
+      "groupId": "other_idols_switch_drop",
+      "groupName": "Switch Drop"
+    },
+    {
       "masterId": "other_idols_switch_drop_kamishiro_runa",
       "file": "images/pixel/other_idols_switch_drop_kamishiro_runa.png",
       "heightCm": 155,
@@ -8260,6 +8282,17 @@
       "width": 324,
       "height": 652,
       "bytes": 43717,
+      "name": "神代留愛",
+      "groupId": "other_idols_switch_drop",
+      "groupName": "Switch Drop"
+    },
+    {
+      "masterId": "other_idols_switch_drop_kamishiro_runa__3",
+      "file": "images/pixel/other_idols_switch_drop_kamishiro_runa__3.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 41796,
       "name": "神代留愛",
       "groupId": "other_idols_switch_drop",
       "groupName": "Switch Drop"
@@ -8287,6 +8320,17 @@
       "groupName": "Switch Drop"
     },
     {
+      "masterId": "other_idols_switch_drop_kato_sara__3",
+      "file": "images/pixel/other_idols_switch_drop_kato_sara__3.png",
+      "heightCm": 157,
+      "width": 324,
+      "height": 652,
+      "bytes": 39001,
+      "name": "加藤紗羅",
+      "groupId": "other_idols_switch_drop",
+      "groupName": "Switch Drop"
+    },
+    {
       "masterId": "other_idols_switch_drop_koizumi_yumi",
       "file": "images/pixel/other_idols_switch_drop_koizumi_yumi.png",
       "heightCm": 160,
@@ -8309,6 +8353,17 @@
       "groupName": "Switch Drop"
     },
     {
+      "masterId": "other_idols_switch_drop_koizumi_yumi__3",
+      "file": "images/pixel/other_idols_switch_drop_koizumi_yumi__3.png",
+      "heightCm": 160,
+      "width": 324,
+      "height": 652,
+      "bytes": 42182,
+      "name": "小泉ゆみ",
+      "groupId": "other_idols_switch_drop",
+      "groupName": "Switch Drop"
+    },
+    {
       "masterId": "other_idols_switch_drop_matsumoto_noeru",
       "file": "images/pixel/other_idols_switch_drop_matsumoto_noeru.png",
       "heightCm": 163,
@@ -8326,6 +8381,17 @@
       "width": 324,
       "height": 652,
       "bytes": 43739,
+      "name": "松本乃絵瑠",
+      "groupId": "other_idols_switch_drop",
+      "groupName": "Switch Drop"
+    },
+    {
+      "masterId": "other_idols_switch_drop_matsumoto_noeru__3",
+      "file": "images/pixel/other_idols_switch_drop_matsumoto_noeru__3.png",
+      "heightCm": 163,
+      "width": 324,
+      "height": 652,
+      "bytes": 36349,
       "name": "松本乃絵瑠",
       "groupId": "other_idols_switch_drop",
       "groupName": "Switch Drop"

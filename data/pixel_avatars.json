@@ -24420,6 +24420,600 @@
      }
     ]
    }
+  },
+  {
+   "masterId": "other_idols_switch_drop_kamishiro_runa",
+   "pixelBytes": 44757,
+   "base": "images/avatar/other_idols_switch_drop_kamishiro_runa-base-f02a19df.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa-eyes_closed-135593dd.png",
+      "x": 256,
+      "y": 298
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa-eyes_happy-995add37.png",
+      "x": 256,
+      "y": 298
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa-mouth_open-00cb47cb.png",
+      "x": 298,
+      "y": 362
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa-mouth_open-00cb47cb.png",
+      "x": 298,
+      "y": 362
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_kamishiro_runa__2",
+   "pixelBytes": 43717,
+   "base": "images/avatar/other_idols_switch_drop_kamishiro_runa__2-base-64e8c2a8.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa__2-eyes_closed-89988a6f.png",
+      "x": 290,
+      "y": 356
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa__2-eyes_happy-00d1c9ec.png",
+      "x": 290,
+      "y": 356
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa__2-mouth_open-267830a2.png",
+      "x": 330,
+      "y": 414
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa__2-mouth_open-267830a2.png",
+      "x": 330,
+      "y": 414
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_kamishiro_runa__3",
+   "pixelBytes": 41796,
+   "base": "images/avatar/other_idols_switch_drop_kamishiro_runa__3-base-f42041be.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa__3-eyes_closed-d126a7ef.png",
+      "x": 256,
+      "y": 302
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa__3-eyes_happy-7b5e0b50.png",
+      "x": 256,
+      "y": 302
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa__3-mouth_open-b7661a17.png",
+      "x": 300,
+      "y": 358
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kamishiro_runa__3-mouth_open-b7661a17.png",
+      "x": 300,
+      "y": 358
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_kato_sara",
+   "pixelBytes": 45276,
+   "base": "images/avatar/other_idols_switch_drop_kato_sara-base-77cb50e6.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara-eyes_closed-9328fdcd.png",
+      "x": 252,
+      "y": 294
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara-eyes_happy-e2b72a10.png",
+      "x": 252,
+      "y": 294
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara-mouth_open-aaa99de5.png",
+      "x": 310,
+      "y": 356
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara-mouth_open-aaa99de5.png",
+      "x": 310,
+      "y": 356
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_kato_sara__2",
+   "pixelBytes": 44618,
+   "base": "images/avatar/other_idols_switch_drop_kato_sara__2-base-eb0ba48c.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara__2-eyes_closed-7343940f.png",
+      "x": 248,
+      "y": 290
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara__2-eyes_happy-a44f8271.png",
+      "x": 248,
+      "y": 290
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara__2-mouth_open-8c9f45e3.png",
+      "x": 308,
+      "y": 358
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara__2-mouth_open-8c9f45e3.png",
+      "x": 308,
+      "y": 358
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_kato_sara__3",
+   "pixelBytes": 39001,
+   "base": "images/avatar/other_idols_switch_drop_kato_sara__3-base-8439f0bc.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara__3-eyes_closed-43131879.png",
+      "x": 260,
+      "y": 290
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara__3-eyes_happy-a60c88cb.png",
+      "x": 260,
+      "y": 290
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara__3-mouth_open-13a8d145.png",
+      "x": 312,
+      "y": 350
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_kato_sara__3-mouth_open-13a8d145.png",
+      "x": 312,
+      "y": 350
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_koizumi_yumi",
+   "pixelBytes": 44115,
+   "base": "images/avatar/other_idols_switch_drop_koizumi_yumi-base-17429424.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi-eyes_closed-f4054ad7.png",
+      "x": 290,
+      "y": 280
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi-eyes_happy-f8a6de9a.png",
+      "x": 290,
+      "y": 280
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi-mouth_open-7f9bb6ca.png",
+      "x": 326,
+      "y": 344
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi-mouth_open-7f9bb6ca.png",
+      "x": 326,
+      "y": 344
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_koizumi_yumi__2",
+   "pixelBytes": 44141,
+   "base": "images/avatar/other_idols_switch_drop_koizumi_yumi__2-base-4f3f45ec.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi__2-eyes_closed-0d55f739.png",
+      "x": 228,
+      "y": 288
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi__2-eyes_happy-a1afef85.png",
+      "x": 228,
+      "y": 288
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi__2-mouth_open-f44cc8ec.png",
+      "x": 286,
+      "y": 354
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi__2-mouth_open-f44cc8ec.png",
+      "x": 286,
+      "y": 354
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_koizumi_yumi__3",
+   "pixelBytes": 42182,
+   "base": "images/avatar/other_idols_switch_drop_koizumi_yumi__3-base-3c115b32.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi__3-eyes_closed-f567bf5a.png",
+      "x": 258,
+      "y": 284
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi__3-eyes_happy-3a383bf5.png",
+      "x": 258,
+      "y": 284
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi__3-mouth_open-ce558426.png",
+      "x": 306,
+      "y": 340
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_koizumi_yumi__3-mouth_open-ce558426.png",
+      "x": 306,
+      "y": 340
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_matsumoto_noeru",
+   "pixelBytes": 40288,
+   "base": "images/avatar/other_idols_switch_drop_matsumoto_noeru-base-71fc3652.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru-eyes_closed-a3ee0556.png",
+      "x": 270,
+      "y": 240
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru-eyes_happy-49c8c3ce.png",
+      "x": 270,
+      "y": 240
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru-mouth_open-24290a5e.png",
+      "x": 316,
+      "y": 314
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru-mouth_open-24290a5e.png",
+      "x": 316,
+      "y": 314
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_matsumoto_noeru__2",
+   "pixelBytes": 43739,
+   "base": "images/avatar/other_idols_switch_drop_matsumoto_noeru__2-base-b303dd76.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru__2-eyes_closed-d3072717.png",
+      "x": 238,
+      "y": 246
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru__2-eyes_happy-628cb7e6.png",
+      "x": 238,
+      "y": 246
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru__2-mouth_open-030f0fd3.png",
+      "x": 280,
+      "y": 308
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru__2-mouth_open-030f0fd3.png",
+      "x": 280,
+      "y": 308
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_matsumoto_noeru__3",
+   "pixelBytes": 36349,
+   "base": "images/avatar/other_idols_switch_drop_matsumoto_noeru__3-base-b6cdee52.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru__3-eyes_closed-721e9ce5.png",
+      "x": 282,
+      "y": 250
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru__3-eyes_happy-f3341d95.png",
+      "x": 282,
+      "y": 250
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru__3-mouth_open-e974298f.png",
+      "x": 332,
+      "y": 314
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_matsumoto_noeru__3-mouth_open-e974298f.png",
+      "x": 332,
+      "y": 314
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_nakamura_rina",
+   "pixelBytes": 35574,
+   "base": "images/avatar/other_idols_switch_drop_nakamura_rina-base-bb73af49.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina-eyes_closed-205725d0.png",
+      "x": 296,
+      "y": 314
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina-eyes_happy-bc23e8c4.png",
+      "x": 296,
+      "y": 314
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina-mouth_open-ce2f3f58.png",
+      "x": 328,
+      "y": 382
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina-mouth_open-ce2f3f58.png",
+      "x": 328,
+      "y": 382
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_nakamura_rina__2",
+   "pixelBytes": 39160,
+   "base": "images/avatar/other_idols_switch_drop_nakamura_rina__2-base-45cfcd1d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina__2-eyes_closed-93b44956.png",
+      "x": 238,
+      "y": 314
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina__2-eyes_happy-273703f8.png",
+      "x": 238,
+      "y": 314
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina__2-mouth_open-8a8d02fd.png",
+      "x": 292,
+      "y": 376
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina__2-mouth_open-8a8d02fd.png",
+      "x": 292,
+      "y": 376
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_nakamura_rina__3",
+   "pixelBytes": 37093,
+   "base": "images/avatar/other_idols_switch_drop_nakamura_rina__3-base-531ea25d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina__3-eyes_closed-3753304a.png",
+      "x": 290,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina__3-eyes_happy-25b7d061.png",
+      "x": 290,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina__3-mouth_open-a0bba9c1.png",
+      "x": 336,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_nakamura_rina__3-mouth_open-a0bba9c1.png",
+      "x": 336,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_tsukishima_kurumi",
+   "pixelBytes": 35610,
+   "base": "images/avatar/other_idols_switch_drop_tsukishima_kurumi-base-9d0de8a7.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi-eyes_closed-edcdfc75.png",
+      "x": 236,
+      "y": 240
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi-eyes_happy-a5cdc671.png",
+      "x": 236,
+      "y": 240
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi-mouth_open-061269ed.png",
+      "x": 278,
+      "y": 300
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi-mouth_open-061269ed.png",
+      "x": 278,
+      "y": 300
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_tsukishima_kurumi__2",
+   "pixelBytes": 37662,
+   "base": "images/avatar/other_idols_switch_drop_tsukishima_kurumi__2-base-40abce6f.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi__2-eyes_closed-08675944.png",
+      "x": 248,
+      "y": 248
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi__2-eyes_happy-5a28a9c8.png",
+      "x": 248,
+      "y": 248
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi__2-mouth_open-c91ca1d5.png",
+      "x": 304,
+      "y": 310
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi__2-mouth_open-c91ca1d5.png",
+      "x": 304,
+      "y": 310
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_switch_drop_tsukishima_kurumi__3",
+   "pixelBytes": 41421,
+   "base": "images/avatar/other_idols_switch_drop_tsukishima_kurumi__3-base-679d3e16.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi__3-eyes_closed-e2cbaf2e.png",
+      "x": 236,
+      "y": 274
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi__3-eyes_happy-92e9d7ae.png",
+      "x": 236,
+      "y": 274
+     },
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi__3-mouth_open-f1d0fc0d.png",
+      "x": 290,
+      "y": 334
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_switch_drop_tsukishima_kurumi__3-mouth_open-f1d0fc0d.png",
+      "x": 290,
+      "y": 334
+     }
+    ]
+   }
   }
  ]
 }

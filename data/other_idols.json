@@ -6917,6 +6917,133 @@
           }
         }
       ]
+    },
+    {
+      "uuid": "147D9E7E-BB74-5741-A880-4C821F580593",
+      "masterId": "other_idols_switch_drop",
+      "name": "Switch Drop",
+      "isActive": true,
+      "profileURL": "https://switchdrop.jp/",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://switchdrop.jp/",
+        "twitter": "https://x.com/switch_drop_",
+        "instagram": "https://www.instagram.com/switchdrop_official/",
+        "tiktok": "https://www.tiktok.com/@switchdrop_official",
+        "youtube": "https://www.youtube.com/channel/UCjWzeiBTZrc-woeFWWMFbFg"
+      },
+      "timeTreeURL": null,
+      "members": [
+        {
+          "uuid": "713F489D-69A5-563E-81CB-5A4E73C85E23",
+          "masterId": "other_idols_switch_drop_tsukishima_kurumi",
+          "name": "月島来実",
+          "mbti": "ISTP",
+          "profileURL": "https://switchdrop.jp/feature/profile-kurumi",
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFF00"
+          ],
+          "birthday": "08-28",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/kurumi_swdp",
+            "instagram": "https://www.instagram.com/kurumi.swdp/",
+            "tiktok": "https://www.tiktok.com/@kurumi.swdp"
+          }
+        },
+        {
+          "uuid": "B2027F3B-A596-5537-A3FB-B60BA10808EE",
+          "masterId": "other_idols_switch_drop_nakamura_rina",
+          "name": "中村莉菜",
+          "mbti": "ENFP",
+          "profileURL": "https://switchdrop.jp/feature/profile-rina",
+          "isGraduated": false,
+          "colorHex": [
+            "#008000"
+          ],
+          "birthday": "11-15",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/rina_swdp",
+            "instagram": "https://www.instagram.com/rina.swdp/",
+            "tiktok": "https://www.tiktok.com/@rina.swdp"
+          }
+        },
+        {
+          "uuid": "1D4A1573-9DDE-53D7-A24E-556A1E631484",
+          "masterId": "other_idols_switch_drop_kamishiro_runa",
+          "name": "神代留愛",
+          "mbti": "ENFP",
+          "profileURL": "https://switchdrop.jp/feature/profile-runa",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF0000"
+          ],
+          "birthday": "05-04",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/runa_swdp",
+            "instagram": "https://www.instagram.com/runa.swdp/",
+            "tiktok": "https://www.tiktok.com/@runa.swdp"
+          }
+        },
+        {
+          "uuid": "52826864-66D2-58A4-9716-B14B279D7718",
+          "masterId": "other_idols_switch_drop_kato_sara",
+          "name": "加藤紗羅",
+          "mbti": "ENFP",
+          "profileURL": "https://switchdrop.jp/feature/profile-sara",
+          "isGraduated": false,
+          "colorHex": [
+            "#FF69B4"
+          ],
+          "birthday": "11-11",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/sara_swdp",
+            "instagram": "https://www.instagram.com/sara.swdp/",
+            "tiktok": "https://www.tiktok.com/@sara.swdp"
+          }
+        },
+        {
+          "uuid": "5976655E-4B05-5D76-ADA2-F9A841FA0135",
+          "masterId": "other_idols_switch_drop_koizumi_yumi",
+          "name": "小泉ゆみ",
+          "mbti": "ENFP",
+          "profileURL": "https://switchdrop.jp/feature/profile-yumi",
+          "isGraduated": false,
+          "colorHex": [
+            "#0000FF"
+          ],
+          "birthday": "11-20",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/yumi_swdp",
+            "instagram": "https://www.instagram.com/yumi.swdp/",
+            "tiktok": "https://www.tiktok.com/@yumi.swdp"
+          }
+        },
+        {
+          "uuid": "DB985889-0B80-52AB-B6D0-F14602410843",
+          "masterId": "other_idols_switch_drop_matsumoto_noeru",
+          "name": "松本乃絵瑠",
+          "mbti": "ISFP",
+          "profileURL": "https://switchdrop.jp/feature/profile-noeru",
+          "isGraduated": false,
+          "colorHex": [
+            "#800080"
+          ],
+          "birthday": "06-15",
+          "joinDate": null,
+          "sns": {
+            "twitter": "https://x.com/noeru_swdp",
+            "instagram": "https://www.instagram.com/noeru.swdp/",
+            "tiktok": "https://www.tiktok.com/@noeru.swdp"
+          }
+        }
+      ]
     }
   ]
 }

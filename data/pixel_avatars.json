@@ -23628,6 +23628,798 @@
      }
     ]
    }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_hashimoto_meguna",
+   "pixelBytes": 37018,
+   "base": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna-base-4c1f1e46.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna-eyes_closed-7aaa0026.png",
+      "x": 258,
+      "y": 280
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna-eyes_happy-50ef2f02.png",
+      "x": 258,
+      "y": 280
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna-mouth_open-16f2b036.png",
+      "x": 312,
+      "y": 338
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna-mouth_open-16f2b036.png",
+      "x": 312,
+      "y": 338
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_hashimoto_meguna__3",
+   "pixelBytes": 40094,
+   "base": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__3-base-097450e1.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__3-eyes_closed-1995ce21.png",
+      "x": 268,
+      "y": 274
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__3-eyes_happy-95814f91.png",
+      "x": 268,
+      "y": 274
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__3-mouth_open-3c637dfc.png",
+      "x": 304,
+      "y": 330
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__3-mouth_open-3c637dfc.png",
+      "x": 304,
+      "y": 330
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_hashimoto_meguna__4",
+   "pixelBytes": 42429,
+   "base": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__4-base-b7c3ba33.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__4-eyes_closed-55e5f379.png",
+      "x": 302,
+      "y": 292
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__4-eyes_happy-394c2089.png",
+      "x": 302,
+      "y": 292
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__4-mouth_open-ce83281b.png",
+      "x": 336,
+      "y": 356
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__4-mouth_open-ce83281b.png",
+      "x": 336,
+      "y": 356
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_hashimoto_meguna__5",
+   "pixelBytes": 39786,
+   "base": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__5-base-94967a4d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__5-eyes_closed-db6643d0.png",
+      "x": 300,
+      "y": 288
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__5-eyes_happy-91607c72.png",
+      "x": 300,
+      "y": 288
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__5-mouth_open-15a36a2b.png",
+      "x": 332,
+      "y": 350
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__5-mouth_open-15a36a2b.png",
+      "x": 332,
+      "y": 350
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_hayama_shizuku",
+   "pixelBytes": 35537,
+   "base": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku-base-5b351379.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku-eyes_closed-fb30c5dc.png",
+      "x": 290,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku-eyes_happy-8cc5c5ad.png",
+      "x": 290,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku-mouth_open-90d59a76.png",
+      "x": 340,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku-mouth_open-90d59a76.png",
+      "x": 340,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_hayama_shizuku__3",
+   "pixelBytes": 36459,
+   "base": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__3-base-20b12e47.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__3-eyes_closed-b59164d3.png",
+      "x": 228,
+      "y": 300
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__3-eyes_happy-759b67ec.png",
+      "x": 228,
+      "y": 300
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__3-mouth_open-20027482.png",
+      "x": 274,
+      "y": 354
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__3-mouth_open-20027482.png",
+      "x": 274,
+      "y": 354
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_hayama_shizuku__4",
+   "pixelBytes": 48342,
+   "base": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__4-base-f995b76e.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__4-eyes_closed-b0772f9a.png",
+      "x": 314,
+      "y": 314
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__4-eyes_happy-330aae06.png",
+      "x": 314,
+      "y": 314
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__4-mouth_open-187e60b0.png",
+      "x": 360,
+      "y": 370
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__4-mouth_open-187e60b0.png",
+      "x": 360,
+      "y": 370
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_hayama_shizuku__5",
+   "pixelBytes": 49523,
+   "base": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__5-base-d775497b.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__5-eyes_closed-93f1412d.png",
+      "x": 238,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__5-eyes_happy-c272caab.png",
+      "x": 238,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__5-mouth_open-6bd24460.png",
+      "x": 274,
+      "y": 370
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__5-mouth_open-6bd24460.png",
+      "x": 274,
+      "y": 370
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_kano_nanami",
+   "pixelBytes": 42974,
+   "base": "images/avatar/other_idols_pixel_ribbon_kano_nanami-base-2ab4191a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami-eyes_closed-ac2f8cd7.png",
+      "x": 314,
+      "y": 308
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami-eyes_happy-a99ba5c3.png",
+      "x": 314,
+      "y": 308
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami-mouth_open-efaa7a53.png",
+      "x": 364,
+      "y": 366
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami-mouth_open-efaa7a53.png",
+      "x": 364,
+      "y": 366
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_kano_nanami__3",
+   "pixelBytes": 38542,
+   "base": "images/avatar/other_idols_pixel_ribbon_kano_nanami__3-base-bae286df.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__3-eyes_closed-d7bc9029.png",
+      "x": 308,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__3-eyes_happy-885f3d67.png",
+      "x": 308,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__3-mouth_open-243aed90.png",
+      "x": 338,
+      "y": 366
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__3-mouth_open-243aed90.png",
+      "x": 338,
+      "y": 366
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_kano_nanami__4",
+   "pixelBytes": 43397,
+   "base": "images/avatar/other_idols_pixel_ribbon_kano_nanami__4-base-6ddff29b.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__4-eyes_closed-35ce4485.png",
+      "x": 256,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__4-eyes_happy-ff5a79b4.png",
+      "x": 256,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__4-mouth_open-6f7ac3ee.png",
+      "x": 298,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__4-mouth_open-6f7ac3ee.png",
+      "x": 298,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_kano_nanami__5",
+   "pixelBytes": 43596,
+   "base": "images/avatar/other_idols_pixel_ribbon_kano_nanami__5-base-201084ee.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__5-eyes_closed-baa1456d.png",
+      "x": 234,
+      "y": 316
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__5-eyes_happy-a5307c9d.png",
+      "x": 234,
+      "y": 316
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__5-mouth_open-6c69ad21.png",
+      "x": 288,
+      "y": 374
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__5-mouth_open-6c69ad21.png",
+      "x": 288,
+      "y": 374
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_kurosaki_moe",
+   "pixelBytes": 32492,
+   "base": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe-base-e16c479b.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe-eyes_closed-5eb7a6a3.png",
+      "x": 248,
+      "y": 256
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe-eyes_happy-36d407f8.png",
+      "x": 248,
+      "y": 256
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe-mouth_open-26b7eb21.png",
+      "x": 294,
+      "y": 316
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe-mouth_open-26b7eb21.png",
+      "x": 294,
+      "y": 316
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_kurosaki_moe__3",
+   "pixelBytes": 38157,
+   "base": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__3-base-9cd01f55.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__3-eyes_closed-2617cb1c.png",
+      "x": 258,
+      "y": 262
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__3-eyes_happy-1c625653.png",
+      "x": 258,
+      "y": 262
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__3-mouth_open-dcabd916.png",
+      "x": 298,
+      "y": 316
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__3-mouth_open-dcabd916.png",
+      "x": 298,
+      "y": 316
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_kurosaki_moe__4",
+   "pixelBytes": 46283,
+   "base": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__4-base-d5785185.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__4-eyes_closed-085d9eb3.png",
+      "x": 244,
+      "y": 246
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__4-eyes_happy-4a53a3e5.png",
+      "x": 244,
+      "y": 246
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__4-mouth_open-8870acdc.png",
+      "x": 286,
+      "y": 312
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__4-mouth_open-8870acdc.png",
+      "x": 286,
+      "y": 312
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_kurosaki_moe__5",
+   "pixelBytes": 39063,
+   "base": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__5-base-fad21c43.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__5-eyes_closed-4e836079.png",
+      "x": 268,
+      "y": 258
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__5-eyes_happy-559f7635.png",
+      "x": 268,
+      "y": 258
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__5-mouth_open-2a4b394a.png",
+      "x": 312,
+      "y": 310
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__5-mouth_open-2a4b394a.png",
+      "x": 312,
+      "y": 310
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_mashiro_mio",
+   "pixelBytes": 38393,
+   "base": "images/avatar/other_idols_pixel_ribbon_mashiro_mio-base-5f8039bd.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio-eyes_closed-07c87f38.png",
+      "x": 294,
+      "y": 320
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio-eyes_happy-c0769a0f.png",
+      "x": 294,
+      "y": 320
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio-mouth_open-d370caf5.png",
+      "x": 330,
+      "y": 374
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio-mouth_open-d370caf5.png",
+      "x": 330,
+      "y": 374
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_mashiro_mio__3",
+   "pixelBytes": 39732,
+   "base": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__3-base-a4eff4a7.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__3-eyes_closed-922f08d8.png",
+      "x": 268,
+      "y": 282
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__3-eyes_happy-e9876261.png",
+      "x": 268,
+      "y": 282
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__3-mouth_open-dcc208b8.png",
+      "x": 308,
+      "y": 342
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__3-mouth_open-dcc208b8.png",
+      "x": 308,
+      "y": 342
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_mashiro_mio__4",
+   "pixelBytes": 45561,
+   "base": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__4-base-39046cf0.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__4-eyes_closed-926976a6.png",
+      "x": 276,
+      "y": 260
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__4-eyes_happy-7000c891.png",
+      "x": 276,
+      "y": 260
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__4-mouth_open-3230d949.png",
+      "x": 318,
+      "y": 322
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__4-mouth_open-3230d949.png",
+      "x": 318,
+      "y": 322
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_mashiro_mio__5",
+   "pixelBytes": 41439,
+   "base": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__5-base-99329b02.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__5-eyes_closed-6194f372.png",
+      "x": 228,
+      "y": 280
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__5-eyes_happy-11062ae2.png",
+      "x": 228,
+      "y": 280
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__5-mouth_open-6d22a3e3.png",
+      "x": 272,
+      "y": 338
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__5-mouth_open-6d22a3e3.png",
+      "x": 272,
+      "y": 338
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_tachibana_hina",
+   "pixelBytes": 44411,
+   "base": "images/avatar/other_idols_pixel_ribbon_tachibana_hina-base-d2474405.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina-eyes_closed-271ac947.png",
+      "x": 294,
+      "y": 354
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina-eyes_happy-d9e9c4bf.png",
+      "x": 294,
+      "y": 354
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina-mouth_open-32c5976a.png",
+      "x": 320,
+      "y": 406
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina-mouth_open-32c5976a.png",
+      "x": 320,
+      "y": 406
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_tachibana_hina__3",
+   "pixelBytes": 48809,
+   "base": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__3-base-bb9fe5e0.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__3-eyes_closed-4fc4f54f.png",
+      "x": 322,
+      "y": 316
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__3-eyes_happy-319103a7.png",
+      "x": 322,
+      "y": 316
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__3-mouth_open-8eeca1b0.png",
+      "x": 352,
+      "y": 372
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__3-mouth_open-8eeca1b0.png",
+      "x": 352,
+      "y": 372
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_tachibana_hina__4",
+   "pixelBytes": 44342,
+   "base": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__4-base-cdfa6e4c.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__4-eyes_closed-6d67b601.png",
+      "x": 286,
+      "y": 340
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__4-eyes_happy-132c04a6.png",
+      "x": 286,
+      "y": 340
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__4-mouth_open-cc693b11.png",
+      "x": 334,
+      "y": 396
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__4-mouth_open-cc693b11.png",
+      "x": 334,
+      "y": 396
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_tachibana_hina__5",
+   "pixelBytes": 36523,
+   "base": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__5-base-64e9efd6.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__5-eyes_closed-d1b370f3.png",
+      "x": 256,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__5-eyes_happy-d2c8b317.png",
+      "x": 256,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__5-mouth_open-849f3fcd.png",
+      "x": 304,
+      "y": 370
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__5-mouth_open-849f3fcd.png",
+      "x": 304,
+      "y": 370
+     }
+    ]
+   }
   }
  ]
 }

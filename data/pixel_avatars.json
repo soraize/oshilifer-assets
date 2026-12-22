@@ -9241,33 +9241,33 @@
   },
   {
    "masterId": "heroines_ilife_sonata_karen__103",
-   "pixelBytes": 45324,
-   "base": "images/avatar/heroines_ilife_sonata_karen__103-base-abd5e5a5.webp",
+   "pixelBytes": 43182,
+   "base": "images/avatar/heroines_ilife_sonata_karen__103-base-e710ff30.webp",
    "faces": {
     "closed": [
      {
-      "file": "images/avatar/heroines_ilife_sonata_karen__103-eyes_closed-5e15a9d2.png",
+      "file": "images/avatar/heroines_ilife_sonata_karen__103-eyes_closed-4ba20793.png",
       "x": 244,
-      "y": 318
+      "y": 316
      }
     ],
     "happy": [
      {
-      "file": "images/avatar/heroines_ilife_sonata_karen__103-eyes_happy-6d4ca5bc.png",
+      "file": "images/avatar/heroines_ilife_sonata_karen__103-eyes_happy-690f603c.png",
       "x": 244,
-      "y": 318
+      "y": 316
      },
      {
-      "file": "images/avatar/heroines_ilife_sonata_karen__103-mouth_open-68d9c7c0.png",
+      "file": "images/avatar/heroines_ilife_sonata_karen__103-mouth_open-37c2c6f8.png",
       "x": 300,
-      "y": 374
+      "y": 372
      }
     ],
     "open": [
      {
-      "file": "images/avatar/heroines_ilife_sonata_karen__103-mouth_open-68d9c7c0.png",
+      "file": "images/avatar/heroines_ilife_sonata_karen__103-mouth_open-37c2c6f8.png",
       "x": 300,
-      "y": 374
+      "y": 372
      }
     ]
    }

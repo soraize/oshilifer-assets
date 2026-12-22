@@ -8395,6 +8395,105 @@
       "name": "松本乃絵瑠",
       "groupId": "other_idols_switch_drop",
       "groupName": "Switch Drop"
+    },
+    {
+      "masterId": "heroines_ilife_koguma_mamu__104",
+      "file": "images/pixel/heroines_ilife_koguma_mamu__104.png",
+      "heightCm": 166,
+      "width": 324,
+      "height": 652,
+      "bytes": 48832,
+      "name": "小熊まむ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_wakaba_noa__103",
+      "file": "images/pixel/heroines_ilife_wakaba_noa__103.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 42721,
+      "name": "若葉のあ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_aisu__110",
+      "file": "images/pixel/heroines_ilife_aisu__110.png",
+      "heightCm": 151,
+      "width": 324,
+      "height": 652,
+      "bytes": 55748,
+      "name": "あいす",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_sumire_miki__102",
+      "file": "images/pixel/heroines_ilife_sumire_miki__102.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 46085,
+      "name": "純嶺みき",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_fukumaru_usa__105",
+      "file": "images/pixel/heroines_ilife_fukumaru_usa__105.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 52834,
+      "name": "福丸うさ",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_sonata_karen__103",
+      "file": "images/pixel/heroines_ilife_sonata_karen__103.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 45324,
+      "name": "空詩かれん",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_mamori_mew__102",
+      "file": "images/pixel/heroines_ilife_mamori_mew__102.png",
+      "heightCm": 162,
+      "width": 324,
+      "height": 652,
+      "bytes": 50436,
+      "name": "真守みゅう",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_konoka_riri__104",
+      "file": "images/pixel/heroines_ilife_konoka_riri__104.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 47040,
+      "name": "心花りり",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_ilife_kohane_mini__102",
+      "file": "images/pixel/heroines_ilife_kohane_mini__102.png",
+      "heightCm": 152,
+      "width": 324,
+      "height": 652,
+      "bytes": 53632,
+      "name": "虹羽みに",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

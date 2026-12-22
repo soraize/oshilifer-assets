@@ -9896,11 +9896,11 @@
   {
    "masterId": "heroines_ilife_sumire_miki__102",
    "pixelBytes": 46085,
-   "base": "images/avatar/heroines_ilife_sumire_miki__102-base-234770a8.webp",
+   "base": "images/avatar/heroines_ilife_sumire_miki__102-base-ee61baf2.webp",
    "faces": {
     "closed": [
      {
-      "file": "images/avatar/heroines_ilife_sumire_miki__102-eyes_closed-49d54f3b.png",
+      "file": "images/avatar/heroines_ilife_sumire_miki__102-eyes_closed-7e56b5e3.png",
       "x": 288,
       "y": 310
      },
@@ -9912,7 +9912,7 @@
     ],
     "happy": [
      {
-      "file": "images/avatar/heroines_ilife_sumire_miki__102-eyes_happy-6b55714e.png",
+      "file": "images/avatar/heroines_ilife_sumire_miki__102-eyes_happy-90bed935.png",
       "x": 288,
       "y": 310
      }

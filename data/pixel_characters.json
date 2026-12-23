@@ -8560,6 +8560,17 @@
       "name": "緋影澪亜",
       "groupId": "heroines_ill",
       "groupName": "Ill"
+    },
+    {
+      "masterId": "heroines_last_scene_amo_shiori__3",
+      "file": "images/pixel/heroines_last_scene_amo_shiori__3.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 48507,
+      "name": "天羽しおり",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
     }
   ]
 }

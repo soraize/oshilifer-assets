@@ -8703,6 +8703,72 @@
       "name": "黒崎萌",
       "groupId": "other_idols_pixel_ribbon",
       "groupName": "Pixel Ribbon"
+    },
+    {
+      "masterId": "other_idols_pixel_ribbon_hashimoto_meguna__101",
+      "file": "images/pixel/other_idols_pixel_ribbon_hashimoto_meguna__101.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 40802,
+      "name": "橋本恵菜",
+      "groupId": "other_idols_pixel_ribbon",
+      "groupName": "Pixel Ribbon"
+    },
+    {
+      "masterId": "other_idols_pixel_ribbon_tachibana_hina__101",
+      "file": "images/pixel/other_idols_pixel_ribbon_tachibana_hina__101.png",
+      "heightCm": 153,
+      "width": 324,
+      "height": 652,
+      "bytes": 47889,
+      "name": "橘陽菜",
+      "groupId": "other_idols_pixel_ribbon",
+      "groupName": "Pixel Ribbon"
+    },
+    {
+      "masterId": "other_idols_pixel_ribbon_mashiro_mio__101",
+      "file": "images/pixel/other_idols_pixel_ribbon_mashiro_mio__101.png",
+      "heightCm": 159,
+      "width": 324,
+      "height": 652,
+      "bytes": 51942,
+      "name": "真白美央",
+      "groupId": "other_idols_pixel_ribbon",
+      "groupName": "Pixel Ribbon"
+    },
+    {
+      "masterId": "other_idols_pixel_ribbon_hayama_shizuku__101",
+      "file": "images/pixel/other_idols_pixel_ribbon_hayama_shizuku__101.png",
+      "heightCm": 154,
+      "width": 324,
+      "height": 652,
+      "bytes": 44220,
+      "name": "葉山雫",
+      "groupId": "other_idols_pixel_ribbon",
+      "groupName": "Pixel Ribbon"
+    },
+    {
+      "masterId": "other_idols_pixel_ribbon_kano_nanami__101",
+      "file": "images/pixel/other_idols_pixel_ribbon_kano_nanami__101.png",
+      "heightCm": 153,
+      "width": 324,
+      "height": 652,
+      "bytes": 41648,
+      "name": "鹿野ななみ",
+      "groupId": "other_idols_pixel_ribbon",
+      "groupName": "Pixel Ribbon"
+    },
+    {
+      "masterId": "other_idols_pixel_ribbon_kurosaki_moe__101",
+      "file": "images/pixel/other_idols_pixel_ribbon_kurosaki_moe__101.png",
+      "heightCm": 162,
+      "width": 324,
+      "height": 652,
+      "bytes": 41589,
+      "name": "黒崎萌",
+      "groupId": "other_idols_pixel_ribbon",
+      "groupName": "Pixel Ribbon"
     }
   ]
 }

@@ -11208,6 +11208,39 @@
    }
   },
   {
+   "masterId": "heroines_ill_hikage_rea",
+   "pixelBytes": 58088,
+   "base": "images/avatar/heroines_ill_hikage_rea-base-12a8ab3c.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ill_hikage_rea-eyes_closed-9cac9c6f.png",
+      "x": 198,
+      "y": 306
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ill_hikage_rea-eyes_happy-5e7f9f95.png",
+      "x": 198,
+      "y": 306
+     },
+     {
+      "file": "images/avatar/heroines_ill_hikage_rea-mouth_open-2f265e2d.png",
+      "x": 254,
+      "y": 370
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ill_hikage_rea-mouth_open-2f265e2d.png",
+      "x": 254,
+      "y": 370
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ill_mori_marimo",
    "pixelBytes": 42913,
    "base": "images/avatar/heroines_ill_mori_marimo-base-09c27d33.webp",
@@ -11302,6 +11335,39 @@
       "file": "images/avatar/heroines_ill_mori_marimo__3-mouth_open-f513f053.png",
       "x": 318,
       "y": 296
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_ill_sakura_komari",
+   "pixelBytes": 49010,
+   "base": "images/avatar/heroines_ill_sakura_komari-base-5cbdd061.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ill_sakura_komari-eyes_closed-83a80a95.png",
+      "x": 208,
+      "y": 274
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ill_sakura_komari-eyes_happy-3eb16e1b.png",
+      "x": 208,
+      "y": 274
+     },
+     {
+      "file": "images/avatar/heroines_ill_sakura_komari-mouth_open-1b742d01.png",
+      "x": 272,
+      "y": 344
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ill_sakura_komari-mouth_open-1b742d01.png",
+      "x": 272,
+      "y": 344
      }
     ]
    }
@@ -14871,6 +14937,39 @@
    }
   },
   {
+   "masterId": "heroines_last_scene_igarashi_anzu",
+   "pixelBytes": 51054,
+   "base": "images/avatar/heroines_last_scene_igarashi_anzu-base-2e501218.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_igarashi_anzu-eyes_closed-361827e4.png",
+      "x": 238,
+      "y": 302
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_igarashi_anzu-eyes_happy-0d8d3254.png",
+      "x": 238,
+      "y": 302
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_igarashi_anzu-mouth_open-527a6e36.png",
+      "x": 296,
+      "y": 364
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_igarashi_anzu-mouth_open-527a6e36.png",
+      "x": 296,
+      "y": 364
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_last_scene_koga_mirei",
    "pixelBytes": 46015,
    "base": "images/avatar/heroines_last_scene_koga_mirei-base-aaad44c2.webp",
@@ -15069,6 +15168,39 @@
    }
   },
   {
+   "masterId": "heroines_last_scene_kusunoki_akane",
+   "pixelBytes": 51826,
+   "base": "images/avatar/heroines_last_scene_kusunoki_akane-base-e90ba988.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_kusunoki_akane-eyes_closed-b3f7e903.png",
+      "x": 238,
+      "y": 290
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_kusunoki_akane-eyes_happy-48316bf6.png",
+      "x": 238,
+      "y": 290
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_kusunoki_akane-mouth_open-3ad71315.png",
+      "x": 296,
+      "y": 352
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_kusunoki_akane-mouth_open-3ad71315.png",
+      "x": 296,
+      "y": 352
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_last_scene_misora_yun",
    "pixelBytes": 40234,
    "base": "images/avatar/heroines_last_scene_misora_yun-base-5f6ab627.webp",
@@ -15096,6 +15228,72 @@
      {
       "file": "images/avatar/heroines_last_scene_misora_yun-mouth_open-c558f43b.png",
       "x": 294,
+      "y": 364
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_narumiya_rito",
+   "pixelBytes": 49486,
+   "base": "images/avatar/heroines_last_scene_narumiya_rito-base-72a33412.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_narumiya_rito-eyes_closed-40ee8516.png",
+      "x": 284,
+      "y": 294
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_narumiya_rito-eyes_happy-d6b6149b.png",
+      "x": 284,
+      "y": 294
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_narumiya_rito-mouth_open-4819929f.png",
+      "x": 344,
+      "y": 362
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_narumiya_rito-mouth_open-4819929f.png",
+      "x": 344,
+      "y": 362
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_last_scene_shirafuji_mikoto",
+   "pixelBytes": 53089,
+   "base": "images/avatar/heroines_last_scene_shirafuji_mikoto-base-6f1fa4a5.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_shirafuji_mikoto-eyes_closed-96530390.png",
+      "x": 220,
+      "y": 300
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_shirafuji_mikoto-eyes_happy-8c7e2e18.png",
+      "x": 220,
+      "y": 300
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_shirafuji_mikoto-mouth_open-070839d7.png",
+      "x": 276,
+      "y": 364
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_shirafuji_mikoto-mouth_open-070839d7.png",
+      "x": 276,
       "y": 364
      }
     ]

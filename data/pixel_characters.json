@@ -8494,6 +8494,72 @@
       "name": "虹羽みに",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_last_scene_narumiya_rito",
+      "file": "images/pixel/heroines_last_scene_narumiya_rito.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 49486,
+      "name": "成宮りと",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_kusunoki_akane",
+      "file": "images/pixel/heroines_last_scene_kusunoki_akane.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 51826,
+      "name": "楠あかね",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_shirafuji_mikoto",
+      "file": "images/pixel/heroines_last_scene_shirafuji_mikoto.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 53089,
+      "name": "白藤みこと",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_last_scene_igarashi_anzu",
+      "file": "images/pixel/heroines_last_scene_igarashi_anzu.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 51054,
+      "name": "五十嵐あんず",
+      "groupId": "heroines_last_scene",
+      "groupName": "ラストシーン"
+    },
+    {
+      "masterId": "heroines_ill_sakura_komari",
+      "file": "images/pixel/heroines_ill_sakura_komari.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 49010,
+      "name": "桜恋莉",
+      "groupId": "heroines_ill",
+      "groupName": "Ill"
+    },
+    {
+      "masterId": "heroines_ill_hikage_rea",
+      "file": "images/pixel/heroines_ill_hikage_rea.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 58088,
+      "name": "緋影澪亜",
+      "groupId": "heroines_ill",
+      "groupName": "Ill"
     }
   ]
 }

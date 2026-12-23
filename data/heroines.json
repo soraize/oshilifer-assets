@@ -133,6 +133,28 @@
             "#ピコリフ",
             "クチナシ",
             "KAMOがネギをしょってくるッ!!!"
+          ],
+          "former": [
+            {
+              "group": "PLUMAGE",
+              "name": null
+            },
+            {
+              "group": "OVERFLOW",
+              "name": null
+            },
+            {
+              "group": "#ピコリフ",
+              "name": null
+            },
+            {
+              "group": "クチナシ",
+              "name": null
+            },
+            {
+              "group": "KAMOがネギをしょってくるッ!!!",
+              "name": null
+            }
           ]
         },
         {
@@ -154,6 +176,12 @@
           },
           "formerGroups": [
             "CIDER GEM"
+          ],
+          "former": [
+            {
+              "group": "CIDER GEM",
+              "name": null
+            }
           ]
         },
         {
@@ -234,6 +262,16 @@
           "formerGroups": [
             "Pimm's",
             "パラレルサイダー"
+          ],
+          "former": [
+            {
+              "group": "Pimm's",
+              "name": null
+            },
+            {
+              "group": "パラレルサイダー",
+              "name": null
+            }
           ]
         },
         {
@@ -255,6 +293,12 @@
           },
           "formerGroups": [
             "ヒロインズ研究生"
+          ],
+          "former": [
+            {
+              "group": "ヒロインズ研究生",
+              "name": null
+            }
           ]
         },
         {
@@ -278,6 +322,20 @@
             "YAMINABE",
             "iLiFE!",
             "BLK LiLiY"
+          ],
+          "former": [
+            {
+              "group": "YAMINABE",
+              "name": null
+            },
+            {
+              "group": "iLiFE!",
+              "name": null
+            },
+            {
+              "group": "BLK LiLiY",
+              "name": null
+            }
           ]
         },
         {
@@ -300,6 +358,16 @@
           "formerGroups": [
             "マボロシ可憐GeNE",
             "幻.no"
+          ],
+          "former": [
+            {
+              "group": "マボロシ可憐GeNE",
+              "name": null
+            },
+            {
+              "group": "幻.no",
+              "name": null
+            }
           ]
         },
         {
@@ -339,6 +407,12 @@
           },
           "formerGroups": [
             "SO.ON project TOKYO"
+          ],
+          "former": [
+            {
+              "group": "SO.ON project TOKYO",
+              "name": null
+            }
           ]
         },
         {
@@ -360,6 +434,12 @@
           },
           "formerGroups": [
             "夢現シンクレティズム"
+          ],
+          "former": [
+            {
+              "group": "夢現シンクレティズム",
+              "name": null
+            }
           ]
         }
       ],
@@ -403,6 +483,12 @@
           },
           "formerGroups": [
             "YAMINABE"
+          ],
+          "former": [
+            {
+              "group": "YAMINABE",
+              "name": null
+            }
           ]
         },
         {
@@ -443,6 +529,16 @@
           "formerGroups": [
             "リンクSTAR's",
             "ゆめいろH!L!T"
+          ],
+          "former": [
+            {
+              "group": "リンクSTAR's",
+              "name": null
+            },
+            {
+              "group": "ゆめいろH!L!T",
+              "name": null
+            }
           ]
         },
         {
@@ -482,6 +578,12 @@
           },
           "formerGroups": [
             "ZUTTOMOTTO"
+          ],
+          "former": [
+            {
+              "group": "ZUTTOMOTTO",
+              "name": null
+            }
           ]
         },
         {
@@ -503,6 +605,12 @@
           },
           "formerGroups": [
             "monogatari"
+          ],
+          "former": [
+            {
+              "group": "monogatari",
+              "name": null
+            }
           ]
         },
         {
@@ -577,6 +685,12 @@
           },
           "formerGroups": [
             "ZOC"
+          ],
+          "former": [
+            {
+              "group": "ZOC",
+              "name": null
+            }
           ]
         }
       ],
@@ -656,6 +770,12 @@
           },
           "formerGroups": [
             "SKE48"
+          ],
+          "former": [
+            {
+              "group": "SKE48",
+              "name": null
+            }
           ]
         },
         {
@@ -677,6 +797,12 @@
           "joinDate": "2021-03-17",
           "formerGroups": [
             "NMB48"
+          ],
+          "former": [
+            {
+              "group": "NMB48",
+              "name": null
+            }
           ]
         },
         {
@@ -698,6 +824,12 @@
           },
           "formerGroups": [
             "iLiFE!候補生"
+          ],
+          "former": [
+            {
+              "group": "iLiFE!候補生",
+              "name": null
+            }
           ]
         },
         {
@@ -720,6 +852,16 @@
           "formerGroups": [
             "ぜんぶ君のせいだ。",
             "PEDIOPHOBIA"
+          ],
+          "former": [
+            {
+              "group": "ぜんぶ君のせいだ。",
+              "name": null
+            },
+            {
+              "group": "PEDIOPHOBIA",
+              "name": null
+            }
           ]
         },
         {
@@ -740,6 +882,12 @@
           },
           "formerGroups": [
             "STU48"
+          ],
+          "former": [
+            {
+              "group": "STU48",
+              "name": null
+            }
           ]
         },
         {
@@ -801,6 +949,16 @@
           "formerGroups": [
             "YAMINABE",
             "BLK LiLiY"
+          ],
+          "former": [
+            {
+              "group": "YAMINABE",
+              "name": null
+            },
+            {
+              "group": "BLK LiLiY",
+              "name": null
+            }
           ]
         },
         {
@@ -822,6 +980,12 @@
           "joinDate": "2021-04-05",
           "formerGroups": [
             "monogatari"
+          ],
+          "former": [
+            {
+              "group": "monogatari",
+              "name": null
+            }
           ]
         },
         {
@@ -844,6 +1008,16 @@
           "formerGroups": [
             "KATA☆CHU",
             "FES☆TIVE"
+          ],
+          "former": [
+            {
+              "group": "KATA☆CHU",
+              "name": null
+            },
+            {
+              "group": "FES☆TIVE",
+              "name": null
+            }
           ]
         },
         {
@@ -865,6 +1039,12 @@
           "joinDate": "2021-04-05",
           "formerGroups": [
             "ZOC"
+          ],
+          "former": [
+            {
+              "group": "ZOC",
+              "name": null
+            }
           ]
         },
         {
@@ -886,6 +1066,12 @@
           },
           "formerGroups": [
             "NMB48"
+          ],
+          "former": [
+            {
+              "group": "NMB48",
+              "name": null
+            }
           ]
         },
         {
@@ -907,6 +1093,12 @@
           },
           "formerGroups": [
             "東京CLEAR'S"
+          ],
+          "former": [
+            {
+              "group": "東京CLEAR'S",
+              "name": null
+            }
           ]
         },
         {
@@ -928,6 +1120,12 @@
           },
           "formerGroups": [
             "monogatari"
+          ],
+          "former": [
+            {
+              "group": "monogatari",
+              "name": null
+            }
           ]
         },
         {
@@ -1059,6 +1257,16 @@
           "formerGroups": [
             "PureGi",
             "ガガピエロ"
+          ],
+          "former": [
+            {
+              "group": "PureGi",
+              "name": null
+            },
+            {
+              "group": "ガガピエロ",
+              "name": null
+            }
           ]
         },
         {
@@ -1172,6 +1380,12 @@
           },
           "formerGroups": [
             "iNTOYOU"
+          ],
+          "former": [
+            {
+              "group": "iNTOYOU",
+              "name": null
+            }
           ]
         },
         {
@@ -1192,6 +1406,12 @@
           "joinDate": "2021-08-27",
           "formerGroups": [
             "悲撃のヒロイン症候群"
+          ],
+          "former": [
+            {
+              "group": "悲撃のヒロイン症候群",
+              "name": null
+            }
           ]
         },
         {
@@ -1231,6 +1451,12 @@
           },
           "formerGroups": [
             "悲撃のヒロイン症候群"
+          ],
+          "former": [
+            {
+              "group": "悲撃のヒロイン症候群",
+              "name": null
+            }
           ]
         },
         {
@@ -1253,6 +1479,12 @@
           },
           "formerGroups": [
             "MeringueHack"
+          ],
+          "former": [
+            {
+              "group": "MeringueHack",
+              "name": null
+            }
           ]
         },
         {
@@ -1314,6 +1546,12 @@
           },
           "formerGroups": [
             "YAMINABE"
+          ],
+          "former": [
+            {
+              "group": "YAMINABE",
+              "name": null
+            }
           ]
         },
         {
@@ -1335,6 +1573,16 @@
           "formerGroups": [
             "YAMINABE",
             "BLK LiLiY"
+          ],
+          "former": [
+            {
+              "group": "YAMINABE",
+              "name": null
+            },
+            {
+              "group": "BLK LiLiY",
+              "name": null
+            }
           ]
         }
       ],
@@ -1412,6 +1660,12 @@
           },
           "formerGroups": [
             "炭酸くろにくるっ"
+          ],
+          "former": [
+            {
+              "group": "炭酸くろにくるっ",
+              "name": null
+            }
           ]
         },
         {
@@ -1433,6 +1687,12 @@
           "joinDate": "2022-05-14",
           "formerGroups": [
             "妄愛グラビティ"
+          ],
+          "former": [
+            {
+              "group": "妄愛グラビティ",
+              "name": null
+            }
           ]
         },
         {
@@ -1567,6 +1827,12 @@
           },
           "formerGroups": [
             "悲撃のヒロイン症候群"
+          ],
+          "former": [
+            {
+              "group": "悲撃のヒロイン症候群",
+              "name": null
+            }
           ]
         },
         {
@@ -1586,6 +1852,12 @@
           },
           "formerGroups": [
             "悲撃のヒロイン症候群"
+          ],
+          "former": [
+            {
+              "group": "悲撃のヒロイン症候群",
+              "name": null
+            }
           ]
         },
         {
@@ -1608,6 +1880,16 @@
           "formerGroups": [
             "ぜんぶ君のせいだ。",
             "PEDIOPHOBIA"
+          ],
+          "former": [
+            {
+              "group": "ぜんぶ君のせいだ。",
+              "name": null
+            },
+            {
+              "group": "PEDIOPHOBIA",
+              "name": null
+            }
           ]
         },
         {
@@ -1629,6 +1911,12 @@
           },
           "formerGroups": [
             "monogatari"
+          ],
+          "former": [
+            {
+              "group": "monogatari",
+              "name": null
+            }
           ]
         },
         {
@@ -1651,6 +1939,16 @@
           "formerGroups": [
             "リンクSTAR's",
             "ゆめいろH!L!T"
+          ],
+          "former": [
+            {
+              "group": "リンクSTAR's",
+              "name": null
+            },
+            {
+              "group": "ゆめいろH!L!T",
+              "name": null
+            }
           ]
         }
       ],
@@ -1712,6 +2010,12 @@
           },
           "formerGroups": [
             "悲撃のヒロイン症候群"
+          ],
+          "former": [
+            {
+              "group": "悲撃のヒロイン症候群",
+              "name": null
+            }
           ]
         },
         {
@@ -1734,6 +2038,20 @@
             "SKE48",
             "イロハサクラ",
             "Culumi"
+          ],
+          "former": [
+            {
+              "group": "SKE48",
+              "name": null
+            },
+            {
+              "group": "イロハサクラ",
+              "name": null
+            },
+            {
+              "group": "Culumi",
+              "name": null
+            }
           ]
         },
         {
@@ -1755,6 +2073,16 @@
           "formerGroups": [
             "STRAHL",
             "BLK LiLiY"
+          ],
+          "former": [
+            {
+              "group": "STRAHL",
+              "name": null
+            },
+            {
+              "group": "BLK LiLiY",
+              "name": null
+            }
           ]
         }
       ],
@@ -1853,6 +2181,16 @@
           "formerGroups": [
             "fairy☆dolls",
             "よるもにゅ!"
+          ],
+          "former": [
+            {
+              "group": "fairy☆dolls",
+              "name": null
+            },
+            {
+              "group": "よるもにゅ!",
+              "name": null
+            }
           ]
         },
         {
@@ -1964,6 +2302,12 @@
           },
           "formerGroups": [
             "Angel♡Heart"
+          ],
+          "former": [
+            {
+              "group": "Angel♡Heart",
+              "name": null
+            }
           ]
         },
         {
@@ -2062,6 +2406,16 @@
           "formerGroups": [
             "Season2",
             "夜光性アミューズ"
+          ],
+          "former": [
+            {
+              "group": "Season2",
+              "name": null
+            },
+            {
+              "group": "夜光性アミューズ",
+              "name": null
+            }
           ]
         },
         {
@@ -2084,6 +2438,16 @@
           "formerGroups": [
             "超電波バスターズ",
             "mistress"
+          ],
+          "former": [
+            {
+              "group": "超電波バスターズ",
+              "name": null
+            },
+            {
+              "group": "mistress",
+              "name": null
+            }
           ]
         }
       ],
@@ -2126,6 +2490,12 @@
           },
           "formerGroups": [
             "link start"
+          ],
+          "former": [
+            {
+              "group": "link start",
+              "name": null
+            }
           ]
         },
         {
@@ -2147,6 +2517,12 @@
           },
           "formerGroups": [
             "chuLa"
+          ],
+          "former": [
+            {
+              "group": "chuLa",
+              "name": null
+            }
           ]
         },
         {
@@ -2204,6 +2580,12 @@
           },
           "formerGroups": [
             "炭酸くろにくるっ"
+          ],
+          "former": [
+            {
+              "group": "炭酸くろにくるっ",
+              "name": null
+            }
           ]
         },
         {
@@ -2227,6 +2609,20 @@
             "Le Siana",
             "煌めき☆アンフォレント",
             "モユルハル"
+          ],
+          "former": [
+            {
+              "group": "Le Siana",
+              "name": null
+            },
+            {
+              "group": "煌めき☆アンフォレント",
+              "name": null
+            },
+            {
+              "group": "モユルハル",
+              "name": null
+            }
           ]
         },
         {
@@ -2288,6 +2684,20 @@
             "アキシブproject",
             "BLK LiLiY",
             "ガガピエロ"
+          ],
+          "former": [
+            {
+              "group": "アキシブproject",
+              "name": null
+            },
+            {
+              "group": "BLK LiLiY",
+              "name": null
+            },
+            {
+              "group": "ガガピエロ",
+              "name": null
+            }
           ]
         },
         {
@@ -2363,6 +2773,12 @@
           },
           "formerGroups": [
             "ヒロインズ研究生"
+          ],
+          "former": [
+            {
+              "group": "ヒロインズ研究生",
+              "name": null
+            }
           ]
         },
         {
@@ -2402,6 +2818,12 @@
           },
           "formerGroups": [
             "コムモア"
+          ],
+          "former": [
+            {
+              "group": "コムモア",
+              "name": null
+            }
           ]
         },
         {
@@ -2518,6 +2940,12 @@
           },
           "formerGroups": [
             "HEROINES SCHOOL"
+          ],
+          "former": [
+            {
+              "group": "HEROINES SCHOOL",
+              "name": null
+            }
           ]
         },
         {
@@ -2593,6 +3021,12 @@
           },
           "formerGroups": [
             "アイコノクラズム"
+          ],
+          "former": [
+            {
+              "group": "アイコノクラズム",
+              "name": null
+            }
           ]
         }
       ],
@@ -2672,6 +3106,12 @@
           },
           "formerGroups": [
             "HEROINES SCHOOL"
+          ],
+          "former": [
+            {
+              "group": "HEROINES SCHOOL",
+              "name": null
+            }
           ]
         },
         {
@@ -2712,6 +3152,12 @@
           "debutDate": "2026-11-26",
           "formerGroups": [
             "STU48"
+          ],
+          "former": [
+            {
+              "group": "STU48",
+              "name": null
+            }
           ]
         },
         {
@@ -2826,6 +3272,12 @@
           "joinDate": "2025-04-12",
           "formerGroups": [
             "ヒロインズ研究生"
+          ],
+          "former": [
+            {
+              "group": "ヒロインズ研究生",
+              "name": null
+            }
           ]
         },
         {
@@ -2883,6 +3335,12 @@
           "joinDate": "2025-04-11",
           "formerGroups": [
             "ナナランド"
+          ],
+          "former": [
+            {
+              "group": "ナナランド",
+              "name": null
+            }
           ]
         },
         {
@@ -2942,6 +3400,20 @@
             "キャンディzoo",
             "RIOT BABY",
             "LilyS/ash"
+          ],
+          "former": [
+            {
+              "group": "キャンディzoo",
+              "name": null
+            },
+            {
+              "group": "RIOT BABY",
+              "name": null
+            },
+            {
+              "group": "LilyS/ash",
+              "name": null
+            }
           ]
         },
         {
@@ -2963,6 +3435,12 @@
           },
           "formerGroups": [
             "iLiFE!候補生"
+          ],
+          "former": [
+            {
+              "group": "iLiFE!候補生",
+              "name": null
+            }
           ]
         },
         {
@@ -3003,8 +3481,11 @@
           "formerGroups": [
             "LAST PiECE"
           ],
-          "formerNames": [
-            "星乃みのり"
+          "former": [
+            {
+              "group": "LAST PiECE",
+              "name": "星乃みのり"
+            }
           ]
         }
       ],
@@ -3048,6 +3529,12 @@
           "joinDate": "2025-05-05",
           "formerGroups": [
             "ぼくはまだしなない"
+          ],
+          "former": [
+            {
+              "group": "ぼくはまだしなない",
+              "name": null
+            }
           ]
         },
         {
@@ -3069,6 +3556,12 @@
           "joinDate": "2025-05-03",
           "formerGroups": [
             "まかろんぱぁてぃ"
+          ],
+          "former": [
+            {
+              "group": "まかろんぱぁてぃ",
+              "name": null
+            }
           ]
         },
         {
@@ -3090,6 +3583,12 @@
           },
           "formerGroups": [
             "夢現シンクレティズム"
+          ],
+          "former": [
+            {
+              "group": "夢現シンクレティズム",
+              "name": null
+            }
           ]
         },
         {
@@ -3111,6 +3610,12 @@
           "joinDate": "2025-05-01",
           "formerGroups": [
             "ヒロインズ研究生"
+          ],
+          "former": [
+            {
+              "group": "ヒロインズ研究生",
+              "name": null
+            }
           ]
         },
         {
@@ -3150,6 +3655,12 @@
           "joinDate": "2025-05-02",
           "formerGroups": [
             "iTRiP"
+          ],
+          "former": [
+            {
+              "group": "iTRiP",
+              "name": null
+            }
           ]
         },
         {
@@ -3189,6 +3700,12 @@
           "joinDate": "2025-05-06",
           "formerGroups": [
             "ZUTTOMOTTO"
+          ],
+          "former": [
+            {
+              "group": "ZUTTOMOTTO",
+              "name": null
+            }
           ]
         },
         {
@@ -3303,6 +3820,12 @@
           "joinDate": "2025-07-31",
           "formerGroups": [
             "かぷ♡ちゅーる"
+          ],
+          "former": [
+            {
+              "group": "かぷ♡ちゅーる",
+              "name": null
+            }
           ]
         },
         {
@@ -3420,6 +3943,20 @@
             "#ペンタプリズム",
             "ポスタルジア",
             "ドラマチックレコード"
+          ],
+          "former": [
+            {
+              "group": "#ペンタプリズム",
+              "name": null
+            },
+            {
+              "group": "ポスタルジア",
+              "name": null
+            },
+            {
+              "group": "ドラマチックレコード",
+              "name": null
+            }
           ]
         },
         {
@@ -3459,6 +3996,12 @@
           "joinDate": "2025-12-21",
           "formerGroups": [
             "アキシブproject"
+          ],
+          "former": [
+            {
+              "group": "アキシブproject",
+              "name": null
+            }
           ]
         },
         {
@@ -3480,6 +4023,12 @@
           "joinDate": "2025-12-13",
           "formerGroups": [
             "iLiFE!"
+          ],
+          "former": [
+            {
+              "group": "iLiFE!",
+              "name": null
+            }
           ]
         },
         {
@@ -3501,6 +4050,12 @@
           "joinDate": "2025-12-20",
           "formerGroups": [
             "みらサプ!"
+          ],
+          "former": [
+            {
+              "group": "みらサプ!",
+              "name": null
+            }
           ]
         },
         {
@@ -3521,6 +4076,12 @@
           "joinDate": "2025-12-14",
           "formerGroups": [
             "iLiFE!候補生"
+          ],
+          "former": [
+            {
+              "group": "iLiFE!候補生",
+              "name": null
+            }
           ]
         },
         {
@@ -3683,6 +4244,40 @@
             "あまいものつめあわせ",
             "イイトコドリ",
             "ゆめみたいにかわいい"
+          ],
+          "former": [
+            {
+              "group": "ユリシス",
+              "name": null
+            },
+            {
+              "group": "UNiSON",
+              "name": null
+            },
+            {
+              "group": "ワンチャンアリーナ",
+              "name": null
+            },
+            {
+              "group": "BABY TO KISS",
+              "name": null
+            },
+            {
+              "group": "HOT DOG CAT",
+              "name": null
+            },
+            {
+              "group": "あまいものつめあわせ",
+              "name": null
+            },
+            {
+              "group": "イイトコドリ",
+              "name": null
+            },
+            {
+              "group": "ゆめみたいにかわいい",
+              "name": null
+            }
           ]
         },
         {
@@ -3722,6 +4317,12 @@
           "joinDate": "2026-02-23",
           "formerGroups": [
             "HEROINES SCHOOL"
+          ],
+          "former": [
+            {
+              "group": "HEROINES SCHOOL",
+              "name": null
+            }
           ]
         },
         {
@@ -3743,6 +4344,12 @@
           "joinDate": "2026-02-24",
           "formerGroups": [
             "HKT48"
+          ],
+          "former": [
+            {
+              "group": "HKT48",
+              "name": null
+            }
           ]
         },
         {
@@ -3764,6 +4371,12 @@
           "joinDate": "2026-02-22",
           "formerGroups": [
             "ヒロインズ研究生大阪"
+          ],
+          "former": [
+            {
+              "group": "ヒロインズ研究生大阪",
+              "name": null
+            }
           ]
         },
         {
@@ -3787,6 +4400,20 @@
             "my fav",
             "La Luce",
             "リアン"
+          ],
+          "former": [
+            {
+              "group": "my fav",
+              "name": null
+            },
+            {
+              "group": "La Luce",
+              "name": null
+            },
+            {
+              "group": "リアン",
+              "name": null
+            }
           ]
         },
         {
@@ -3811,6 +4438,24 @@
             "my fav",
             "La Luce",
             "リアン"
+          ],
+          "former": [
+            {
+              "group": "パクスプエラ",
+              "name": null
+            },
+            {
+              "group": "my fav",
+              "name": null
+            },
+            {
+              "group": "La Luce",
+              "name": null
+            },
+            {
+              "group": "リアン",
+              "name": null
+            }
           ]
         }
       ],
@@ -3854,6 +4499,12 @@
           "joinDate": "2026-04-13",
           "formerGroups": [
             "SO.ON project NAGOYA"
+          ],
+          "former": [
+            {
+              "group": "SO.ON project NAGOYA",
+              "name": null
+            }
           ]
         },
         {
@@ -3875,6 +4526,12 @@
           "joinDate": "2026-04-11",
           "formerGroups": [
             "アキシブproject"
+          ],
+          "former": [
+            {
+              "group": "アキシブproject",
+              "name": null
+            }
           ]
         },
         {
@@ -3951,6 +4608,16 @@
           "formerGroups": [
             "ZUTTOMOTTO",
             "WT☆Egret"
+          ],
+          "former": [
+            {
+              "group": "ZUTTOMOTTO",
+              "name": null
+            },
+            {
+              "group": "WT☆Egret",
+              "name": null
+            }
           ]
         }
       ],
@@ -3993,6 +4660,12 @@
           "joinDate": "2026-07-07",
           "formerGroups": [
             "HEROINES SCHOOL"
+          ],
+          "former": [
+            {
+              "group": "HEROINES SCHOOL",
+              "name": null
+            }
           ]
         },
         {
@@ -4032,6 +4705,12 @@
           },
           "formerGroups": [
             "Blueberry Girls"
+          ],
+          "former": [
+            {
+              "group": "Blueberry Girls",
+              "name": null
+            }
           ]
         },
         {
@@ -4054,6 +4733,16 @@
           "formerGroups": [
             "ChouChou Meteore",
             "CAL&RES"
+          ],
+          "former": [
+            {
+              "group": "ChouChou Meteore",
+              "name": null
+            },
+            {
+              "group": "CAL&RES",
+              "name": null
+            }
           ]
         },
         {
@@ -4076,6 +4765,16 @@
           "formerGroups": [
             "Secret School",
             "Puzzle"
+          ],
+          "former": [
+            {
+              "group": "Secret School",
+              "name": null
+            },
+            {
+              "group": "Puzzle",
+              "name": null
+            }
           ]
         },
         {
@@ -4097,6 +4796,12 @@
           },
           "formerGroups": [
             "ヒロインズ研究生"
+          ],
+          "former": [
+            {
+              "group": "ヒロインズ研究生",
+              "name": null
+            }
           ]
         },
         {
@@ -4118,6 +4823,12 @@
           },
           "formerGroups": [
             "HEROINES SCHOOL"
+          ],
+          "former": [
+            {
+              "group": "HEROINES SCHOOL",
+              "name": null
+            }
           ]
         }
       ],
@@ -4198,6 +4909,16 @@
           "formerGroups": [
             "Ruriiro no Ryu o Michibikishi Youjo",
             "浪速猫"
+          ],
+          "former": [
+            {
+              "group": "Ruriiro no Ryu o Michibikishi Youjo",
+              "name": null
+            },
+            {
+              "group": "浪速猫",
+              "name": null
+            }
           ]
         },
         {
@@ -4220,6 +4941,16 @@
           "formerGroups": [
             "シェリ・シェリー",
             "P-Loco"
+          ],
+          "former": [
+            {
+              "group": "シェリ・シェリー",
+              "name": null
+            },
+            {
+              "group": "P-Loco",
+              "name": null
+            }
           ]
         },
         {
@@ -4334,6 +5065,12 @@
           },
           "formerGroups": [
             "#かわいいだけでバズりたい"
+          ],
+          "former": [
+            {
+              "group": "#かわいいだけでバズりたい",
+              "name": null
+            }
           ]
         },
         {
@@ -4373,6 +5110,12 @@
           },
           "formerGroups": [
             "プリンセス物語"
+          ],
+          "former": [
+            {
+              "group": "プリンセス物語",
+              "name": null
+            }
           ]
         },
         {
@@ -4430,6 +5173,12 @@
           },
           "formerGroups": [
             "SO.ON project NAGOYA"
+          ],
+          "former": [
+            {
+              "group": "SO.ON project NAGOYA",
+              "name": null
+            }
           ]
         },
         {
@@ -4451,6 +5200,12 @@
           },
           "formerGroups": [
             "きっと大切だった"
+          ],
+          "former": [
+            {
+              "group": "きっと大切だった",
+              "name": null
+            }
           ]
         }
       ],
@@ -4583,6 +5338,12 @@
           },
           "formerGroups": [
             "HEROINES SCHOOL"
+          ],
+          "former": [
+            {
+              "group": "HEROINES SCHOOL",
+              "name": null
+            }
           ]
         },
         {
@@ -4634,6 +5395,12 @@
           },
           "formerGroups": [
             "HEROINES SCHOOL"
+          ],
+          "former": [
+            {
+              "group": "HEROINES SCHOOL",
+              "name": null
+            }
           ]
         },
         {
@@ -5060,6 +5827,7 @@
           "joinDate": null,
           "debutDate": "2026-09-20",
           "formerGroups": ["Mirai Surprise"],
+          "former": [{"group": "Mirai Surprise", "name": null}],
           "sns": {"twitter": "https://x.com/iMiN__latte", "instagram": null, "tiktok": "https://www.tiktok.com/@imin_latte"}
         },
         {
@@ -5100,6 +5868,7 @@
           "joinDate": "2026-09-10",
           "debutDate": "2026-09-20",
           "formerGroups": ["BiTE A SHOCK"],
+          "former": [{"group": "BiTE A SHOCK", "name": null}],
           "sns": {"twitter": "https://x.com/iMiN__nemu", "instagram": null, "tiktok": "https://www.tiktok.com/@imin_nemu"}
         },
         {
@@ -5149,6 +5918,7 @@
           "joinDate": "2026-10-11",
           "debutDate": "2025-04-27",
           "formerGroups": ["ヒロインズ研究生"],
+          "former": [{"group": "ヒロインズ研究生", "name": null}],
           "sns": {"twitter": "https://x.com/emu_gagapiero", "instagram": null, "tiktok": "https://www.tiktok.com/@emu_heroines"}
         },
         {
@@ -5299,6 +6069,16 @@
           "formerGroups": [
             "Zero Project",
             "Polalight"
+          ],
+          "former": [
+            {
+              "group": "Zero Project",
+              "name": null
+            },
+            {
+              "group": "Polalight",
+              "name": null
+            }
           ]
         },
         {
@@ -5368,6 +6148,12 @@
           "joinDate": "2026-11-21",
           "formerGroups": [
             "ヒロインズ研究生"
+          ],
+          "former": [
+            {
+              "group": "ヒロインズ研究生",
+              "name": null
+            }
           ]
         }
       ],

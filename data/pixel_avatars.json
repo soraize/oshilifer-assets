@@ -24179,6 +24179,39 @@
    }
   },
   {
+   "masterId": "other_idols_pixel_ribbon_hashimoto_meguna__2",
+   "pixelBytes": 35540,
+   "base": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__2-base-cbf43fe5.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__2-eyes_closed-c8e111dd.png",
+      "x": 254,
+      "y": 314
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__2-eyes_happy-9f0c58ee.png",
+      "x": 254,
+      "y": 314
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__2-mouth_open-d7a3299a.png",
+      "x": 300,
+      "y": 378
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__2-mouth_open-d7a3299a.png",
+      "x": 300,
+      "y": 378
+     }
+    ]
+   }
+  },
+  {
    "masterId": "other_idols_pixel_ribbon_hashimoto_meguna__3",
    "pixelBytes": 40094,
    "base": "images/avatar/other_idols_pixel_ribbon_hashimoto_meguna__3-base-097450e1.webp",
@@ -24306,6 +24339,39 @@
       "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku-mouth_open-90d59a76.png",
       "x": 340,
       "y": 368
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_hayama_shizuku__2",
+   "pixelBytes": 44623,
+   "base": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__2-base-5ecdf93e.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__2-eyes_closed-9e56f68c.png",
+      "x": 298,
+      "y": 316
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__2-eyes_happy-6317e71d.png",
+      "x": 298,
+      "y": 316
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__2-mouth_open-f54fd200.png",
+      "x": 354,
+      "y": 382
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_hayama_shizuku__2-mouth_open-f54fd200.png",
+      "x": 354,
+      "y": 382
      }
     ]
    }
@@ -24443,6 +24509,39 @@
    }
   },
   {
+   "masterId": "other_idols_pixel_ribbon_kano_nanami__2",
+   "pixelBytes": 47972,
+   "base": "images/avatar/other_idols_pixel_ribbon_kano_nanami__2-base-25ca180d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__2-eyes_closed-6dd55fbb.png",
+      "x": 278,
+      "y": 330
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__2-eyes_happy-dacc117f.png",
+      "x": 278,
+      "y": 330
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__2-mouth_open-941e2af9.png",
+      "x": 332,
+      "y": 392
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kano_nanami__2-mouth_open-941e2af9.png",
+      "x": 332,
+      "y": 392
+     }
+    ]
+   }
+  },
+  {
    "masterId": "other_idols_pixel_ribbon_kano_nanami__3",
    "pixelBytes": 38542,
    "base": "images/avatar/other_idols_pixel_ribbon_kano_nanami__3-base-bae286df.webp",
@@ -24570,6 +24669,39 @@
       "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe-mouth_open-26b7eb21.png",
       "x": 294,
       "y": 316
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_kurosaki_moe__2",
+   "pixelBytes": 42702,
+   "base": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__2-base-d1014dec.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__2-eyes_closed-cdd1581e.png",
+      "x": 254,
+      "y": 272
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__2-eyes_happy-38633f51.png",
+      "x": 254,
+      "y": 272
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__2-mouth_open-7adbcd37.png",
+      "x": 316,
+      "y": 344
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_kurosaki_moe__2-mouth_open-7adbcd37.png",
+      "x": 316,
+      "y": 344
      }
     ]
    }
@@ -24707,6 +24839,39 @@
    }
   },
   {
+   "masterId": "other_idols_pixel_ribbon_mashiro_mio__2",
+   "pixelBytes": 37002,
+   "base": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__2-base-d2267cbc.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__2-eyes_closed-47a04792.png",
+      "x": 256,
+      "y": 286
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__2-eyes_happy-65c5ec2f.png",
+      "x": 256,
+      "y": 286
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__2-mouth_open-b5518bac.png",
+      "x": 322,
+      "y": 356
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__2-mouth_open-b5518bac.png",
+      "x": 322,
+      "y": 356
+     }
+    ]
+   }
+  },
+  {
    "masterId": "other_idols_pixel_ribbon_mashiro_mio__3",
    "pixelBytes": 39732,
    "base": "images/avatar/other_idols_pixel_ribbon_mashiro_mio__3-base-a4eff4a7.webp",
@@ -24834,6 +24999,39 @@
       "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina-mouth_open-32c5976a.png",
       "x": 320,
       "y": 406
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pixel_ribbon_tachibana_hina__2",
+   "pixelBytes": 51110,
+   "base": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__2-base-cfd53a01.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__2-eyes_closed-d67d6c5e.png",
+      "x": 268,
+      "y": 314
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__2-eyes_happy-acdb1cfc.png",
+      "x": 268,
+      "y": 314
+     },
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__2-mouth_open-4cf925ca.png",
+      "x": 310,
+      "y": 378
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pixel_ribbon_tachibana_hina__2-mouth_open-4cf925ca.png",
+      "x": 310,
+      "y": 378
      }
     ]
    }

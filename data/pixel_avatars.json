@@ -14904,6 +14904,39 @@
    }
   },
   {
+   "masterId": "heroines_last_scene_amo_shiori__3",
+   "pixelBytes": 48507,
+   "base": "images/avatar/heroines_last_scene_amo_shiori__3-base-218a578e.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__3-eyes_closed-b57eb859.png",
+      "x": 248,
+      "y": 326
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__3-eyes_happy-8ed4f0d6.png",
+      "x": 248,
+      "y": 326
+     },
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__3-mouth_open-be931f76.png",
+      "x": 300,
+      "y": 384
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_last_scene_amo_shiori__3-mouth_open-be931f76.png",
+      "x": 300,
+      "y": 384
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_last_scene_ayano_mona",
    "pixelBytes": 38234,
    "base": "images/avatar/heroines_last_scene_ayano_mona-base-90f1504a.webp",

@@ -1232,6 +1232,45 @@
           "formerGroups": [
             "悲撃のヒロイン症候群"
           ]
+        },
+        {
+          "uuid": "9352351E-5A0D-570E-B792-4C735151113D",
+          "masterId": "heroines_ill_sakura_komari",
+          "name": "桜恋莉",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FF5CCD"
+          ],
+          "birthday": "03-21",
+          "joinDate": "2026-12-19",
+          "sns": {
+            "twitter": "https://x.com/komari_Ill",
+            "instagram": null,
+            "tiktok": null
+          },
+          "formerGroups": [
+            "MeringueHack"
+          ]
+        },
+        {
+          "uuid": "BEF38054-E397-5ADF-849A-F8E2DFB8DE5C",
+          "masterId": "heroines_ill_hikage_rea",
+          "name": "緋影澪亜",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FC3A3A"
+          ],
+          "birthday": null,
+          "joinDate": "2026-12-20",
+          "sns": {
+            "twitter": "https://x.com/rea_Ill",
+            "instagram": null,
+            "tiktok": null
+          }
         }
       ],
       "formationDate": "2021-08-27",
@@ -3510,6 +3549,78 @@
             "twitter": "https://x.com/LASTSCENE_yun",
             "instagram": null,
             "tiktok": "https://www.tiktok.com/@lastscene_yun"
+          }
+        },
+        {
+          "uuid": "7558999D-000D-58B0-8830-556738668244",
+          "masterId": "heroines_last_scene_narumiya_rito",
+          "name": "成宮りと",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#466FCB"
+          ],
+          "birthday": null,
+          "joinDate": "2026-12-19",
+          "sns": {
+            "twitter": "https://x.com/LASTSCENE_rito",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@lastscene_rito"
+          }
+        },
+        {
+          "uuid": "6C789EBB-7389-53C7-8234-250FC745FD8E",
+          "masterId": "heroines_last_scene_shirafuji_mikoto",
+          "name": "白藤みこと",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFFFF"
+          ],
+          "birthday": null,
+          "joinDate": "2026-12-20",
+          "sns": {
+            "twitter": "https://x.com/LASTSCENE_miko",
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
+          "uuid": "B397A1F2-AD60-548E-A67D-0B0A39834C27",
+          "masterId": "heroines_last_scene_igarashi_anzu",
+          "name": "五十嵐あんず",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FF6AC1"
+          ],
+          "birthday": null,
+          "joinDate": "2026-12-21",
+          "sns": {
+            "twitter": "https://x.com/LASTSCENE_anzu",
+            "instagram": null,
+            "tiktok": "https://www.tiktok.com/@lastscene_anzu"
+          }
+        },
+        {
+          "uuid": "16F5C964-595E-5217-8A19-579318C2BB19",
+          "masterId": "heroines_last_scene_kusunoki_akane",
+          "name": "楠あかね",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FB6B6A"
+          ],
+          "birthday": null,
+          "joinDate": "2026-12-22",
+          "sns": {
+            "twitter": "https://x.com/LASTSCENE_akane",
+            "instagram": null,
+            "tiktok": null
           }
         }
       ],

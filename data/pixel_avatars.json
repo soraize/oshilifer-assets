@@ -16917,6 +16917,39 @@
    }
   },
   {
+   "masterId": "heroines_nanakorobi_yaoki_yodogawa_matsuri",
+   "pixelBytes": 51852,
+   "base": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-base-554ae1ac.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-eyes_closed-610dbefc.png",
+      "x": 266,
+      "y": 292
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-eyes_happy-2bd29677.png",
+      "x": 266,
+      "y": 292
+     },
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-mouth_open-271e493c.png",
+      "x": 318,
+      "y": 352
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-mouth_open-271e493c.png",
+      "x": 318,
+      "y": 352
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_naniwa_noise_dojima_bell",
    "pixelBytes": 37500,
    "base": "images/avatar/heroines_naniwa_noise_dojima_bell-base-dd25bb13.webp",

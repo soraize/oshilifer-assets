@@ -16918,33 +16918,33 @@
   },
   {
    "masterId": "heroines_nanakorobi_yaoki_yodogawa_matsuri",
-   "pixelBytes": 51852,
-   "base": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-base-554ae1ac.webp",
+   "pixelBytes": 51871,
+   "base": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-base-9fba0987.webp",
    "faces": {
     "closed": [
      {
-      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-eyes_closed-610dbefc.png",
+      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-eyes_closed-ab815e50.png",
       "x": 266,
-      "y": 292
+      "y": 258
      }
     ],
     "happy": [
      {
-      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-eyes_happy-2bd29677.png",
+      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-eyes_happy-c021b634.png",
       "x": 266,
-      "y": 292
+      "y": 258
      },
      {
-      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-mouth_open-271e493c.png",
+      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-mouth_open-6bbe5d11.png",
       "x": 318,
-      "y": 352
+      "y": 320
      }
     ],
     "open": [
      {
-      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-mouth_open-271e493c.png",
+      "file": "images/avatar/heroines_nanakorobi_yaoki_yodogawa_matsuri-mouth_open-6bbe5d11.png",
       "x": 318,
-      "y": 352
+      "y": 320
      }
     ]
    }

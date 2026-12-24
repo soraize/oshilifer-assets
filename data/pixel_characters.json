@@ -8835,6 +8835,17 @@
       "name": "真白美央",
       "groupId": "other_idols_pixel_ribbon",
       "groupName": "Pixel Ribbon"
+    },
+    {
+      "masterId": "heroines_nanakorobi_yaoki_yodogawa_matsuri",
+      "file": "images/pixel/heroines_nanakorobi_yaoki_yodogawa_matsuri.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 51852,
+      "name": "淀川まつり",
+      "groupId": "heroines_nanakorobi_yaoki",
+      "groupName": "ナナコロビヤオキ"
     }
   ]
 }

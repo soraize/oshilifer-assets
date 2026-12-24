@@ -5023,6 +5023,25 @@
             "instagram": null,
             "tiktok": "https://www.tiktok.com/@siina_nanakoro"
           }
+        },
+        {
+          "uuid": "F06E0608-AF28-5045-9C8F-72862A7C4FFE",
+          "masterId": "heroines_nanakorobi_yaoki_yodogawa_matsuri",
+          "name": "淀川まつり",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#CA7CED"
+          ],
+          "birthday": null,
+          "joinDate": "2026-12-23",
+          "debutDate": "2026-12-24",
+          "sns": {
+            "twitter": "https://x.com/mtr_nanakoro",
+            "instagram": null,
+            "tiktok": null
+          }
         }
       ],
       "formationDate": "2024-06-14",

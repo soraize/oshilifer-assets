@@ -25763,6 +25763,171 @@
    }
   },
   {
+   "masterId": "other_idols_pretty_chuu_kotone_suzu",
+   "pixelBytes": 57242,
+   "base": "images/avatar/other_idols_pretty_chuu_kotone_suzu-base-bdae9ef1.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu-eyes_closed-33b5722b.png",
+      "x": 250,
+      "y": 288
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu-eyes_happy-3db013c8.png",
+      "x": 250,
+      "y": 288
+     },
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu-mouth_open-2ad01d30.png",
+      "x": 302,
+      "y": 348
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu-mouth_open-2ad01d30.png",
+      "x": 302,
+      "y": 348
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pretty_chuu_mochizuki_momo",
+   "pixelBytes": 57050,
+   "base": "images/avatar/other_idols_pretty_chuu_mochizuki_momo-base-e697ac77.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_mochizuki_momo-eyes_closed-334096b1.png",
+      "x": 250,
+      "y": 312
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_mochizuki_momo-eyes_happy-bd9d6269.png",
+      "x": 250,
+      "y": 312
+     },
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_mochizuki_momo-mouth_open-76ee38ff.png",
+      "x": 300,
+      "y": 374
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_mochizuki_momo-mouth_open-76ee38ff.png",
+      "x": 300,
+      "y": 374
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pretty_chuu_saito_chinatsu",
+   "pixelBytes": 50254,
+   "base": "images/avatar/other_idols_pretty_chuu_saito_chinatsu-base-21266231.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_saito_chinatsu-eyes_closed-fdafcd54.png",
+      "x": 224,
+      "y": 284
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_saito_chinatsu-eyes_happy-9fc3cc13.png",
+      "x": 224,
+      "y": 284
+     },
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_saito_chinatsu-mouth_open-5bd326a8.png",
+      "x": 270,
+      "y": 346
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_saito_chinatsu-mouth_open-5bd326a8.png",
+      "x": 270,
+      "y": 346
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pretty_chuu_sakuragi_meari",
+   "pixelBytes": 45922,
+   "base": "images/avatar/other_idols_pretty_chuu_sakuragi_meari-base-94f7a7f3.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_sakuragi_meari-eyes_closed-d897ff5b.png",
+      "x": 238,
+      "y": 310
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_sakuragi_meari-eyes_happy-c057b466.png",
+      "x": 238,
+      "y": 310
+     },
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_sakuragi_meari-mouth_open-ce93b950.png",
+      "x": 296,
+      "y": 376
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_sakuragi_meari-mouth_open-ce93b950.png",
+      "x": 296,
+      "y": 376
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "other_idols_pretty_chuu_shirosaki_rico",
+   "pixelBytes": 58550,
+   "base": "images/avatar/other_idols_pretty_chuu_shirosaki_rico-base-6e45bbcd.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_shirosaki_rico-eyes_closed-8b39fc9e.png",
+      "x": 256,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_shirosaki_rico-eyes_happy-607f1dcb.png",
+      "x": 256,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_shirosaki_rico-mouth_open-0916e191.png",
+      "x": 304,
+      "y": 378
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/other_idols_pretty_chuu_shirosaki_rico-mouth_open-0916e191.png",
+      "x": 304,
+      "y": 378
+     }
+    ]
+   }
+  },
+  {
    "masterId": "other_idols_switch_drop_kamishiro_runa",
    "pixelBytes": 44757,
    "base": "images/avatar/other_idols_switch_drop_kamishiro_runa-base-f02a19df.webp",

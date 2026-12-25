@@ -25797,33 +25797,33 @@
   },
   {
    "masterId": "other_idols_pretty_chuu_kotone_suzu__100",
-   "pixelBytes": 35513,
-   "base": "images/avatar/other_idols_pretty_chuu_kotone_suzu__100-base-2e19f90d.webp",
+   "pixelBytes": 38742,
+   "base": "images/avatar/other_idols_pretty_chuu_kotone_suzu__100-base-3036ce70.webp",
    "faces": {
     "closed": [
      {
-      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu__100-eyes_closed-b776d308.png",
-      "x": 246,
-      "y": 260
+      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu__100-eyes_closed-ce7e8c60.png",
+      "x": 242,
+      "y": 256
      }
     ],
     "happy": [
      {
-      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu__100-eyes_happy-a9538766.png",
-      "x": 246,
-      "y": 260
+      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu__100-eyes_happy-9a213a1a.png",
+      "x": 242,
+      "y": 256
      },
      {
-      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu__100-mouth_open-21f6008f.png",
+      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu__100-mouth_open-930d1a6f.png",
       "x": 306,
-      "y": 330
+      "y": 324
      }
     ],
     "open": [
      {
-      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu__100-mouth_open-21f6008f.png",
+      "file": "images/avatar/other_idols_pretty_chuu_kotone_suzu__100-mouth_open-930d1a6f.png",
       "x": 306,
-      "y": 330
+      "y": 324
      }
     ]
    }

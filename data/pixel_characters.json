@@ -8846,6 +8846,61 @@
       "name": "淀川まつり",
       "groupId": "heroines_nanakorobi_yaoki",
       "groupName": "ナナコロビヤオキ"
+    },
+    {
+      "masterId": "other_idols_pretty_chuu_saito_chinatsu",
+      "file": "images/pixel/other_idols_pretty_chuu_saito_chinatsu.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 50254,
+      "name": "齊藤千夏",
+      "groupId": "other_idols_pretty_chuu",
+      "groupName": "Pretty Chuu"
+    },
+    {
+      "masterId": "other_idols_pretty_chuu_shirosaki_rico",
+      "file": "images/pixel/other_idols_pretty_chuu_shirosaki_rico.png",
+      "heightCm": 154,
+      "width": 324,
+      "height": 652,
+      "bytes": 58550,
+      "name": "白咲りこ",
+      "groupId": "other_idols_pretty_chuu",
+      "groupName": "Pretty Chuu"
+    },
+    {
+      "masterId": "other_idols_pretty_chuu_mochizuki_momo",
+      "file": "images/pixel/other_idols_pretty_chuu_mochizuki_momo.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 57050,
+      "name": "望月もも",
+      "groupId": "other_idols_pretty_chuu",
+      "groupName": "Pretty Chuu"
+    },
+    {
+      "masterId": "other_idols_pretty_chuu_sakuragi_meari",
+      "file": "images/pixel/other_idols_pretty_chuu_sakuragi_meari.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 45922,
+      "name": "桜城めあり",
+      "groupId": "other_idols_pretty_chuu",
+      "groupName": "Pretty Chuu"
+    },
+    {
+      "masterId": "other_idols_pretty_chuu_kotone_suzu",
+      "file": "images/pixel/other_idols_pretty_chuu_kotone_suzu.png",
+      "heightCm": 161,
+      "width": 324,
+      "height": 652,
+      "bytes": 57242,
+      "name": "琴音すず",
+      "groupId": "other_idols_pretty_chuu",
+      "groupName": "Pretty Chuu"
     }
   ]
 }

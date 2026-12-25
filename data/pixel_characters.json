@@ -8912,6 +8912,39 @@
       "name": "琴音すず",
       "groupId": "other_idols_pretty_chuu",
       "groupName": "Pretty Chuu"
+    },
+    {
+      "masterId": "other_idols_pretty_chuu_saito_chinatsu__2",
+      "file": "images/pixel/other_idols_pretty_chuu_saito_chinatsu__2.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 49812,
+      "name": "齊藤千夏",
+      "groupId": "other_idols_pretty_chuu",
+      "groupName": "Pretty Chuu"
+    },
+    {
+      "masterId": "other_idols_pretty_chuu_shirosaki_rico__2",
+      "file": "images/pixel/other_idols_pretty_chuu_shirosaki_rico__2.png",
+      "heightCm": 154,
+      "width": 324,
+      "height": 652,
+      "bytes": 60975,
+      "name": "白咲りこ",
+      "groupId": "other_idols_pretty_chuu",
+      "groupName": "Pretty Chuu"
+    },
+    {
+      "masterId": "other_idols_pretty_chuu_mochizuki_momo__2",
+      "file": "images/pixel/other_idols_pretty_chuu_mochizuki_momo__2.png",
+      "heightCm": 156,
+      "width": 324,
+      "height": 652,
+      "bytes": 60047,
+      "name": "望月もも",
+      "groupId": "other_idols_pretty_chuu",
+      "groupName": "Pretty Chuu"
     }
   ]
 }

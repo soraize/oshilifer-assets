@@ -7044,6 +7044,152 @@
           }
         }
       ]
+    },
+    {
+      "uuid": "D7D7C4D2-AABD-5E92-AE77-1DC68BD5F484",
+      "masterId": "other_idols_pretty_chuu",
+      "name": "Pretty Chuu",
+      "isActive": true,
+      "profileURL": "https://jpop.fandom.com/wiki/Pretty_Chuu",
+      "colorHex": null,
+      "birthday": null,
+      "sns": {
+        "website": "https://prettychuu.jp",
+        "twitter": "https://x.com/Pretty_Chuu_",
+        "instagram": "https://www.instagram.com/pretty_chuu_",
+        "tiktok": "https://www.tiktok.com/@pretty_chuu_official",
+        "youtube": "https://www.youtube.com/@pretty-chuu"
+      },
+      "members": [
+        {
+          "uuid": "12B127AE-5737-5946-805E-2A3504A80981",
+          "masterId": "other_idols_pretty_chuu_saito_chinatsu",
+          "name": "齊藤千夏",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#A9EAFE"
+          ],
+          "birthday": "07-14",
+          "joinDate": "2025-06-16",
+          "sns": {
+            "twitter": "https://x.com/Chinatsu_Pchuu",
+            "instagram": "https://www.instagram.com/saito_.chinatsu",
+            "tiktok": "https://www.tiktok.com/@saito_.chinatsu"
+          },
+          "formerGroups": [
+            "Sharply ♯"
+          ],
+          "former": [
+            {
+              "group": "Sharply ♯",
+              "name": "宇塚千夏"
+            }
+          ]
+        },
+        {
+          "uuid": "ABD0D828-3108-55AC-9C08-906DF280C4DB",
+          "masterId": "other_idols_pretty_chuu_shirosaki_rico",
+          "name": "白咲りこ",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FFFFFF"
+          ],
+          "birthday": "03-06",
+          "joinDate": "2025-06-16",
+          "sns": {
+            "twitter": "https://x.com/Rico_Pchuu",
+            "instagram": "https://www.instagram.com/rico_sirosaki",
+            "tiktok": "https://www.tiktok.com/@rico_sirosaki"
+          }
+        },
+        {
+          "uuid": "1961BDA8-0C8F-5A0C-AE37-9EB0D2F98A12",
+          "masterId": "other_idols_pretty_chuu_mochizuki_momo",
+          "name": "望月もも",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FEB959"
+          ],
+          "birthday": "10-29",
+          "joinDate": "2025-06-16",
+          "sns": {
+            "twitter": "https://x.com/Momo_Pchuu",
+            "instagram": "https://www.instagram.com/mo___ch1",
+            "tiktok": "https://www.tiktok.com/@mo___ch1"
+          }
+        },
+        {
+          "uuid": "52618E28-298D-55DF-A057-2E2D4FB39C4E",
+          "masterId": "other_idols_pretty_chuu_sakuragi_meari",
+          "name": "桜城めあり",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FFEE1F"
+          ],
+          "birthday": "07-26",
+          "joinDate": "2026-02-09",
+          "sns": {
+            "twitter": "https://x.com/Meari_Pchuu",
+            "instagram": "https://www.instagram.com/meari_sakuragi",
+            "tiktok": "https://www.tiktok.com/@meari_sakuragi"
+          },
+          "formerGroups": [
+            "Flutter ♭",
+            "chuLa"
+          ],
+          "former": [
+            {
+              "group": "Flutter ♭",
+              "name": null
+            },
+            {
+              "group": "chuLa",
+              "name": "綾苺める"
+            }
+          ]
+        },
+        {
+          "uuid": "EEA6063B-A77A-5CB9-929E-5CD72AB8E850",
+          "masterId": "other_idols_pretty_chuu_kotone_suzu",
+          "name": "琴音すず",
+          "mbti": null,
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#99FF97"
+          ],
+          "birthday": "06-24",
+          "joinDate": "2026-03-23",
+          "sns": {
+            "twitter": "https://x.com/Suzu_Pchuu",
+            "instagram": "https://www.instagram.com/suzu__kotone",
+            "tiktok": "https://www.tiktok.com/@suzu_kotone"
+          },
+          "formerGroups": [
+            "アイドルネッサンス",
+            "虹のコンキスタドール"
+          ],
+          "former": [
+            {
+              "group": "アイドルネッサンス",
+              "name": null
+            },
+            {
+              "group": "虹のコンキスタドール",
+              "name": null
+            }
+          ]
+        }
+      ],
+      "debutDate": "2025-06-16"
     }
   ]
 }

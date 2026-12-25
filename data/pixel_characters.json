@@ -8901,6 +8901,17 @@
       "name": "琴音すず",
       "groupId": "other_idols_pretty_chuu",
       "groupName": "Pretty Chuu"
+    },
+    {
+      "masterId": "other_idols_pretty_chuu_kotone_suzu__100",
+      "file": "images/pixel/other_idols_pretty_chuu_kotone_suzu__100.png",
+      "heightCm": 161,
+      "width": 324,
+      "height": 652,
+      "bytes": 35513,
+      "name": "琴音すず",
+      "groupId": "other_idols_pretty_chuu",
+      "groupName": "Pretty Chuu"
     }
   ]
 }

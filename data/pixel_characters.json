@@ -8945,6 +8945,72 @@
       "name": "望月もも",
       "groupId": "other_idols_pretty_chuu",
       "groupName": "Pretty Chuu"
+    },
+    {
+      "masterId": "heroines_ion_koharu_nene",
+      "file": "images/pixel/heroines_ion_koharu_nene.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 43623,
+      "name": "恋春ねね",
+      "groupId": "heroines_ion",
+      "groupName": "iON!"
+    },
+    {
+      "masterId": "heroines_ion_koharu_nene__2",
+      "file": "images/pixel/heroines_ion_koharu_nene__2.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 46186,
+      "name": "恋春ねね",
+      "groupId": "heroines_ion",
+      "groupName": "iON!"
+    },
+    {
+      "masterId": "heroines_ion_koharu_nene__3",
+      "file": "images/pixel/heroines_ion_koharu_nene__3.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 51431,
+      "name": "恋春ねね",
+      "groupId": "heroines_ion",
+      "groupName": "iON!"
+    },
+    {
+      "masterId": "heroines_ion_koharu_nene__100",
+      "file": "images/pixel/heroines_ion_koharu_nene__100.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 49556,
+      "name": "恋春ねね",
+      "groupId": "heroines_ion",
+      "groupName": "iON!"
+    },
+    {
+      "masterId": "heroines_ion_koharu_nene__101",
+      "file": "images/pixel/heroines_ion_koharu_nene__101.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 39714,
+      "name": "恋春ねね",
+      "groupId": "heroines_ion",
+      "groupName": "iON!"
+    },
+    {
+      "masterId": "heroines_ion_koharu_nene__102",
+      "file": "images/pixel/heroines_ion_koharu_nene__102.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 40497,
+      "name": "恋春ねね",
+      "groupId": "heroines_ion",
+      "groupName": "iON!"
     }
   ]
 }

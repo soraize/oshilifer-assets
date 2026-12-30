@@ -9011,6 +9011,17 @@
       "name": "恋春ねね",
       "groupId": "heroines_ion",
       "groupName": "iON!"
+    },
+    {
+      "masterId": "heroines_ion_koharu_nene__103",
+      "file": "images/pixel/heroines_ion_koharu_nene__103.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 53983,
+      "name": "恋春ねね",
+      "groupId": "heroines_ion",
+      "groupName": "iON!"
     }
   ]
 }

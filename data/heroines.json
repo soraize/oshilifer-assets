@@ -3724,6 +3724,33 @@
             "instagram": null,
             "tiktok": "https://www.tiktok.com/@ion_little"
           }
+        },
+        {
+          "uuid": "48767517-5942-49D1-8520-F813F8CE06A0",
+          "masterId": "heroines_ion_koharu_nene",
+          "name": "恋春ねね",
+          "profileURL": null,
+          "isGraduated": true,
+          "colorHex": [
+            "#FF8DC7"
+          ],
+          "birthday": "11-12",
+          "joinDate": "2025-04-30",
+          "debutDate": "2025-05-22",
+          "sns": {
+            "twitter": null,
+            "instagram": null,
+            "tiktok": null
+          },
+          "formerGroups": [
+            "ヒロインズ研究生"
+          ],
+          "former": [
+            {
+              "group": "ヒロインズ研究生",
+              "name": null
+            }
+          ]
         }
       ],
       "formationDate": "2025-04-20",

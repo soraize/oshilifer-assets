@@ -2412,6 +2412,39 @@
    }
   },
   {
+   "masterId": "heroines_dress_code_shinonome_swan",
+   "pixelBytes": 49215,
+   "base": "images/avatar/heroines_dress_code_shinonome_swan-base-36955c54.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_dress_code_shinonome_swan-eyes_closed-e693c7d2.png",
+      "x": 248,
+      "y": 294
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_dress_code_shinonome_swan-eyes_happy-1e4e3745.png",
+      "x": 248,
+      "y": 294
+     },
+     {
+      "file": "images/avatar/heroines_dress_code_shinonome_swan-mouth_open-e8a70054.png",
+      "x": 294,
+      "y": 350
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_dress_code_shinonome_swan-mouth_open-e8a70054.png",
+      "x": 294,
+      "y": 350
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_dress_code_tsukino_anon",
    "pixelBytes": 52733,
    "base": "images/avatar/heroines_dress_code_tsukino_anon-base-c1ea0f56.webp",

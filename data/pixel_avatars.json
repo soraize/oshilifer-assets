@@ -9009,6 +9009,39 @@
    }
   },
   {
+   "masterId": "heroines_ilife_nara_nodoka__100",
+   "pixelBytes": 45992,
+   "base": "images/avatar/heroines_ilife_nara_nodoka__100-base-175e4e27.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_nara_nodoka__100-eyes_closed-9ea27539.png",
+      "x": 252,
+      "y": 252
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_nara_nodoka__100-eyes_happy-8eea96f6.png",
+      "x": 252,
+      "y": 252
+     },
+     {
+      "file": "images/avatar/heroines_ilife_nara_nodoka__100-mouth_open-d1c5ba09.png",
+      "x": 306,
+      "y": 314
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_nara_nodoka__100-mouth_open-d1c5ba09.png",
+      "x": 306,
+      "y": 314
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ilife_nara_nodoka__2",
    "pixelBytes": 50151,
    "base": "images/avatar/heroines_ilife_nara_nodoka__2-base-69804053.webp",

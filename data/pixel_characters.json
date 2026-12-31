@@ -9044,6 +9044,17 @@
       "name": "那蘭のどか",
       "groupId": "heroines_ilife",
       "groupName": "iLiFE!"
+    },
+    {
+      "masterId": "heroines_dress_code_shinonome_swan",
+      "file": "images/pixel/heroines_dress_code_shinonome_swan.png",
+      "heightCm": 158,
+      "width": 324,
+      "height": 652,
+      "bytes": 49215,
+      "name": "東雲すわん",
+      "groupId": "heroines_dress_code",
+      "groupName": "ドレスコード"
     }
   ]
 }

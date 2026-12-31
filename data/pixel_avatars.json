@@ -9273,6 +9273,39 @@
    }
   },
   {
+   "masterId": "heroines_ilife_sonata_karen__104",
+   "pixelBytes": 48697,
+   "base": "images/avatar/heroines_ilife_sonata_karen__104-base-89d34380.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_ilife_sonata_karen__104-eyes_closed-944eda23.png",
+      "x": 244,
+      "y": 318
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_ilife_sonata_karen__104-eyes_happy-639826d1.png",
+      "x": 244,
+      "y": 318
+     },
+     {
+      "file": "images/avatar/heroines_ilife_sonata_karen__104-mouth_open-c556b38d.png",
+      "x": 294,
+      "y": 378
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_ilife_sonata_karen__104-mouth_open-c556b38d.png",
+      "x": 294,
+      "y": 378
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_ilife_sonata_karen__11",
    "pixelBytes": 47419,
    "base": "images/avatar/heroines_ilife_sonata_karen__11-base-87f2c37f.webp",

@@ -9022,6 +9022,17 @@
       "name": "恋春ねね",
       "groupId": "heroines_ion",
       "groupName": "iON!"
+    },
+    {
+      "masterId": "heroines_ilife_sonata_karen__104",
+      "file": "images/pixel/heroines_ilife_sonata_karen__104.png",
+      "heightCm": 155,
+      "width": 324,
+      "height": 652,
+      "bytes": 48697,
+      "name": "空詩かれん",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

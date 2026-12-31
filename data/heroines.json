@@ -3196,6 +3196,25 @@
           "joinDate": "2024-10-13"
         },
         {
+          "uuid": "764A9334-0452-41EB-BB56-53F783070166",
+          "masterId": "heroines_dress_code_shinonome_swan",
+          "name": "東雲すわん",
+          "mbti": "ENFP",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#FFC8A0"
+          ],
+          "birthday": "02-20",
+          "joinDate": "2026-12-30",
+          "debutDate": "2027-01-03",
+          "sns": {
+            "twitter": "https://x.com/dreco_swan",
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
           "uuid": "6FCC228A-408F-43FA-BB94-69BB75832C79",
           "masterId": "heroines_ponkotsu_konpo_akita_komachi",
           "name": "秋田こまち",

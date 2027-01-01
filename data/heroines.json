@@ -3215,6 +3215,25 @@
           }
         },
         {
+          "uuid": "2E48ED38-D2CC-4658-9B4E-4F5F66098618",
+          "masterId": "heroines_heroines_kenkyuusei_osaka_fuwa_fuwari",
+          "name": "冬羽ふわり",
+          "mbti": "INFP",
+          "profileURL": null,
+          "isGraduated": false,
+          "colorHex": [
+            "#C785F7"
+          ],
+          "birthday": "01-04",
+          "joinDate": "2027-01-01",
+          "debutDate": "2027-01-03",
+          "sns": {
+            "twitter": "https://x.com/dreco_fuwari",
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
           "uuid": "6FCC228A-408F-43FA-BB94-69BB75832C79",
           "masterId": "heroines_ponkotsu_konpo_akita_komachi",
           "name": "秋田こまち",
@@ -5539,6 +5558,7 @@
           "uuid": "2E48ED38-D2CC-4658-9B4E-4F5F66098618",
           "masterId": "heroines_heroines_kenkyuusei_osaka_fuwa_fuwari",
           "name": "不破ふわり",
+          "mbti": "INFP",
           "profileURL": null,
           "isGraduated": false,
           "colorHex": null,

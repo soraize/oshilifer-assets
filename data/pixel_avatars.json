@@ -4425,6 +4425,39 @@
    }
   },
   {
+   "masterId": "heroines_heroines_kenkyuusei_osaka_fuwa_fuwari__2",
+   "pixelBytes": 45828,
+   "base": "images/avatar/heroines_heroines_kenkyuusei_osaka_fuwa_fuwari__2-base-5b37de2a.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_osaka_fuwa_fuwari__2-eyes_closed-f2737cd5.png",
+      "x": 262,
+      "y": 240
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_osaka_fuwa_fuwari__2-eyes_happy-fc767213.png",
+      "x": 262,
+      "y": 240
+     },
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_osaka_fuwa_fuwari__2-mouth_open-f4a854aa.png",
+      "x": 318,
+      "y": 300
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_heroines_kenkyuusei_osaka_fuwa_fuwari__2-mouth_open-f4a854aa.png",
+      "x": 318,
+      "y": 300
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_heroines_kenkyuusei_osaka_kitahama_sofuto",
    "pixelBytes": 45371,
    "base": "images/avatar/heroines_heroines_kenkyuusei_osaka_kitahama_sofuto-base-c58321aa.webp",

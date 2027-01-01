@@ -9055,6 +9055,17 @@
       "name": "東雲すわん",
       "groupId": "heroines_dress_code",
       "groupName": "ドレスコード"
+    },
+    {
+      "masterId": "heroines_ilife_nara_nodoka__4",
+      "file": "images/pixel/heroines_ilife_nara_nodoka__4.png",
+      "heightCm": 164,
+      "width": 324,
+      "height": 652,
+      "bytes": 47323,
+      "name": "那蘭のどか",
+      "groupId": "heroines_ilife",
+      "groupName": "iLiFE!"
     }
   ]
 }

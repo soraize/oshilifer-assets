@@ -1125,6 +1125,72 @@
    }
   },
   {
+   "masterId": "heroines_calandres_hinari_moa",
+   "pixelBytes": 45423,
+   "base": "images/avatar/heroines_calandres_hinari_moa-base-eabadbdb.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_hinari_moa-eyes_closed-204be429.png",
+      "x": 248,
+      "y": 340
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_hinari_moa-eyes_happy-0d07cfe3.png",
+      "x": 248,
+      "y": 340
+     },
+     {
+      "file": "images/avatar/heroines_calandres_hinari_moa-mouth_open-2f45f517.png",
+      "x": 298,
+      "y": 394
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_hinari_moa-mouth_open-2f45f517.png",
+      "x": 298,
+      "y": 394
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_calandres_hinari_moa__100",
+   "pixelBytes": 38836,
+   "base": "images/avatar/heroines_calandres_hinari_moa__100-base-c7ab836d.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_hinari_moa__100-eyes_closed-45a03180.png",
+      "x": 238,
+      "y": 338
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_hinari_moa__100-eyes_happy-29ca65cd.png",
+      "x": 238,
+      "y": 338
+     },
+     {
+      "file": "images/avatar/heroines_calandres_hinari_moa__100-mouth_open-06b88d4a.png",
+      "x": 282,
+      "y": 394
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_hinari_moa__100-mouth_open-06b88d4a.png",
+      "x": 282,
+      "y": 394
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_calandres_kujo_asuna",
    "pixelBytes": 46812,
    "base": "images/avatar/heroines_calandres_kujo_asuna-base-5cdd2114.webp",

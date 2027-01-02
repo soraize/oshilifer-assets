@@ -9110,6 +9110,28 @@
       "name": "杏仁みる",
       "groupId": "heroines_calandres",
       "groupName": "CAL&RES"
+    },
+    {
+      "masterId": "heroines_calandres_hinari_moa",
+      "file": "images/pixel/heroines_calandres_hinari_moa.png",
+      "heightCm": 150,
+      "width": 324,
+      "height": 652,
+      "bytes": 45423,
+      "name": "飛成もあ",
+      "groupId": "heroines_calandres",
+      "groupName": "CAL&RES"
+    },
+    {
+      "masterId": "heroines_calandres_hinari_moa__100",
+      "file": "images/pixel/heroines_calandres_hinari_moa__100.png",
+      "heightCm": 150,
+      "width": 324,
+      "height": 652,
+      "bytes": 38836,
+      "name": "飛成もあ",
+      "groupId": "heroines_calandres",
+      "groupName": "CAL&RES"
     }
   ]
 }

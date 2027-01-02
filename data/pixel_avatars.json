@@ -894,6 +894,105 @@
    }
   },
   {
+   "masterId": "heroines_calandres_annin_miru",
+   "pixelBytes": 48716,
+   "base": "images/avatar/heroines_calandres_annin_miru-base-27f3ab8c.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru-eyes_closed-56360ad2.png",
+      "x": 248,
+      "y": 298
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru-eyes_happy-553ffd55.png",
+      "x": 248,
+      "y": 298
+     },
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru-mouth_open-61381545.png",
+      "x": 298,
+      "y": 358
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru-mouth_open-61381545.png",
+      "x": 298,
+      "y": 358
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_calandres_annin_miru__100",
+   "pixelBytes": 45956,
+   "base": "images/avatar/heroines_calandres_annin_miru__100-base-66f7142c.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru__100-eyes_closed-0dca8663.png",
+      "x": 214,
+      "y": 282
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru__100-eyes_happy-30856959.png",
+      "x": 214,
+      "y": 282
+     },
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru__100-mouth_open-e0f99541.png",
+      "x": 266,
+      "y": 344
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru__100-mouth_open-e0f99541.png",
+      "x": 266,
+      "y": 344
+     }
+    ]
+   }
+  },
+  {
+   "masterId": "heroines_calandres_annin_miru__101",
+   "pixelBytes": 49518,
+   "base": "images/avatar/heroines_calandres_annin_miru__101-base-2a5552f5.webp",
+   "faces": {
+    "closed": [
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru__101-eyes_closed-ccffcd76.png",
+      "x": 248,
+      "y": 306
+     }
+    ],
+    "happy": [
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru__101-eyes_happy-9bc0667f.png",
+      "x": 248,
+      "y": 306
+     },
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru__101-mouth_open-3a1440fa.png",
+      "x": 304,
+      "y": 368
+     }
+    ],
+    "open": [
+     {
+      "file": "images/avatar/heroines_calandres_annin_miru__101-mouth_open-3a1440fa.png",
+      "x": 304,
+      "y": 368
+     }
+    ]
+   }
+  },
+  {
    "masterId": "heroines_calandres_asumi_maaya",
    "pixelBytes": 42621,
    "base": "images/avatar/heroines_calandres_asumi_maaya-base-58124bec.webp",

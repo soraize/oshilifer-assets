@@ -1240,6 +1240,24 @@
           }
         },
         {
+          "uuid": "5CFFBFA1-3CD1-474C-8458-24FA5351981A",
+          "masterId": "heroines_calandres_hinari_moa",
+          "name": "飛成もあ",
+          "mbti": "ENTJ",
+          "profileURL": null,
+          "isGraduated": true,
+          "colorHex": [
+            "#8D66D6"
+          ],
+          "birthday": "05-16",
+          "joinDate": "2024-08-27",
+          "sns": {
+            "twitter": null,
+            "instagram": null,
+            "tiktok": null
+          }
+        },
+        {
           "uuid": "D5E1E370-17F7-4FB3-8FCF-7E32B99B245A",
           "masterId": "heroines_calandres_annin_miru",
           "name": "杏仁みる",

@@ -9077,6 +9077,39 @@
       "name": "冬羽ふわり",
       "groupId": "heroines_dress_code",
       "groupName": "ドレスコード"
+    },
+    {
+      "masterId": "heroines_calandres_annin_miru",
+      "file": "images/pixel/heroines_calandres_annin_miru.png",
+      "heightCm": 157,
+      "width": 324,
+      "height": 652,
+      "bytes": 48716,
+      "name": "杏仁みる",
+      "groupId": "heroines_calandres",
+      "groupName": "CAL&RES"
+    },
+    {
+      "masterId": "heroines_calandres_annin_miru__100",
+      "file": "images/pixel/heroines_calandres_annin_miru__100.png",
+      "heightCm": 157,
+      "width": 324,
+      "height": 652,
+      "bytes": 45956,
+      "name": "杏仁みる",
+      "groupId": "heroines_calandres",
+      "groupName": "CAL&RES"
+    },
+    {
+      "masterId": "heroines_calandres_annin_miru__101",
+      "file": "images/pixel/heroines_calandres_annin_miru__101.png",
+      "heightCm": 157,
+      "width": 324,
+      "height": 652,
+      "bytes": 49518,
+      "name": "杏仁みる",
+      "groupId": "heroines_calandres",
+      "groupName": "CAL&RES"
     }
   ]
 }
